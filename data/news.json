@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-03T16:39:18.100514+00:00",
+  "updated": "2026-12-03T20:19:49.587837+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Royals, Steven Wilson Agree To Minor League Deal",
+      "url": "https://www.mlbtraderumors.com/2026/12/royals-steven-wilson-agree-to-minor-league-deal.html",
+      "date": "2026-12-03T19:28:57+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Padres, Twins Showed Interest In Ketel Marte Prior To Lockout",
+      "url": "https://www.mlbtraderumors.com/2026/12/ketel-marte-trade-rumors-padres-twins-orioles-jackson-holliday-diamondbacks.html",
+      "date": "2026-12-03T18:17:57+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "MLBTR Podcast: The Pre-Lockout Scramble",
+      "url": "https://www.mlbtraderumors.com/2026/12/mlbtr-podcast-the-pre-lockout-scramble.html",
+      "date": "2026-12-03T16:42:35+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -36,6 +63,15 @@
       "title": "[프로야구] 두산 정수빈, 2026 KBO 페어플레이어상 수상자 선정 - 뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBwOEZqTTBZSzRjc0ROTEhEd1ZoX3JfQVlhYllNRVVuUnV4T3E0dXk0azY2aGVLR3lxWmY4MkhHc19WUDE2b2hSdEswRmxqazFHOWdfanBuZFY5NklS?oc=5",
       "date": "2026-12-03T07:57:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "연합뉴스",
+      "kind": "언론 보도 모음",
+      "title": "프로야구 두산 정수빈, 골든글러브 시상식서 페어플레이상 수상 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAyZ3FFMW1LRkV4dElzVXZaMTN5Zi00S2RYWmw2RXRXeEV4UkhJOVRWalFWcElBUUFONUlrVExSVktueHBWWGJVemdVR1FlS3U0ZF9Ga2NSUTljV2pMSUlPdNIBYEFVX3lxTFAyZ3FFMW1LRkV4dElzVXZaMTN5Zi00S2RYWmw2RXRXeEV4UkhJOVRWalFWcElBUUFONUlrVExSVktueHBWWGJVemdVR1FlS3U0ZF9Ga2NSUTljV2pMSUlPdA?oc=5",
+      "date": "2026-12-03T06:15:56+00:00"
     },
     {
       "league": "MLB",
@@ -137,33 +173,6 @@
       "date": "2026-12-02T16:27:39+00:00"
     },
     {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "The Opener: Lockout Begins, Meyer Speaks, Free Agent Check-In",
-      "url": "https://www.mlbtraderumors.com/2026/12/the-opener-lockout-begins-meyer-speaks-free-agent-check-in.html",
-      "date": "2026-12-02T15:29:17+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Nationals Sign Nick Pivetta",
-      "url": "https://www.mlbtraderumors.com/2026/12/nationals-to-sign-nick-pivetta.html",
-      "date": "2026-12-02T14:45:11+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Royals Re-Sign Craig Kimbrel",
-      "url": "https://www.mlbtraderumors.com/2026/12/royals-to-re-sign-craig-kimbrel.html",
-      "date": "2026-12-02T14:35:39+00:00"
-    },
-    {
       "league": "KBO",
       "source": "Google 뉴스 검색",
       "publisher": "뉴스핌",
@@ -171,6 +180,15 @@
       "title": "[프로야구] KBO, 윈터미팅 개최…각 분야 전문가 초빙해 韓 야구 성장 논의 - 뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBuQnZoSWZORUI0RXlRQW1mN3FOUjJrc1FhdE5hVFVTX3c3WXBXazNMTlpCWG9yM1hYVXFOTERlZlRMV0Ric1BKek1uUGVSdHhzVlRQMFhrczd0Y0xT?oc=5",
       "date": "2026-12-02T08:58:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "시사IN",
+      "kind": "언론 보도 모음",
+      "title": "롯데 34년 무관, 각본 같은 승리… 2026 KBO 올해의 장면들 [경기장의 안과 밖] - 시사IN",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XNldnUVRBemRIN3ZiWS14bG1NRjRQU2J3b3dUNDdabl9JZTA1RUx1NU82RFF1NmJDN2tTX29pMlo0cDV1dHFUUXBVMG5MX2t0dlBiM0UxdU5LRWk1QS1VM0hOaTdOUkx2a1E?oc=5",
+      "date": "2026-12-02T08:25:00+00:00"
     },
     {
       "league": "MLB",
@@ -299,6 +317,24 @@
       "date": "2026-12-01T16:28:47+00:00"
     },
     {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "YTN",
+      "kind": "언론 보도 모음",
+      "title": "프로야구선수협회 \"ABS 조정 의견 내년 초 KBO에 전달\" - YTN",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kMmU3dUlfRk5WdlJrbEZWNW5QbG1XdWYydFd1LUVNa2IyZF9KMDdhYVZLenBLWnNoUVZTeFVmd25LcXRCdDdrM1dWQmljYjhuYVRKX1pnN3NKLWhaclRSbWdzVW5nQVFMS2pEZXpfdDNJX3RNd3c?oc=5",
+      "date": "2026-12-01T14:41:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "뉴스신",
+      "kind": "언론 보도 모음",
+      "title": "제43회 KBO 야구인 골프대회, KIA 이범호 감독 우승 - 뉴스신",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wYlBGTmc0cm5iS0F5blIyRUUwOEpUQlJSR1pXS0l1OVFYSUo2WlkydDBjU24zTDU1NldsYkVpMUctOWJSeU50Qmc3Vnl4RFhIUHRsUFh6UXNtWGFMRnhLNUdTYXcwNGZ3S0pxS0otSDdwZ9IBckFVX3lxTE0wYlBGTmc0cm5iS0F5blIyRUUwOEpUQlJSR1pXS0l1OVFYSUo2WlkydDBjU24zTDU1NldsYkVpMUctOWJSeU50Qmc3Vnl4RFhIUHRsUFh6UXNtWGFMRnhLNUdTYXcwNGZ3S0pxS0otSDdwZw?oc=5",
+      "date": "2026-12-01T12:20:52+00:00"
+    },
+    {
       "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
@@ -319,11 +355,11 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "한방통신사",
+      "publisher": "연합뉴스",
       "kind": "언론 보도 모음",
-      "title": "제43회 KBO 야구인 골프대회, KIA 이범호 감독 우승 - 한방통신사",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BV1p6YnBXamw0dlJJVDVRQUhaLVZ4UzliVE1ZTTMwWTVoNHlKUHl6WmloYjV1ZUJUTmZQbzdLcHQ0SHNzTDRzdHF3cnE1MDNJcVkwQVo2UHpFcWc?oc=5",
-      "date": "2026-12-01T06:11:23+00:00"
+      "title": "고종욱, 연봉 1억원에 프로야구 키움과 계약…8년 만에 복귀 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QSW5ieF9iUnJVV2tpeHFYTncyWFZXSl9OU1ktNFZCZ2ZaQ2hFa2xNcm1EamtNVG5Nc3BXRXI3NlgxU09lZEN1cjNDQmhSRXlLcFhwbWpKcFpiZFRHUlM3MdIBYEFVX3lxTE9QSW5ieF9iUnJVV2tpeHFYTncyWFZXSl9OU1ktNFZCZ2ZaQ2hFa2xNcm1EamtNVG5Nc3BXRXI3NlgxU09lZEN1cjNDQmhSRXlLcFhwbWpKcFpiZFRHUlM3MQ?oc=5",
+      "date": "2026-12-01T05:10:34+00:00"
     },
     {
       "league": "KBO",
@@ -376,17 +412,8 @@
       "publisher": "연합뉴스",
       "kind": "언론 보도 모음",
       "title": "KBO, 2027년 보류 선수 명단 공시…롯데 최다 62명 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBeElQSEdsLWlNdTVjbkFEOE5mQmFScGVhaEV2X0Z0ZUhuQ29JeG5VRUZTWVFOdHlON2tEOWdQTzk2dnBidlV3X2l0Y1ZMOWg3dUIwQ2JJR0U3T191d0RXT9IBYEFVX3lxTFBBeElQSEdsLWlNdTVjbkFEOE5mQmFScGVhaEV2X0Z0ZUhuQ29JeG5VRUZTWVFOdHlON2tEOWdQTzk2dnBidlV3X2l0Y1ZMOWg3dUIwQ2JJR0U3T191d0RXTw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DZWNSNTI0MExGLUkwUWh4ZzdXcWxYTDVyeWo2a0p5dUZodFN0WmV0bzhUemJpREd5TlhSVmQ3dHlVYVpQaHZxemtkZUlIVUNfLU40Uk9PbDc5U2PSAWBBVV95cUxQQXhJUEhHbC1pTXU1Y25BRDhOZkJhUnBlYWhFdl9GdGVIbkNvSXhuVUVGU1lRTnR5TjdrRDlnUE85NnZwYnZVd19pdGNWTDloN3VCMENiSUdFN09fdXdEV08?oc=5",
       "date": "2026-11-30T09:09:59+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "한스경제",
-      "kind": "언론 보도 모음",
-      "title": "이범호 KIA 감독, 제43회 KBO 야구인 골프대회 우승 - 한스경제",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFSVFybEU0ZVhqOGdfc21LRXVOX3RlRmJfWU5DNUl3bXpTeW5wQUZYUDU4MmJTR0FWb2xRTjh6OWthZnVPSW5vQ25TR2hnQWhrY3pwMXVKMFNyWEpPZXBhTjk4aXZkcDYzYXh30gFvQVVfeXFMT3B0bkJfM25kUHRvNFMtLXFybVpGN3pTRklrOUY1TU01MkJ0LVJSWTNBWUoyNXZJZUZWY3poSS1ldDJhZ2pNdWxzZFQ2cXRWMWVnNGJCSmQ4ZjJnUlhaZlZFbnJfeTNIQ0Yxc0dPcnRr?oc=5",
-      "date": "2026-11-30T08:47:19+00:00"
     },
     {
       "league": "KBO",
@@ -400,29 +427,11 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "미디어펜",
-      "kind": "언론 보도 모음",
-      "title": "KIA 이범호 감독 우승! KBO 야구인 골프대회 개최, 메달리스트는 LG 염경엽 감독 - 미디어펜",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1PTzlWY0NZb1NFS3htbXJ0amlqMUZSb0FlTkotYjBhN2tuMG1UcEEzdXlkREU4MEx5MTdPOGo2NW9UVVpHUllQTnd3b3E4d3BFczJteNIBWEFVX3lxTE13NFdJZ1V6MGVnYnVPRkJ6VkJwNmY2TVJuZ1Fud05GMGFURElEQldsZVk5UXNiMDg3SW1PeGRBWXg2WUJmY2p0cnhuTUJncHpkcmxmMzdEeUQ?oc=5",
-      "date": "2026-11-30T08:16:52+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "뉴시스",
       "kind": "언론 보도 모음",
       "title": "KIA 이범호 감독, 제43회 KBO 야구인 골프대회 우승 - 뉴시스",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wZG52WkFxZURYSjFmVTZMRkl3MklBdk0ySGQ0UWd6RXVocV81aEdLTEwyRzRrREtqbzc2V1RVcWdHOFJPMHNTbWNjbnhmY19keVVLTkg0czFTZ3djOHVlX9IBeEFVX3lxTFBaUVlta09TR2RCMmZ5clZ0clVYQ1VKczRvUzRBUEk5cFhYa0hJSTZzUDc2YnRvZFNQY2xUQUY4MVZjUFF5YnB0WWstVmxHd3I5d3BKQXdXNEhYbXpKODZJWnhhQzRWMGZrNmVwUTRDUmtaR2k4Z21YMw?oc=5",
       "date": "2026-11-30T07:54:58+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "스타뉴스",
-      "kind": "언론 보도 모음",
-      "title": "이범호 KIA 감독, 제43회 KBO 야구인 골프대회 우승... 최다 버디상까지 '2관왕' - 스타뉴스",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42ZURrdXd3Ukd6VHp2VnpMaHQyUlF6Y1JVaGhvLWFNWWdJY0pkX2xUczR3VXJrdzNmWTZOVWNJRFYzMG1SVHFScWhnS1c3LUFHN2t2a0RxVXBRQmNGbi1aem1CTkhDRFR6VGZhMXA1TW4yekdEMkE?oc=5",
-      "date": "2026-11-30T07:29:49+00:00"
     },
     {
       "league": "KBO",
@@ -463,29 +472,20 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "시사파일",
-      "kind": "언론 보도 모음",
-      "title": "제43회 KBO 야구인 골프대회 개최 - 시사파일",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBRa2RaOXhfUVh2dWtVZk85bXlVUVdTdkVra1ltNVpyeHdiLXl6SnlWR3NRMHN6Zy1BNXRTRWhkSFFtaE1XX3NjMkc2UnE3SGlCZ0xVRTI4TEU0M3R3VWhmU1VzbWoyNzR5X0M3QUlYM2xZUdIBckFVX3lxTFBRa2RaOXhfUVh2dWtVZk85bXlVUVdTdkVra1ltNVpyeHdiLXl6SnlWR3NRMHN6Zy1BNXRTRWhkSFFtaE1XX3NjMkc2UnE3SGlCZ0xVRTI4TEU0M3R3VWhmU1VzbWoyNzR5X0M3QUlYM2xZUQ?oc=5",
-      "date": "2026-11-30T03:43:41+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "스포츠조선",
-      "kind": "언론 보도 모음",
-      "title": "[포토] 제43회 KBO 야구인 골프대회 개최 - 스포츠조선",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9BQnd1cTFTWjB4WUdnOU5EdlVMZ05ZeVl5WE1naEg4V0pxU2xVRW9RSUNFcm40dWdJQmRHbU5rR1BWMW1uYXkwQ0c5bmNCM1ZVa3Z6SUZwVUJKTzJkRGs4ckF2amdKRTBqQlpBdHhyOUlidWNMODdpY09mMkpSQQ?oc=5",
-      "date": "2026-11-30T02:47:14+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "보안뉴스",
       "kind": "언론 보도 모음",
       "title": "ADT캡스, ‘2026 KBO 수비상’ 시상하며 야구의 ‘지키는 힘’으로 물리보안 가치 확산 - 보안뉴스",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00QVpiNjhVZzJOWnB2ZHdXTncyNFhNNTh1TkN4RjVVUFZSUmdKel94WTZCOXVYRGs0UDMyVkJoVFM5SlExd2xKMEo0eDJ5aHFiZktGUFVTUUp0MGxERWVCZXVKZEJGVk00aDU0?oc=5",
       "date": "2026-11-30T02:00:20+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "JTBC",
+      "kind": "언론 보도 모음",
+      "title": "[야구룸 EP02] \"KT가 원하는 건 장타\"…최지만의 솔직한 KBO 도전기, BTS가 등장곡이 된 사연은? - JTBC",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE81NjlEWTFYQ3E1UUtxdzVfUS1DX3RudWx6QjRQYXQ2VDdlRmppZTZDWVRqRjRnckM3RlBKYzR2cm1pWEVyVkFLMVFKcl8yTkhfVVNUTw?oc=5",
+      "date": "2026-11-29T05:24:00+00:00"
     },
     {
       "league": "KBO",
