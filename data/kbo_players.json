@@ -1,0 +1,726 @@
+{
+  "scope": "검증된 6명 · 일부 시즌 스냅샷 · 전체 KBO 아님",
+  "players": [
+    {
+      "id": "52605",
+      "fullName": "김도영",
+      "english": "Kim Do Yeong",
+      "team": "KIA",
+      "birthDate": null,
+      "group": "hitting",
+      "rows": [
+        {
+          "season": "2022",
+          "team": {
+            "name": "KIA"
+          },
+          "stat": {
+            "gamesPlayed": 103,
+            "plateAppearances": 254,
+            "atBats": 224,
+            "avg": 0.237,
+            "homeRuns": 3,
+            "rbi": 19,
+            "obp": 0.312,
+            "slg": 0.362,
+            "stolenBases": 13,
+            "hits": 53,
+            "runs": 37,
+            "baseOnBalls": 22,
+            "strikeOuts": 62,
+            "ops": 0.674
+          }
+        },
+        {
+          "season": "2023",
+          "team": {
+            "name": "KIA"
+          },
+          "stat": {
+            "gamesPlayed": 84,
+            "plateAppearances": 385,
+            "atBats": 340,
+            "avg": 0.303,
+            "homeRuns": 7,
+            "rbi": 47,
+            "obp": 0.371,
+            "slg": 0.453,
+            "stolenBases": 25,
+            "hits": 103,
+            "runs": 72,
+            "baseOnBalls": 38,
+            "strikeOuts": 62,
+            "ops": 0.824
+          }
+        },
+        {
+          "season": "2024",
+          "team": {
+            "name": "KIA"
+          },
+          "stat": {
+            "gamesPlayed": 141,
+            "plateAppearances": 625,
+            "atBats": 544,
+            "avg": 0.347,
+            "homeRuns": 38,
+            "rbi": 109,
+            "obp": 0.42,
+            "slg": 0.647,
+            "stolenBases": 40,
+            "hits": 189,
+            "runs": 143,
+            "baseOnBalls": 66,
+            "strikeOuts": 110,
+            "ops": 1.067
+          }
+        },
+        {
+          "season": "2025",
+          "team": {
+            "name": "KIA"
+          },
+          "stat": {
+            "gamesPlayed": 30,
+            "plateAppearances": 122,
+            "atBats": 110,
+            "avg": 0.309,
+            "homeRuns": 7,
+            "rbi": 27,
+            "obp": 0.361,
+            "slg": 0.582,
+            "stolenBases": 3,
+            "hits": 34,
+            "runs": 20,
+            "baseOnBalls": 10,
+            "strikeOuts": 23,
+            "ops": 0.943
+          }
+        },
+        {
+          "season": "2026",
+          "team": {
+            "name": "KIA"
+          },
+          "stat": {
+            "gamesPlayed": 135,
+            "plateAppearances": 593,
+            "atBats": 496,
+            "avg": 0.308,
+            "homeRuns": 45,
+            "rbi": 118,
+            "obp": 0.413,
+            "slg": 0.647,
+            "stolenBases": 11,
+            "hits": 153,
+            "runs": 120,
+            "baseOnBalls": 85,
+            "strikeOuts": 103,
+            "ops": 1.06
+          }
+        }
+      ],
+      "url": "https://www.koreabaseball.com/record/Player/HitterDetail/Total.aspx?playerId=52605",
+      "mlb": null
+    },
+    {
+      "id": "67341",
+      "fullName": "이정후",
+      "english": "Jung Hoo Lee",
+      "team": null,
+      "birthDate": "1998-08-20",
+      "group": "hitting",
+      "rows": [
+        {
+          "season": "2017",
+          "team": {
+            "name": "넥센"
+          },
+          "stat": {
+            "gamesPlayed": 144,
+            "plateAppearances": 622,
+            "atBats": 552,
+            "avg": 0.324,
+            "homeRuns": 2,
+            "rbi": 47,
+            "obp": 0.395,
+            "slg": 0.417,
+            "stolenBases": 12,
+            "hits": 179,
+            "runs": 111,
+            "baseOnBalls": 60,
+            "strikeOuts": 67,
+            "ops": 0.812
+          }
+        },
+        {
+          "season": "2018",
+          "team": {
+            "name": "넥센"
+          },
+          "stat": {
+            "gamesPlayed": 109,
+            "plateAppearances": 520,
+            "atBats": 459,
+            "avg": 0.355,
+            "homeRuns": 6,
+            "rbi": 57,
+            "obp": 0.412,
+            "slg": 0.477,
+            "stolenBases": 11,
+            "hits": 163,
+            "runs": 81,
+            "baseOnBalls": 42,
+            "strikeOuts": 58,
+            "ops": 0.889
+          }
+        },
+        {
+          "season": "2019",
+          "team": {
+            "name": "키움"
+          },
+          "stat": {
+            "gamesPlayed": 140,
+            "plateAppearances": 630,
+            "atBats": 574,
+            "avg": 0.336,
+            "homeRuns": 6,
+            "rbi": 68,
+            "obp": 0.386,
+            "slg": 0.456,
+            "stolenBases": 13,
+            "hits": 193,
+            "runs": 91,
+            "baseOnBalls": 45,
+            "strikeOuts": 40,
+            "ops": 0.842
+          }
+        },
+        {
+          "season": "2020",
+          "team": {
+            "name": "키움"
+          },
+          "stat": {
+            "gamesPlayed": 140,
+            "plateAppearances": 617,
+            "atBats": 544,
+            "avg": 0.333,
+            "homeRuns": 15,
+            "rbi": 101,
+            "obp": 0.397,
+            "slg": 0.524,
+            "stolenBases": 12,
+            "hits": 181,
+            "runs": 85,
+            "baseOnBalls": 59,
+            "strikeOuts": 47,
+            "ops": 0.921
+          }
+        },
+        {
+          "season": "2021",
+          "team": {
+            "name": "키움"
+          },
+          "stat": {
+            "gamesPlayed": 123,
+            "plateAppearances": 544,
+            "atBats": 464,
+            "avg": 0.36,
+            "homeRuns": 7,
+            "rbi": 84,
+            "obp": 0.438,
+            "slg": 0.522,
+            "stolenBases": 10,
+            "hits": 167,
+            "runs": 78,
+            "baseOnBalls": 62,
+            "strikeOuts": 37,
+            "ops": 0.96
+          }
+        },
+        {
+          "season": "2022",
+          "team": {
+            "name": "키움"
+          },
+          "stat": {
+            "gamesPlayed": 142,
+            "plateAppearances": 627,
+            "atBats": 553,
+            "avg": 0.349,
+            "homeRuns": 23,
+            "rbi": 113,
+            "obp": 0.421,
+            "slg": 0.575,
+            "stolenBases": 5,
+            "hits": 193,
+            "runs": 85,
+            "baseOnBalls": 66,
+            "strikeOuts": 32,
+            "ops": 0.996
+          }
+        },
+        {
+          "season": "2023",
+          "team": {
+            "name": "키움"
+          },
+          "stat": {
+            "gamesPlayed": 86,
+            "plateAppearances": 387,
+            "atBats": 330,
+            "avg": 0.318,
+            "homeRuns": 6,
+            "rbi": 45,
+            "obp": 0.406,
+            "slg": 0.455,
+            "stolenBases": 6,
+            "hits": 105,
+            "runs": 50,
+            "baseOnBalls": 49,
+            "strikeOuts": 23,
+            "ops": 0.861
+          }
+        }
+      ],
+      "url": "https://www.koreabaseball.com/Record/Retire/Hitter.aspx?playerId=67341",
+      "mlb": null
+    },
+    {
+      "id": "64300",
+      "fullName": "김하성",
+      "english": "Ha-Seong Kim",
+      "team": null,
+      "birthDate": null,
+      "group": "hitting",
+      "rows": [
+        {
+          "season": "2014",
+          "team": {
+            "name": "넥센"
+          },
+          "stat": {
+            "gamesPlayed": 60,
+            "plateAppearances": 59,
+            "atBats": 48,
+            "avg": 0.188,
+            "homeRuns": 2,
+            "rbi": 7,
+            "obp": 0.298,
+            "slg": 0.396,
+            "stolenBases": 4,
+            "hits": 9,
+            "runs": 17,
+            "baseOnBalls": 8,
+            "strikeOuts": 13,
+            "ops": 0.694
+          }
+        },
+        {
+          "season": "2015",
+          "team": {
+            "name": "넥센"
+          },
+          "stat": {
+            "gamesPlayed": 140,
+            "plateAppearances": 582,
+            "atBats": 511,
+            "avg": 0.29,
+            "homeRuns": 19,
+            "rbi": 73,
+            "obp": 0.362,
+            "slg": 0.489,
+            "stolenBases": 22,
+            "hits": 148,
+            "runs": 89,
+            "baseOnBalls": 56,
+            "strikeOuts": 115,
+            "ops": 0.851
+          }
+        },
+        {
+          "season": "2016",
+          "team": {
+            "name": "넥센"
+          },
+          "stat": {
+            "gamesPlayed": 144,
+            "plateAppearances": 599,
+            "atBats": 526,
+            "avg": 0.281,
+            "homeRuns": 20,
+            "rbi": 84,
+            "obp": 0.358,
+            "slg": 0.477,
+            "stolenBases": 28,
+            "hits": 148,
+            "runs": 92,
+            "baseOnBalls": 60,
+            "strikeOuts": 80,
+            "ops": 0.835
+          }
+        },
+        {
+          "season": "2017",
+          "team": {
+            "name": "넥센"
+          },
+          "stat": {
+            "gamesPlayed": 141,
+            "plateAppearances": 601,
+            "atBats": 526,
+            "avg": 0.302,
+            "homeRuns": 23,
+            "rbi": 114,
+            "obp": 0.376,
+            "slg": 0.513,
+            "stolenBases": 16,
+            "hits": 159,
+            "runs": 90,
+            "baseOnBalls": 58,
+            "strikeOuts": 65,
+            "ops": 0.889
+          }
+        },
+        {
+          "season": "2018",
+          "team": {
+            "name": "넥센"
+          },
+          "stat": {
+            "gamesPlayed": 129,
+            "plateAppearances": 576,
+            "atBats": 511,
+            "avg": 0.288,
+            "homeRuns": 20,
+            "rbi": 84,
+            "obp": 0.358,
+            "slg": 0.474,
+            "stolenBases": 8,
+            "hits": 147,
+            "runs": 95,
+            "baseOnBalls": 54,
+            "strikeOuts": 81,
+            "ops": 0.832
+          }
+        },
+        {
+          "season": "2019",
+          "team": {
+            "name": "키움"
+          },
+          "stat": {
+            "gamesPlayed": 139,
+            "plateAppearances": 625,
+            "atBats": 540,
+            "avg": 0.307,
+            "homeRuns": 19,
+            "rbi": 104,
+            "obp": 0.389,
+            "slg": 0.491,
+            "stolenBases": 33,
+            "hits": 166,
+            "runs": 112,
+            "baseOnBalls": 70,
+            "strikeOuts": 80,
+            "ops": 0.88
+          }
+        },
+        {
+          "season": "2020",
+          "team": {
+            "name": "키움"
+          },
+          "stat": {
+            "gamesPlayed": 138,
+            "plateAppearances": 622,
+            "atBats": 533,
+            "avg": 0.306,
+            "homeRuns": 30,
+            "rbi": 109,
+            "obp": 0.397,
+            "slg": 0.523,
+            "stolenBases": 23,
+            "hits": 163,
+            "runs": 111,
+            "baseOnBalls": 75,
+            "strikeOuts": 68,
+            "ops": 0.92
+          }
+        }
+      ],
+      "url": "https://www.koreabaseball.com/Record/Retire/Hitter.aspx?playerId=64300",
+      "mlb": 673490
+    },
+    {
+      "id": "thames",
+      "fullName": "에릭 테임즈",
+      "english": "Eric Thames",
+      "team": null,
+      "birthDate": null,
+      "group": "hitting",
+      "rows": [
+        {
+          "season": "2016",
+          "team": {
+            "name": "NC"
+          },
+          "stat": {
+            "gamesPlayed": 123,
+            "plateAppearances": 529,
+            "atBats": 436,
+            "avg": 0.321,
+            "homeRuns": 40,
+            "rbi": 121,
+            "obp": 0.427,
+            "slg": 0.679,
+            "stolenBases": 13,
+            "hits": 140,
+            "runs": 118,
+            "baseOnBalls": 74,
+            "strikeOuts": 103,
+            "ops": 1.106
+          }
+        }
+      ],
+      "url": "https://www.baseball-reference.com/register/player.fcgi?id=thames001eri",
+      "mlb": 519346
+    },
+    {
+      "id": "76715",
+      "fullName": "류현진",
+      "english": "Hyun Jin Ryu",
+      "team": "HH",
+      "birthDate": null,
+      "group": "pitching",
+      "rows": [
+        {
+          "season": "2006",
+          "team": {
+            "name": "한화"
+          },
+          "stat": {
+            "gamesPlayed": 30,
+            "wins": 18,
+            "losses": 6,
+            "era": 2.23,
+            "inningsPitched": "201.2",
+            "strikeOuts": 204,
+            "hits": 159,
+            "baseOnBalls": 52,
+            "homeRuns": 11,
+            "saves": 1,
+            "whip": 1.046
+          }
+        },
+        {
+          "season": "2007",
+          "team": {
+            "name": "한화"
+          },
+          "stat": {
+            "gamesPlayed": 30,
+            "wins": 17,
+            "losses": 7,
+            "era": 2.94,
+            "inningsPitched": "211.0",
+            "strikeOuts": 178,
+            "hits": 195,
+            "baseOnBalls": 68,
+            "homeRuns": 15,
+            "saves": 0,
+            "whip": 1.246
+          }
+        },
+        {
+          "season": "2008",
+          "team": {
+            "name": "한화"
+          },
+          "stat": {
+            "gamesPlayed": 26,
+            "wins": 14,
+            "losses": 7,
+            "era": 3.31,
+            "inningsPitched": "165.2",
+            "strikeOuts": 143,
+            "hits": 144,
+            "baseOnBalls": 67,
+            "homeRuns": 12,
+            "saves": 0,
+            "whip": 1.274
+          }
+        },
+        {
+          "season": "2009",
+          "team": {
+            "name": "한화"
+          },
+          "stat": {
+            "gamesPlayed": 28,
+            "wins": 13,
+            "losses": 12,
+            "era": 3.57,
+            "inningsPitched": "189.1",
+            "strikeOuts": 188,
+            "hits": 180,
+            "baseOnBalls": 67,
+            "homeRuns": 19,
+            "saves": 0,
+            "whip": 1.305
+          }
+        },
+        {
+          "season": "2010",
+          "team": {
+            "name": "한화"
+          },
+          "stat": {
+            "gamesPlayed": 25,
+            "wins": 16,
+            "losses": 4,
+            "era": 1.82,
+            "inningsPitched": "192.2",
+            "strikeOuts": 187,
+            "hits": 149,
+            "baseOnBalls": 45,
+            "homeRuns": 11,
+            "saves": 0,
+            "whip": 1.007
+          }
+        },
+        {
+          "season": "2011",
+          "team": {
+            "name": "한화"
+          },
+          "stat": {
+            "gamesPlayed": 24,
+            "wins": 11,
+            "losses": 7,
+            "era": 3.36,
+            "inningsPitched": "126.0",
+            "strikeOuts": 128,
+            "hits": 101,
+            "baseOnBalls": 38,
+            "homeRuns": 12,
+            "saves": 0,
+            "whip": 1.103
+          }
+        },
+        {
+          "season": "2012",
+          "team": {
+            "name": "한화"
+          },
+          "stat": {
+            "gamesPlayed": 27,
+            "wins": 9,
+            "losses": 9,
+            "era": 2.66,
+            "inningsPitched": "182.2",
+            "strikeOuts": 210,
+            "hits": 153,
+            "baseOnBalls": 46,
+            "homeRuns": 12,
+            "saves": 0,
+            "whip": 1.089
+          }
+        },
+        {
+          "season": "2024",
+          "team": {
+            "name": "한화"
+          },
+          "stat": {
+            "gamesPlayed": 28,
+            "wins": 10,
+            "losses": 8,
+            "era": 3.87,
+            "inningsPitched": "158.1",
+            "strikeOuts": 135,
+            "hits": 182,
+            "baseOnBalls": 33,
+            "homeRuns": 12,
+            "saves": 0,
+            "whip": 1.358
+          }
+        },
+        {
+          "season": "2025",
+          "team": {
+            "name": "한화"
+          },
+          "stat": {
+            "gamesPlayed": 26,
+            "wins": 9,
+            "losses": 7,
+            "era": 3.23,
+            "inningsPitched": "139.1",
+            "strikeOuts": 122,
+            "hits": 144,
+            "baseOnBalls": 25,
+            "homeRuns": 12,
+            "saves": 0,
+            "whip": 1.213
+          }
+        },
+        {
+          "season": "2026",
+          "team": {
+            "name": "한화"
+          },
+          "stat": {
+            "gamesPlayed": 25,
+            "wins": 9,
+            "losses": 6,
+            "era": 3.88,
+            "inningsPitched": "134.2",
+            "strikeOuts": 115,
+            "hits": 136,
+            "baseOnBalls": 20,
+            "homeRuns": 10,
+            "saves": 0,
+            "whip": 1.158
+          }
+        }
+      ],
+      "url": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Total.aspx?playerId=76715",
+      "mlb": null
+    },
+    {
+      "id": "kelly",
+      "fullName": "메릴 켈리",
+      "english": "Merrill Kelly",
+      "team": null,
+      "birthDate": null,
+      "group": "pitching",
+      "rows": [
+        {
+          "season": "2018",
+          "team": {
+            "name": "SK"
+          },
+          "stat": {
+            "gamesPlayed": 28,
+            "wins": 12,
+            "losses": 7,
+            "era": 4.09,
+            "inningsPitched": "158.1",
+            "strikeOuts": 161,
+            "hits": 152,
+            "baseOnBalls": 47,
+            "homeRuns": 18,
+            "saves": 0,
+            "whip": 1.257
+          }
+        }
+      ],
+      "url": "https://www.baseball-reference.com/register/player.fcgi?id=kelly-003ken",
+      "mlb": 518876
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+BASEBALL 365 V2 업데이트 안내
+
+이 ZIP은 기존 저장소에 덮어쓰는 업데이트 패치입니다. 압축을 풀고 index.html, app.js, style.css와 data 폴더를 저장소 최상위에 업로드하세요. data 폴더에는 새 kbo_players.json만 들어 있습니다. 기존 data/news.json, scripts, .github/workflows는 삭제하거나 덮어쓰지 마세요. GitHub Actions에서 Deploy Baseball 365가 성공한 후 Refresh baseball headlines를 수동 실행하세요.
+
+MLB는 외부 API 연결이 필요하며 KBO는 내장 6명의 일부 또는 전체 제공 시즌 스냅샷만 포함합니다. WHAT IF?는 실제 인접 시즌 이동 사례의 변화율을 적용하는 소표본 환산 실험이며, 역방향은 변화율 역수를 사용합니다. 검증된 예측 모델이 아닙니다. JavaScript 구문 및 계산 테스트 완료, 브라우저 실행 및 실시간 API 테스트는 환경 접근 제한으로 완료되지 않았습니다.
