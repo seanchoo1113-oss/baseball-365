@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-03T02:30:29.843431+00:00",
+  "updated": "2026-12-03T04:39:37.414465+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "NPB’s Chunichi Dragons Re-Sign Kyle Muller",
+      "url": "https://www.mlbtraderumors.com/2026/12/npbs-chunichi-dragons-re-sign-kyle-muller.html",
+      "date": "2026-12-03T04:02:44+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "The Latest On A Brandon Lowe/Pirates Reunion",
+      "url": "https://www.mlbtraderumors.com/2026/12/the-latest-on-a-brandon-lowe-pirates-reunion.html",
+      "date": "2026-12-03T02:57:40+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "뉴스핌",
+      "kind": "언론 보도 모음",
+      "title": "[프로야구] 포지션별 최고 별 누구…8일 KBO 골든글러브 시상식 - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBxQXAtT2FOeDBiVzljWUU3dXpodTE4SGRTcU5oZXpBb1B4enVBN3d4NXIxeEpMNkZFNTJFb0NxSmpFZjdwcFJmVHl3OXcteGtXY1cwWUYwTkRnNGsz?oc=5",
+      "date": "2026-12-03T02:34:00+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -218,22 +245,13 @@
       "date": "2026-12-02T04:59:01+00:00"
     },
     {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Brewers Trade Garrett Stallings To Astros",
-      "url": "https://www.mlbtraderumors.com/2026/12/brewers-trade-garrett-stallings-to-astros.html",
-      "date": "2026-12-02T04:58:51+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Mets Sign Carson Benge To Eight-Year Contract Extension",
-      "url": "https://www.mlbtraderumors.com/2026/12/mets-carson-benge-agree-to-extension.html",
-      "date": "2026-12-02T04:55:38+00:00"
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "연합뉴스",
+      "kind": "언론 보도 모음",
+      "title": "KBO, 윈터미팅 개최…MLB 등 전문가 초빙 강연 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kNlUwSU1tM1RCUnAxaTYyOXBjMk9nNVZxaGdXbmREN0RJMy02c1NLN0tpMThfclJEOHNUQVQ5bG9wS3h4QUc1a0V1UVR4eTkzQWhFdm4wTURNLWl1aTRTRdIBYEFVX3lxTE1kNlUwSU1tM1RCUnAxaTYyOXBjMk9nNVZxaGdXbmREN0RJMy02c1NLN0tpMThfclJEOHNUQVQ5bG9wS3h4QUc1a0V1UVR4eTkzQWhFdm4wTURNLWl1aTRTRQ?oc=5",
+      "date": "2026-12-02T02:54:45+00:00"
     },
     {
       "league": "MLB",
@@ -301,20 +319,20 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "뉴스신",
+      "publisher": "연합뉴스",
       "kind": "언론 보도 모음",
-      "title": "제43회 KBO 야구인 골프대회, KIA 이범호 감독 우승 - 뉴스신",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wYlBGTmc0cm5iS0F5blIyRUUwOEpUQlJSR1pXS0l1OVFYSUo2WlkydDBjU24zTDU1NldsYkVpMUctOWJSeU50Qmc3Vnl4RFhIUHRsUFh6UXNtWGFMRnhLNUdTYXcwNGZ3S0pxS0otSDdwZ9IBckFVX3lxTE0wYlBGTmc0cm5iS0F5blIyRUUwOEpUQlJSR1pXS0l1OVFYSUo2WlkydDBjU24zTDU1NldsYkVpMUctOWJSeU50Qmc3Vnl4RFhIUHRsUFh6UXNtWGFMRnhLNUdTYXcwNGZ3S0pxS0otSDdwZw?oc=5",
-      "date": "2026-12-01T12:20:52+00:00"
+      "title": "박해민 프로야구선수협회장 \"ABS 조정 의견 내년 초 KBO에 전달\" - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vQ21aVWlCREF6RWJrRkYyMmgybkN6d1U3QUdQSU9JdlVyeVpzbGtBdDlYZnFhUU1INDlTQnVXN0w3R2NoNGttN0p4S21FNjVTYmV4aWpneW5hYjjSAWBBVV95cUxPMnQ3WFdtYi10bUhKWWY0RjRNUVVQUUkwWEV4aGhVTUE3Zk0zelN6MkV5eE9uQkE4cm5ncmpVZ01vOFk1ZDhCMFdXc1pKMHYwakJqMU5WZTRFT3lNTGVCdTM?oc=5",
+      "date": "2026-12-01T06:20:01+00:00"
     },
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
       "publisher": "연합뉴스",
       "kind": "언론 보도 모음",
-      "title": "박해민 프로야구선수협회장 \"ABS 조정 의견 내년 초 KBO에 전달\" - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vQ21aVWlCREF6RWJrRkYyMmgybkN6d1U3QUdQSU9JdlVyeVpzbGtBdDlYZnFhUU1INDlTQnVXN0w3R2NoNGttN0p4S21FNjVTYmV4aWpneW5hYjjSAWBBVV95cUxPMnQ3WFdtYi10bUhKWWY0RjRNUVVQUUkwWEV4aGhVTUE3Zk0zelN6MkV5eE9uQkE4cm5ncmpVZ01vOFk1ZDhCMFdXc1pKMHYwakJqMU5WZTRFT3lNTGVCdTM?oc=5",
-      "date": "2026-12-01T06:20:01+00:00"
+      "title": "고종욱, 연봉 1억원에 프로야구 키움과 계약…8년 만에 복귀 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QSW5ieF9iUnJVV2tpeHFYTncyWFZXSl9OU1ktNFZCZ2ZaQ2hFa2xNcm1EamtNVG5Nc3BXRXI3NlgxU09lZEN1cjNDQmhSRXlLcFhwbWpKcFpiZFRHUlM3MdIBYEFVX3lxTE9QSW5ieF9iUnJVV2tpeHFYTncyWFZXSl9OU1ktNFZCZ2ZaQ2hFa2xNcm1EamtNVG5Nc3BXRXI3NlgxU09lZEN1cjNDQmhSRXlLcFhwbWpKcFpiZFRHUlM3MQ?oc=5",
+      "date": "2026-12-01T05:10:34+00:00"
     },
     {
       "league": "KBO",
@@ -400,15 +418,6 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "뉴시스",
-      "kind": "언론 보도 모음",
-      "title": "KIA 이범호 감독, 제43회 KBO 야구인 골프대회 우승 - 뉴시스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wZG52WkFxZURYSjFmVTZMRkl3MklBdk0ySGQ0UWd6RXVocV81aEdLTEwyRzRrREtqbzc2V1RVcWdHOFJPMHNTbWNjbnhmY19keVVLTkg0czFTZ3djOHVlX9IBeEFVX3lxTFBaUVlta09TR2RCMmZ5clZ0clVYQ1VKczRvUzRBUEk5cFhYa0hJSTZzUDc2YnRvZFNQY2xUQUY4MVZjUFF5YnB0WWstVmxHd3I5d3BKQXdXNEhYbXpKODZJWnhhQzRWMGZrNmVwUTRDUmtaR2k4Z21YMw?oc=5",
-      "date": "2026-11-30T07:54:58+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "스타뉴스",
       "kind": "언론 보도 모음",
       "title": "이범호 KIA 감독, 제43회 KBO 야구인 골프대회 우승... 최다 버디상까지 '2관왕' - 스타뉴스",
@@ -432,15 +441,6 @@
       "title": "KIA 이범호 감독, KBO 야구인 골프대회 우승⋯버디 5개로 최다버디상도 - 이투데이",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1OUHd1TjhGb3BNN2MtSy1NYWhxSTdRTEc1bVAydjVQbTE1YjJEN1BPVFV5R1paWGxQemRBRUZwVFFocElmR0I2Q2NPT3dkSFYtVUE1aw?oc=5",
       "date": "2026-11-30T07:20:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "뉴스1",
-      "kind": "언론 보도 모음",
-      "title": "프로야구 LG, KBO리그 최초 해외 협업 상품 팝업 행사 - 뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5PRWVqaWVUaXh2dWR3VDF6QTZHbEgtOXN0Zk1NbElrWGZVTXlNLUhwOGRYeEJmTU9HMUtvR2JUYVJJd3pDV2lYS1gzLWZHZUNwdE80bHE2aw?oc=5",
-      "date": "2026-11-30T06:35:09+00:00"
     },
     {
       "league": "KBO",
@@ -472,20 +472,20 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "강원도민일보",
+      "kind": "언론 보도 모음",
+      "title": "‘강원 야구 새 역사’ 정준재 KBO 수비상 시상대 우뚝 - 강원도민일보",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Pamt0SFJENzJwcFEyanF5VmRndjVEamhNZHg4TkZKVWhBQzA1eTZneE43MWxSWDRBdHdOWFdzRGE5eUlZUWxRRW0wRjRlc0Z3eGFPMVVaZzlidE5GNl9GUnZuM0tBYlk?oc=5",
+      "date": "2026-11-26T15:02:01+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "경기일보",
       "kind": "언론 보도 모음",
       "title": "KT 위즈, KBO 투타 5개 부문 타이틀 석권…‘수원 야구’ 자존심 지켰다 - 경기일보",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxcUhDU09VVmZfMDhnbmZVRmRTc3ljUzZYM2pJb0duUEQzV0dlQmRpa0NRQW5EZGR6SVRrRGFFMDYwdWhjdTdUTGVqNDJXX3ZXYkYzaHhtRi00Tlk?oc=5",
       "date": "2026-11-26T08:08:55+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "조선일보",
-      "kind": "언론 보도 모음",
-      "title": "양의지 이후 16년 만에… ‘20홈런 포수’ 허인서, 신인왕 품었다 - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOGw3T1FlZlJ2U0owT3FrNEFTZlZ1MG5QX2QzRzhBYUQyaGpIdGlPcmgxS1ZwamxOTi10YVBjUEFKZVZyam1FZFRORjMweGxBblhCVGxnVTRURlBHQjNvTEhaUnRvUzBDbGI5cV9La1NndjBCY1RRaWhlQlJCS3NQQUJPTQ?oc=5",
-      "date": "2026-11-26T08:03:34+00:00"
     },
     {
       "league": "KBO",
