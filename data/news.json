@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-03T12:37:47.712846+00:00",
+  "updated": "2026-12-03T16:39:18.100514+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Giants Sign Carlos Estévez, Nick Mears, Six Others To Minor League Deals",
+      "url": "https://www.mlbtraderumors.com/2026/12/giants-sign-carlos-estevez-nick-mears-several-others-minor-league-deals.html",
+      "date": "2026-12-03T15:57:55+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "The Opener: Labor Comments, Rule 5 Draft, Tatis",
+      "url": "https://www.mlbtraderumors.com/2026/12/the-opener-labor-comments-rule-5-draft-tatis.html",
+      "date": "2026-12-03T14:46:06+00:00"
+    },
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
@@ -9,6 +27,15 @@
       "title": "네이버와 경쟁하는 ‘구글’... 1000만 야구팬 잡으려고 KBO와 손잡았어요 - 조선일보",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ3V0YVRHWFBVR19LSDBoOWxMMmp5UVk2aW5OMVpCVWNOeFI3X0xTLTZaWVhsdVpOOF9fREYxdERVd2RfTWtWNm1hYU5PQm9JVjgyZnZQY3NzY1J6V3hBcmxnMDVxbzhkYnZIRVVpTVA3cmxrMnQxalRaa1NmcmtuS3ZUb3J1TWo3UVBDcjVncnU3azBt?oc=5",
       "date": "2026-12-03T08:04:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "뉴스핌",
+      "kind": "언론 보도 모음",
+      "title": "[프로야구] 두산 정수빈, 2026 KBO 페어플레이어상 수상자 선정 - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBwOEZqTTBZSzRjc0ROTEhEd1ZoX3JfQVlhYllNRVVuUnV4T3E0dXk0azY2aGVLR3lxWmY4MkhHc19WUDE2b2hSdEswRmxqazFHOWdfanBuZFY5NklS?oc=5",
+      "date": "2026-12-03T07:57:00+00:00"
     },
     {
       "league": "MLB",
@@ -139,29 +166,11 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "보안뉴스",
-      "kind": "언론 보도 모음",
-      "title": "ADT캡스, ‘2026 KBO 수비상’ 시상하며 야구의 ‘지키는 힘’으로 물리보안 가치 확산 - 보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00QVpiNjhVZzJOWnB2ZHdXTncyNFhNNTh1TkN4RjVVUFZSUmdKel94WTZCOXVYRGs0UDMyVkJoVFM5SlExd2xKMEo0eDJ5aHFiZktGUFVTUUp0MGxERWVCZXVKZEJGVk00aDU0?oc=5",
-      "date": "2026-12-02T13:41:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "뉴스핌",
       "kind": "언론 보도 모음",
       "title": "[프로야구] KBO, 윈터미팅 개최…각 분야 전문가 초빙해 韓 야구 성장 논의 - 뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBuQnZoSWZORUI0RXlRQW1mN3FOUjJrc1FhdE5hVFVTX3c3WXBXazNMTlpCWG9yM1hYVXFOTERlZlRMV0Ric1BKek1uUGVSdHhzVlRQMFhrczd0Y0xT?oc=5",
       "date": "2026-12-02T08:58:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Australian Baseball League now available on MLB.TV",
-      "url": "https://www.mlb.com/news/australian-baseball-league-on-mlb-tv-for-2026-27-season",
-      "date": "2026-12-02T05:30:00+00:00"
     },
     {
       "league": "MLB",
@@ -204,6 +213,15 @@
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
+      "title": "Australian Baseball League now available on MLB.TV",
+      "url": "https://www.mlb.com/news/australian-baseball-league-on-mlb-tv-for-2026-27-season",
+      "date": "2026-12-02T05:30:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
       "title": "FAQ on CBA negotiations between MLB and MLBPA",
       "url": "https://www.mlb.com/news/why-is-there-a-lockout-in-mlb-2026-27",
       "date": "2026-12-02T05:05:34+00:00"
@@ -216,15 +234,6 @@
       "title": "More CBA updates and information",
       "url": "https://www.mlb.com/level-the-playing-field",
       "date": "2026-12-02T05:05:26+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Major League Baseball Implements Lockout",
-      "url": "https://www.mlbtraderumors.com/2026/12/major-league-baseball-to-implement-lockout-when-cba-expires.html",
-      "date": "2026-12-02T05:01:09+00:00"
     },
     {
       "league": "MLB",
@@ -243,15 +252,6 @@
       "title": "A note about our website content",
       "url": "https://www.mlb.com/news/a-note-about-our-website-content",
       "date": "2026-12-02T05:01:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Padres Acquire Jarren Duran",
-      "url": "https://www.mlbtraderumors.com/2026/12/padres-to-acquire-jarren-duran.html",
-      "date": "2026-12-02T04:59:01+00:00"
     },
     {
       "league": "MLB",
@@ -400,6 +400,15 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "미디어펜",
+      "kind": "언론 보도 모음",
+      "title": "KIA 이범호 감독 우승! KBO 야구인 골프대회 개최, 메달리스트는 LG 염경엽 감독 - 미디어펜",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1PTzlWY0NZb1NFS3htbXJ0amlqMUZSb0FlTkotYjBhN2tuMG1UcEEzdXlkREU4MEx5MTdPOGo2NW9UVVpHUllQTnd3b3E4d3BFczJteNIBWEFVX3lxTE13NFdJZ1V6MGVnYnVPRkJ6VkJwNmY2TVJuZ1Fud05GMGFURElEQldsZVk5UXNiMDg3SW1PeGRBWXg2WUJmY2p0cnhuTUJncHpkcmxmMzdEeUQ?oc=5",
+      "date": "2026-11-30T08:16:52+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "뉴시스",
       "kind": "언론 보도 모음",
       "title": "KIA 이범호 감독, 제43회 KBO 야구인 골프대회 우승 - 뉴시스",
@@ -454,6 +463,15 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "시사파일",
+      "kind": "언론 보도 모음",
+      "title": "제43회 KBO 야구인 골프대회 개최 - 시사파일",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBRa2RaOXhfUVh2dWtVZk85bXlVUVdTdkVra1ltNVpyeHdiLXl6SnlWR3NRMHN6Zy1BNXRTRWhkSFFtaE1XX3NjMkc2UnE3SGlCZ0xVRTI4TEU0M3R3VWhmU1VzbWoyNzR5X0M3QUlYM2xZUdIBckFVX3lxTFBRa2RaOXhfUVh2dWtVZk85bXlVUVdTdkVra1ltNVpyeHdiLXl6SnlWR3NRMHN6Zy1BNXRTRWhkSFFtaE1XX3NjMkc2UnE3SGlCZ0xVRTI4TEU0M3R3VWhmU1VzbWoyNzR5X0M3QUlYM2xZUQ?oc=5",
+      "date": "2026-11-30T03:43:41+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "스포츠조선",
       "kind": "언론 보도 모음",
       "title": "[포토] 제43회 KBO 야구인 골프대회 개최 - 스포츠조선",
@@ -463,11 +481,11 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "SPOTV NEWS",
+      "publisher": "보안뉴스",
       "kind": "언론 보도 모음",
-      "title": "KBO 야구인 골프대회 올해도 개최…10개 구단 감독-코치-선수 등 참가 - SPOTV NEWS",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kNllPY2RZbjNOODhuQWVpLUlDT3hOajAtT2hTbG5EcGtlUWpBTkE5Z2ZfT2J4b2h5R0Fac0VWU1R0dTVNS2hzdXhhcVAtNmpBa3IwbDRoekFUOEJDTk9ySDd2X3RNb0RnR2xYSHloSU8?oc=5",
-      "date": "2026-11-29T07:58:09+00:00"
+      "title": "ADT캡스, ‘2026 KBO 수비상’ 시상하며 야구의 ‘지키는 힘’으로 물리보안 가치 확산 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00QVpiNjhVZzJOWnB2ZHdXTncyNFhNNTh1TkN4RjVVUFZSUmdKel94WTZCOXVYRGs0UDMyVkJoVFM5SlExd2xKMEo0eDJ5aHFiZktGUFVTUUp0MGxERWVCZXVKZEJGVk00aDU0?oc=5",
+      "date": "2026-11-30T02:00:20+00:00"
     },
     {
       "league": "KBO",
@@ -477,24 +495,6 @@
       "title": "[프로야구] KBO, 서울·수원·부산서 유소년 지도자 역량 강화 세미나 개최 - 뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZZFpNYktaRkRNSjM5X0d5eFRpc0xOTzNncWpKRk5pMG9nMjc3em5qdEk0WFlNV0ZwYThaU0lVTDRzNXZSS2xmakp2Ny1XNHBydy1LQWxNSmswenR6?oc=5",
       "date": "2026-11-27T07:08:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "뉴스핌",
-      "kind": "언론 보도 모음",
-      "title": "[프로야구] KBO, 유망주 성장 돕는 '2026 넥스트레벨 캠프' 마무리 - 뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ycmExaEFzb1hSTXdvMUo0NGkzYlJoY3FCOUEwWUdMLXRsdWM3T3ZmM1ZIWHptWmQ0ektMOWYtcjdFOHJxVXR2RFB3YmkzVDNHeVQ0YzdLOGZWSjc2?oc=5",
-      "date": "2026-11-27T06:49:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "강원도민일보",
-      "kind": "언론 보도 모음",
-      "title": "‘강원 야구 새 역사’ 정준재 KBO 수비상 시상대 우뚝 - 강원도민일보",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Pamt0SFJENzJwcFEyanF5VmRndjVEamhNZHg4TkZKVWhBQzA1eTZneE43MWxSWDRBdHdOWFdzRGE5eUlZUWxRRW0wRjRlc0Z3eGFPMVVaZzlidE5GNl9GUnZuM0tBYlk?oc=5",
-      "date": "2026-11-26T15:02:01+00:00"
     },
     {
       "league": "MLB",
