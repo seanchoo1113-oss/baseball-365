@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T04:39:37.414465+00:00",
+  "updated": "2026-12-03T08:59:34.712521+00:00",
   "items": [
     {
       "league": "MLB",
@@ -150,8 +150,8 @@
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
-      "title": "Play Daily Walkoff: Trivia about your favorite team, 7 days a week",
-      "url": "https://www.mlb.com/news/daily-walkoff-trivia-about-your-favorite-team",
+      "title": "Australian Baseball League now available on MLB.TV",
+      "url": "https://www.mlb.com/news/australian-baseball-league-on-mlb-tv-for-2026-27-season",
       "date": "2026-12-02T05:30:00+00:00"
     },
     {
@@ -159,8 +159,8 @@
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
-      "title": "Australian Baseball League now available on MLB.TV",
-      "url": "https://www.mlb.com/news/australian-baseball-league-on-mlb-tv-for-2026-27-season",
+      "title": "Play Daily Walkoff: Trivia about your favorite team, 7 days a week",
+      "url": "https://www.mlb.com/news/daily-walkoff-trivia-about-your-favorite-team",
       "date": "2026-12-02T05:30:00+00:00"
     },
     {
@@ -267,15 +267,6 @@
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
-      "title": "The best baseball players born on Dec. 2",
-      "url": "https://www.mlb.com/news/baseball-birthdays-for-december-2",
-      "date": "2026-12-01T19:22:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
       "title": "Posey, Lester headline 14 newcomers to Hall of Fame ballot",
       "url": "https://www.mlb.com/news/2027-hall-of-fame-ballot-debuts",
       "date": "2026-12-01T18:44:00+00:00"
@@ -315,6 +306,15 @@
       "title": "프로야구선수협회 \"ABS 조정 의견 내년 초 KBO에 전달\" - YTN",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kMmU3dUlfRk5WdlJrbEZWNW5QbG1XdWYydFd1LUVNa2IyZF9KMDdhYVZLenBLWnNoUVZTeFVmd25LcXRCdDdrM1dWQmljYjhuYVRKX1pnN3NKLWhaclRSbWdzVW5nQVFMS2pEZXpfdDNJX3RNd3c?oc=5",
       "date": "2026-12-01T14:41:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "The best baseball players born on Dec. 3",
+      "url": "https://www.mlb.com/news/baseball-birthdays-for-december-3",
+      "date": "2026-12-01T09:31:00+00:00"
     },
     {
       "league": "KBO",
@@ -506,5 +506,10 @@
       "date": "2026-11-24T04:13:00+00:00"
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "source": "Google 뉴스 검색",
+      "message": "HTTP Error 429: Too Many Requests"
+    }
+  ]
 }
