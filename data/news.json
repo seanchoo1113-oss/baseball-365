@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-04T17:22:33.790024+00:00",
+  "updated": "2026-12-04T19:29:21.727745+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Reds Agree To Minor League Deal With Orlando Arcia",
+      "url": "https://www.mlbtraderumors.com/2026/12/reds-sign-orlando-arcia-pj-higgins-cj-van-eyk.html",
+      "date": "2026-12-04T17:48:42+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -227,15 +236,6 @@
       "date": "2026-12-03T15:57:55+00:00"
     },
     {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "The Opener: Labor Comments, Rule 5 Draft, Tatis",
-      "url": "https://www.mlbtraderumors.com/2026/12/the-opener-labor-comments-rule-5-draft-tatis.html",
-      "date": "2026-12-03T14:46:06+00:00"
-    },
-    {
       "league": "KBO",
       "source": "Google 뉴스 검색",
       "publisher": "조선일보",
@@ -391,15 +391,6 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "YTN",
-      "kind": "언론 보도 모음",
-      "title": "프로야구선수협회 \"ABS 조정 의견 내년 초 KBO에 전달\" - YTN",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBpUzZHaEtweHp2bUlfbTVVNHFNSlhFb3NHSml4UTEzUVRMdFhablVpQjVaNzBEdnU2MmN6ZTVvUXVZcXg5S1N1MEdzRkVUUk5yWGtpcjJDTGFZWDFpdGc?oc=5",
-      "date": "2026-12-01T14:41:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "연합뉴스",
       "kind": "언론 보도 모음",
       "title": "박해민 프로야구선수협회장 \"ABS 조정 의견 내년 초 KBO에 전달\" - 연합뉴스",
@@ -414,6 +405,15 @@
       "title": "제43회 KBO 야구인 골프대회, KIA 이범호 감독 우승 - 한방통신사",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BV1p6YnBXamw0dlJJVDVRQUhaLVZ4UzliVE1ZTTMwWTVoNHlKUHl6WmloYjV1ZUJUTmZQbzdLcHQ0SHNzTDRzdHF3cnE1MDNJcVkwQVo2UHpFcWc?oc=5",
       "date": "2026-12-01T06:11:23+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "연합뉴스",
+      "kind": "언론 보도 모음",
+      "title": "고종욱, 연봉 1억원에 프로야구 키움과 계약…8년 만에 복귀 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QSW5ieF9iUnJVV2tpeHFYTncyWFZXSl9OU1ktNFZCZ2ZaQ2hFa2xNcm1EamtNVG5Nc3BXRXI3NlgxU09lZEN1cjNDQmhSRXlLcFhwbWpKcFpiZFRHUlM3MdIBYEFVX3lxTE9QSW5ieF9iUnJVV2tpeHFYTncyWFZXSl9OU1ktNFZCZ2ZaQ2hFa2xNcm1EamtNVG5Nc3BXRXI3NlgxU09lZEN1cjNDQmhSRXlLcFhwbWpKcFpiZFRHUlM3MQ?oc=5",
+      "date": "2026-12-01T05:10:34+00:00"
     },
     {
       "league": "KBO",
