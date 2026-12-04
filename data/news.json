@@ -1,6 +1,51 @@
 {
-  "updated": "2026-12-04T15:27:06.134031+00:00",
+  "updated": "2026-12-04T17:22:33.790024+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Are You A Current Or Former MLB Player?",
+      "url": "https://www.mlbtraderumors.com/2026/12/are-you-a-current-or-former-mlb-player-2.html",
+      "date": "2026-12-04T17:21:41+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "1 memorable cult hero from every team",
+      "url": "https://www.mlb.com/news/cult-heroes-for-all-30-major-league-teams",
+      "date": "2026-12-04T17:08:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Yankees Add Joe Espada To Player Development Department",
+      "url": "https://www.mlbtraderumors.com/2026/12/yankees-hire-joe-espada-player-development-senior-director.html",
+      "date": "2026-12-04T16:27:41+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Groundbreaking exec Alderson a worthy Hall of Fame candidate",
+      "url": "https://www.mlb.com/news/sandy-alderson-baseball-hall-of-fame-case",
+      "date": "2026-12-04T16:20:38+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "The 18th-inning swing that still holds special place in Astros history",
+      "url": "https://www.mlb.com/news/remembering-chris-burke-homer-in-game-4-of-2005-nlds",
+      "date": "2026-12-04T16:12:44+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -12,12 +57,30 @@
     },
     {
       "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "These MiLB ballparks are spreading cheer with truly impressive holiday lights shows",
+      "url": "https://www.mlb.com/news/minor-league-teams-holiday-lights-display-2026",
+      "date": "2026-12-04T15:03:06+00:00"
+    },
+    {
+      "league": "MLB",
       "source": "MLB Trade Rumors",
       "publisher": "MLB Trade Rumors",
       "kind": "이적시장 보도",
       "title": "The Opener: This Day In Baseball, Marte, Padres",
       "url": "https://www.mlbtraderumors.com/2026/12/the-opener-this-day-in-baseball-marte-padres.html",
       "date": "2026-12-04T14:43:23+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Buehrle didn't need flash to be worthy of Hall of Fame",
+      "url": "https://www.mlb.com/news/mark-buehrle-career-hall-of-fame-worthy",
+      "date": "2026-12-04T11:15:00+00:00"
     },
     {
       "league": "KBO",
@@ -195,36 +258,9 @@
       "source": "Google 뉴스 검색",
       "publisher": "연합뉴스",
       "kind": "언론 보도 모음",
-      "title": "프로야구 두산 정수빈, 골든글러브 시상식서 페어플레이상 수상 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAyZ3FFMW1LRkV4dElzVXZaMTN5Zi00S2RYWmw2RXRXeEV4UkhJOVRWalFWcElBUUFONUlrVExSVktueHBWWGJVemdVR1FlS3U0ZF9Ga2NSUTljV2pMSUlPdNIBYEFVX3lxTFAyZ3FFMW1LRkV4dElzVXZaMTN5Zi00S2RYWmw2RXRXeEV4UkhJOVRWalFWcElBUUFONUlrVExSVktueHBWWGJVemdVR1FlS3U0ZF9Ga2NSUTljV2pMSUlPdA?oc=5",
-      "date": "2026-12-03T06:15:56+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "연합뉴스",
-      "kind": "언론 보도 모음",
       "title": "구자욱, SSG와 8년 총액 308억원 FA 계약…KBO 역대 최고액 - 연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoVUdJSnVEUHVCZXNfTmhDLXVySm03NEYzQkt4Y0N5bnFHMW1hdXJYSDRzb2ExeFlaTEFwWS1tUDJYQTg3a25MZTBkN2l3RnFfLUZJdzJFVEw4V1nSAWBBVV95cUxQT0s3NFlrZkNMUUs3YUY1NXBLc3RBZElMQVJ3Sm1zcGx0N29USzNfdkR2c1JOUE9qUE1QR0ctZ0lxbVRzQVc0MjJQTW14MHdkQjNSNzdEWmpXaHVMd2k5WVM?oc=5",
       "date": "2026-12-03T05:36:26+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "NPB’s Chunichi Dragons Re-Sign Kyle Muller",
-      "url": "https://www.mlbtraderumors.com/2026/12/npbs-chunichi-dragons-re-sign-kyle-muller.html",
-      "date": "2026-12-03T04:02:44+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "The Latest On A Brandon Lowe/Pirates Reunion",
-      "url": "https://www.mlbtraderumors.com/2026/12/the-latest-on-a-brandon-lowe-pirates-reunion.html",
-      "date": "2026-12-03T02:57:40+00:00"
     },
     {
       "league": "KBO",
@@ -382,6 +418,15 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "천지일보",
+      "kind": "언론 보도 모음",
+      "title": "[야구] KBO, 2027년 보류 선수 명단 공시… 롯데 최다 62명 - 천지일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42NTAwNGlJX29RVU1ZUGdfS0k2cW1KS3kyRG1xeWdtUGlDWWQwRFFQbzZCclJhZjhIYkhrTHJhdWJvVHJteHFvMk92aWZ2V25xZnJGeTJjOVd3cTEwWnZ5Z2NKN3Y1SjhScmc?oc=5",
+      "date": "2026-12-01T03:47:42+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "뉴스핌",
       "kind": "언론 보도 모음",
       "title": "KIA 이범호 감독, KBO 야구인 골프대회 우승…최다 버디상까지 2관왕 - 뉴스핌",
@@ -474,15 +519,6 @@
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
-      "title": "1 memorable cult hero from every team",
-      "url": "https://www.mlb.com/news/cult-heroes-for-all-30-major-league-teams",
-      "date": "2026-11-16T19:23:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
       "title": "Lester lands on HOF ballot with interesting choice for voters",
       "url": "https://www.mlb.com/news/jon-lester-case-for-baseball-hall-of-fame",
       "date": "2026-11-16T17:06:29+00:00"
@@ -497,10 +533,5 @@
       "date": "2026-11-06T14:16:48+00:00"
     }
   ],
-  "errors": [
-    {
-      "source": "Google 뉴스 검색",
-      "message": "HTTP Error 429: Too Many Requests"
-    }
-  ]
+  "errors": []
 }
