@@ -1,6 +1,42 @@
 {
-  "updated": "2026-12-04T02:42:06.956399+00:00",
+  "updated": "2026-12-04T05:30:33.786034+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "The best baseball players born on Dec. 4",
+      "url": "https://www.mlb.com/news/baseball-birthdays-for-december-4",
+      "date": "2026-12-04T05:00:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Padres, Twins Showed Interest In Ketel Marte Prior To Lockout",
+      "url": "https://www.mlbtraderumors.com/2026/12/ketel-marte-trade-rumors-padres-twins-orioles-jackson-holliday-diamondbacks.html",
+      "date": "2026-12-04T04:30:57+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "10 moments that defined Lee Smith's career",
+      "url": "https://www.mlb.com/news/lee-smith-top-career-moments",
+      "date": "2026-12-04T04:23:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "This Date In Transactions History: The Mariners & Phillies Swing A Win-Win Trade",
+      "url": "https://www.mlbtraderumors.com/2026/12/this-date-in-transactions-history-the-mariners-phillies-swing-a-win-win-trade.html",
+      "date": "2026-12-04T03:48:24+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -54,15 +90,6 @@
       "title": "Royals, Steven Wilson Agree To Minor League Deal",
       "url": "https://www.mlbtraderumors.com/2026/12/royals-steven-wilson-agree-to-minor-league-deal.html",
       "date": "2026-12-03T19:28:57+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Padres, Twins Showed Interest In Ketel Marte Prior To Lockout",
-      "url": "https://www.mlbtraderumors.com/2026/12/ketel-marte-trade-rumors-padres-twins-orioles-jackson-holliday-diamondbacks.html",
-      "date": "2026-12-03T18:17:57+00:00"
     },
     {
       "league": "MLB",
@@ -173,15 +200,6 @@
       "date": "2026-12-02T23:45:15+00:00"
     },
     {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Rule 5 Draft Postponed Indefinitely",
-      "url": "https://www.mlbtraderumors.com/2026/12/rule-5-draft-postponed-indefinitely.html",
-      "date": "2026-12-02T22:50:18+00:00"
-    },
-    {
       "league": "KBO",
       "source": "Google 뉴스 검색",
       "publisher": "뉴스핌",
@@ -191,13 +209,13 @@
       "date": "2026-12-02T08:58:00+00:00"
     },
     {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "시사IN",
-      "kind": "언론 보도 모음",
-      "title": "롯데 34년 무관, 각본 같은 승리… 2026 KBO 올해의 장면들 [경기장의 안과 밖] - 시사IN",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XNldnUVRBemRIN3ZiWS14bG1NRjRQU2J3b3dUNDdabl9JZTA1RUx1NU82RFF1NmJDN2tTX29pMlo0cDV1dHFUUXBVMG5MX2t0dlBiM0UxdU5LRWk1QS1VM0hOaTdOUkx2a1E?oc=5",
-      "date": "2026-12-02T08:25:00+00:00"
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Australian Baseball League now available on MLB.TV",
+      "url": "https://www.mlb.com/news/australian-baseball-league-on-mlb-tv-for-2026-27-season",
+      "date": "2026-12-02T05:30:00+00:00"
     },
     {
       "league": "MLB",
@@ -236,13 +254,22 @@
       "date": "2026-12-02T05:30:00+00:00"
     },
     {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Australian Baseball League now available on MLB.TV",
-      "url": "https://www.mlb.com/news/australian-baseball-league-on-mlb-tv-for-2026-27-season",
-      "date": "2026-12-02T05:30:00+00:00"
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "이투데이",
+      "kind": "언론 보도 모음",
+      "title": "'45홈런' 김도영, KBO MVP 이어 프로야구대상⋯구자욱ㆍ곽빈도 수상 - 이투데이",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5vcERENzV1M0wtVUVOOVFYZ1N5VllsNkZ2LW1qOVhSUXZFXzJfN21rckhhMEZKWjl0XzZNQ3p1NkJ6OEVQLWItbXg2S0gtcEZMeFdjTQ?oc=5",
+      "date": "2026-12-02T04:58:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "연합뉴스",
+      "kind": "언론 보도 모음",
+      "title": "KBO, 윈터미팅 개최…MLB 등 전문가 초빙 강연 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oN1ZqN2FYZW1NMGI4QXRUd2NxU0ZHcXZpRkwyQXA3cVhJSkpRZFhQaXZ0MkVDYkFNbnpNOGdjZmtXZzI4Z0prYUJ5ZmdNMFJYUUxQV0ZDMDhOWlHSAWBBVV95cUxNZDZVMElNbTNUQlJwMWk2MjlwYzJPZzVWcWhnV25kRDdESTMtNnNTSzdLaTE4X3JSRDhzVEFUOWxvcEt4eEFHNWtFdVFUeHk5M0FoRXZuME1ETS1pdWk0U0U?oc=5",
+      "date": "2026-12-02T02:54:45+00:00"
     },
     {
       "league": "MLB",
@@ -281,13 +308,22 @@
       "date": "2026-12-01T16:28:47+00:00"
     },
     {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "The best baseball players born on Dec. 3",
-      "url": "https://www.mlb.com/news/baseball-birthdays-for-december-3",
-      "date": "2026-12-01T09:31:00+00:00"
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "YTN",
+      "kind": "언론 보도 모음",
+      "title": "프로야구선수협회 \"ABS 조정 의견 내년 초 KBO에 전달\" - YTN",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kMmU3dUlfRk5WdlJrbEZWNW5QbG1XdWYydFd1LUVNa2IyZF9KMDdhYVZLenBLWnNoUVZTeFVmd25LcXRCdDdrM1dWQmljYjhuYVRKX1pnN3NKLWhaclRSbWdzVW5nQVFMS2pEZXpfdDNJX3RNd3c?oc=5",
+      "date": "2026-12-01T14:41:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "뉴스신",
+      "kind": "언론 보도 모음",
+      "title": "제43회 KBO 야구인 골프대회, KIA 이범호 감독 우승 - 뉴스신",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wYlBGTmc0cm5iS0F5blIyRUUwOEpUQlJSR1pXS0l1OVFYSUo2WlkydDBjU24zTDU1NldsYkVpMUctOWJSeU50Qmc3Vnl4RFhIUHRsUFh6UXNtWGFMRnhLNUdTYXcwNGZ3S0pxS0otSDdwZ9IBckFVX3lxTE0wYlBGTmc0cm5iS0F5blIyRUUwOEpUQlJSR1pXS0l1OVFYSUo2WlkydDBjU24zTDU1NldsYkVpMUctOWJSeU50Qmc3Vnl4RFhIUHRsUFh6UXNtWGFMRnhLNUdTYXcwNGZ3S0pxS0otSDdwZw?oc=5",
+      "date": "2026-12-01T12:20:52+00:00"
     },
     {
       "league": "KBO",
@@ -301,38 +337,11 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "한방통신사",
-      "kind": "언론 보도 모음",
-      "title": "제43회 KBO 야구인 골프대회, KIA 이범호 감독 우승 - 한방통신사",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BV1p6YnBXamw0dlJJVDVRQUhaLVZ4UzliVE1ZTTMwWTVoNHlKUHl6WmloYjV1ZUJUTmZQbzdLcHQ0SHNzTDRzdHF3cnE1MDNJcVkwQVo2UHpFcWc?oc=5",
-      "date": "2026-12-01T06:11:23+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "연합뉴스",
       "kind": "언론 보도 모음",
       "title": "고종욱, 연봉 1억원에 프로야구 키움과 계약…8년 만에 복귀 - 연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QSW5ieF9iUnJVV2tpeHFYTncyWFZXSl9OU1ktNFZCZ2ZaQ2hFa2xNcm1EamtNVG5Nc3BXRXI3NlgxU09lZEN1cjNDQmhSRXlLcFhwbWpKcFpiZFRHUlM3MdIBYEFVX3lxTE9QSW5ieF9iUnJVV2tpeHFYTncyWFZXSl9OU1ktNFZCZ2ZaQ2hFa2xNcm1EamtNVG5Nc3BXRXI3NlgxU09lZEN1cjNDQmhSRXlLcFhwbWpKcFpiZFRHUlM3MQ?oc=5",
       "date": "2026-12-01T05:10:34+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "천지일보",
-      "kind": "언론 보도 모음",
-      "title": "[야구] KBO, 2027년 보류 선수 명단 공시… 롯데 최다 62명 - 천지일보",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42NTAwNGlJX29RVU1ZUGdfS0k2cW1KS3kyRG1xeWdtUGlDWWQwRFFQbzZCclJhZjhIYkhrTHJhdWJvVHJteHFvMk92aWZ2V25xZnJGeTJjOVd3cTEwWnZ5Z2NKN3Y1SjhScmc?oc=5",
-      "date": "2026-12-01T03:47:42+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "잉크뉴스",
-      "kind": "언론 보도 모음",
-      "title": "프로야구 전력 재편 본격화…KBO 보류선수 568명, 롯데 최다 62명 - 잉크뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9WZWp5NTlUbG8wdmJvUTRoYThLX0pBbjUwNGxycW1oWm1hb0k0MWljaTkxc3p4aXVzXzVmeHZLbnFzcEM3WnBYOVh2cE1lTXJPRmNob0x3b3AtU2FWYm1obE54d284Zw?oc=5",
-      "date": "2026-12-01T02:09:00+00:00"
     },
     {
       "league": "KBO",
@@ -367,7 +376,7 @@
       "publisher": "연합뉴스",
       "kind": "언론 보도 모음",
       "title": "KBO, 2027년 보류 선수 명단 공시…롯데 최다 62명 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBeElQSEdsLWlNdTVjbkFEOE5mQmFScGVhaEV2X0Z0ZUhuQ29JeG5VRUZTWVFOdHlON2tEOWdQTzk2dnBidlV3X2l0Y1ZMOWg3dUIwQ2JJR0U3T191d0RXT9IBYEFVX3lxTFBBeElQSEdsLWlNdTVjbkFEOE5mQmFScGVhaEV2X0Z0ZUhuQ29JeG5VRUZTWVFOdHlON2tEOWdQTzk2dnBidlV3X2l0Y1ZMOWg3dUIwQ2JJR0U3T191d0RXTw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DZWNSNTI0MExGLUkwUWh4ZzdXcWxYTDVyeWo2a0p5dUZodFN0WmV0bzhUemJpREd5TlhSVmQ3dHlVYVpQaHZxemtkZUlIVUNfLU40Uk9PbDc5U2PSAWBBVV95cUxQQXhJUEhHbC1pTXU1Y25BRDhOZkJhUnBlYWhFdl9GdGVIbkNvSXhuVUVGU1lRTnR5TjdrRDlnUE85NnZwYnZVd19pdGNWTDloN3VCMENiSUdFN09fdXdEV08?oc=5",
       "date": "2026-11-30T09:09:59+00:00"
     },
     {
