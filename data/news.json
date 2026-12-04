@@ -1,6 +1,42 @@
 {
-  "updated": "2026-12-04T05:30:33.786034+00:00",
+  "updated": "2026-12-04T07:48:39.312918+00:00",
   "items": [
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "뉴스핌",
+      "kind": "언론 보도 모음",
+      "title": "[프로야구] KBO 윈터미팅 성료…2027시즌 운영·발전 방안 논의 - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83cWxwd1JFZzlrREZBUkpVNklkbnFhRVhEZTBsZVpaMnlVQ2tUck9tNlRkVmNzcGRpWFQ5VUZ4ZlQzcHRNZmlId3RQNV91RG90ekdtTGFwMzZiOWwy?oc=5",
+      "date": "2026-12-04T07:38:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "연합뉴스",
+      "kind": "언론 보도 모음",
+      "title": "KBO 윈터미팅 종료…AI·소비 트렌드 등 전문가 강연 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uNF9qRmZJQmY1d1JSUy1fS3NfMjUxVU9vUUtYVXQzOVVIOGRWZFkzc2lJMDV5T0NkSlBtM3R0VWM0d0l6TDZPUHFxN0hEVEhfY0d2eWpYS3M3bklSYWZuS9IBYEFVX3lxTE1uNF9qRmZJQmY1d1JSUy1fS3NfMjUxVU9vUUtYVXQzOVVIOGRWZFkzc2lJMDV5T0NkSlBtM3R0VWM0d0l6TDZPUHFxN0hEVEhfY0d2eWpYS3M3bklSYWZuSw?oc=5",
+      "date": "2026-12-04T05:59:43+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "머니투데이",
+      "kind": "언론 보도 모음",
+      "title": "야구팬들 설렌다! KBO 벌써 2027시즌 운영 계획 사업 논의…2026 윈터미팅 성황리 종료 - 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10ZkZUZDB3NDFzX29zWGowelY0S1d2czlYcFlwNl95WWo4SFZFam9VRHgyQkYxdnhWOTBCVmZZNVNMSmFZeVhlTmFGai1KUEMzd084MkFoTkFoZ3o1YWN2S3dJWS1EV3dLRGfSAW9BVV95cUxOaHBqM09DX1NRc29Pck42R2tzZ1llYWlNdGVVal8yOWk4TWNQaGdJVkdESnZFdkVxLXN5Ry1yNHZzbHdXUl85TFNaNi1rdUxLcjhjYmtVajFkeElkR2NSY0JBSGtkNW9Da0E0VlRYbUk?oc=5",
+      "date": "2026-12-04T05:40:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Support MLBTR With A Trade Rumors Front Office Subscription",
+      "url": "https://www.mlbtraderumors.com/2026/12/support-mlbtr-with-a-trade-rumors-front-office-subscription-6.html",
+      "date": "2026-12-04T05:00:51+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB.com",
@@ -45,15 +81,6 @@
       "title": "NPB’s Hiroshima Carp Sign Easton McGee, Re-Sign Elehuris Montero",
       "url": "https://www.mlbtraderumors.com/2026/12/npbs-hiroshima-carp-sign-easton-mcgee-re-sign-elehuris-montero.html",
       "date": "2026-12-04T01:27:20+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Support MLBTR With A Trade Rumors Front Office Subscription",
-      "url": "https://www.mlbtraderumors.com/2026/12/support-mlbtr-with-a-trade-rumors-front-office-subscription-6.html",
-      "date": "2026-12-04T00:39:51+00:00"
     },
     {
       "league": "MLB",
@@ -202,11 +229,29 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "머니투데이",
+      "kind": "언론 보도 모음",
+      "title": "'MLB·日 전문가까지 총출동' KBO 윈터미팅 개최, 울산 웨일즈 포함 250명 모여 한국 야구 미래 논의한다 - 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90NHlnUFM0eENLQ3VwSVp6aXlzU25HRldQV0U1X2FKT1k4MFg0UkdxanhwbWJCWHpsUzBHQjM4M0VJc0hvbWlBVmk2aU96VlhOZVJqb1ZrTGpZZzRLWjU0MkN1bXk0X2VpVnVXV3Q1c9IBb0FVX3lxTE90NHlnUFM0eENLQ3VwSVp6aXlzU25HRldQV0U1X2FKT1k4MFg0UkdxanhwbWJCWHpsUzBHQjM4M0VJc0hvbWlBVmk2aU96VlhOZVJqb1ZrTGpZZzRLWjU0MkN1bXk0X2VpVnVXV3Q1cw?oc=5",
+      "date": "2026-12-02T13:01:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "뉴스핌",
       "kind": "언론 보도 모음",
       "title": "[프로야구] KBO, 윈터미팅 개최…각 분야 전문가 초빙해 韓 야구 성장 논의 - 뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBuQnZoSWZORUI0RXlRQW1mN3FOUjJrc1FhdE5hVFVTX3c3WXBXazNMTlpCWG9yM1hYVXFOTERlZlRMV0Ric1BKek1uUGVSdHhzVlRQMFhrczd0Y0xT?oc=5",
       "date": "2026-12-02T08:58:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "시사IN",
+      "kind": "언론 보도 모음",
+      "title": "롯데 34년 무관, 각본 같은 승리… 2026 KBO 올해의 장면들 [경기장의 안과 밖] - 시사IN",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XNldnUVRBemRIN3ZiWS14bG1NRjRQU2J3b3dUNDdabl9JZTA1RUx1NU82RFF1NmJDN2tTX29pMlo0cDV1dHFUUXBVMG5MX2t0dlBiM0UxdU5LRWk1QS1VM0hOaTdOUkx2a1E?oc=5",
+      "date": "2026-12-02T08:25:00+00:00"
     },
     {
       "league": "MLB",
@@ -268,7 +313,7 @@
       "publisher": "연합뉴스",
       "kind": "언론 보도 모음",
       "title": "KBO, 윈터미팅 개최…MLB 등 전문가 초빙 강연 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oN1ZqN2FYZW1NMGI4QXRUd2NxU0ZHcXZpRkwyQXA3cVhJSkpRZFhQaXZ0MkVDYkFNbnpNOGdjZmtXZzI4Z0prYUJ5ZmdNMFJYUUxQV0ZDMDhOWlHSAWBBVV95cUxNZDZVMElNbTNUQlJwMWk2MjlwYzJPZzVWcWhnV25kRDdESTMtNnNTSzdLaTE4X3JSRDhzVEFUOWxvcEt4eEFHNWtFdVFUeHk5M0FoRXZuME1ETS1pdWk0U0U?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kNlUwSU1tM1RCUnAxaTYyOXBjMk9nNVZxaGdXbmREN0RJMy02c1NLN0tpMThfclJEOHNUQVQ5bG9wS3h4QUc1a0V1UVR4eTkzQWhFdm4wTURNLWl1aTRTRdIBYEFVX3lxTE1kNlUwSU1tM1RCUnAxaTYyOXBjMk9nNVZxaGdXbmREN0RJMy02c1NLN0tpMThfclJEOHNUQVQ5bG9wS3h4QUc1a0V1UVR4eTkzQWhFdm4wTURNLWl1aTRTRQ?oc=5",
       "date": "2026-12-02T02:54:45+00:00"
     },
     {
@@ -306,15 +351,6 @@
       "title": "Remembering '27 HOF candidates as prospects",
       "url": "https://www.mlb.com/news/2027-hall-of-fame-candidates-as-prospects",
       "date": "2026-12-01T16:28:47+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "YTN",
-      "kind": "언론 보도 모음",
-      "title": "프로야구선수협회 \"ABS 조정 의견 내년 초 KBO에 전달\" - YTN",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kMmU3dUlfRk5WdlJrbEZWNW5QbG1XdWYydFd1LUVNa2IyZF9KMDdhYVZLenBLWnNoUVZTeFVmd25LcXRCdDdrM1dWQmljYjhuYVRKX1pnN3NKLWhaclRSbWdzVW5nQVFMS2pEZXpfdDNJX3RNd3c?oc=5",
-      "date": "2026-12-01T14:41:00+00:00"
     },
     {
       "league": "KBO",
@@ -373,15 +409,6 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "연합뉴스",
-      "kind": "언론 보도 모음",
-      "title": "KBO, 2027년 보류 선수 명단 공시…롯데 최다 62명 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DZWNSNTI0MExGLUkwUWh4ZzdXcWxYTDVyeWo2a0p5dUZodFN0WmV0bzhUemJpREd5TlhSVmQ3dHlVYVpQaHZxemtkZUlIVUNfLU40Uk9PbDc5U2PSAWBBVV95cUxQQXhJUEhHbC1pTXU1Y25BRDhOZkJhUnBlYWhFdl9GdGVIbkNvSXhuVUVGU1lRTnR5TjdrRDlnUE85NnZwYnZVd19pdGNWTDloN3VCMENiSUdFN09fdXdEV08?oc=5",
-      "date": "2026-11-30T09:09:59+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "마이데일리",
       "kind": "언론 보도 모음",
       "title": "`가을야구 마지막 무대는 못갔지만` 이범호 KIA 감독, KBO 야구인 골프대회 미소 - 마이데일리",
@@ -418,15 +445,6 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "이투데이",
-      "kind": "언론 보도 모음",
-      "title": "KIA 이범호 감독, KBO 야구인 골프대회 우승⋯버디 5개로 최다버디상도 - 이투데이",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1OUHd1TjhGb3BNN2MtSy1NYWhxSTdRTEc1bVAydjVQbTE1YjJEN1BPVFV5R1paWGxQemRBRUZwVFFocElmR0I2Q2NPT3dkSFYtVUE1aw?oc=5",
-      "date": "2026-11-30T07:20:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "뉴스1",
       "kind": "언론 보도 모음",
       "title": "프로야구 LG, KBO리그 최초 해외 협업 상품 팝업 행사 - 뉴스1",
@@ -441,24 +459,6 @@
       "title": "[포토] 류지현 감독, KBO 야구인 골프대회 참석 - 스포츠조선",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1OWGh1Ym4yNDVmajhkQnc5RUJhcWZHVjhKRlY5dHhOUmFBZTMzYnE0aWVrZ2h0cUxPXzFsbTV3U0NBQS1WLVNENXBBTmFQT3IzWjNDMnlEc0RRN3FtS3FBd1JxMWQ4N1NHUzdGZWV4M05HekhHVnBsSmFMRFVmZw?oc=5",
       "date": "2026-11-30T03:43:43+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "뉴스핌",
-      "kind": "언론 보도 모음",
-      "title": "[프로야구] KBO, 서울·수원·부산서 유소년 지도자 역량 강화 세미나 개최 - 뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZZFpNYktaRkRNSjM5X0d5eFRpc0xOTzNncWpKRk5pMG9nMjc3em5qdEk0WFlNV0ZwYThaU0lVTDRzNXZSS2xmakp2Ny1XNHBydy1LQWxNSmswenR6?oc=5",
-      "date": "2026-11-27T07:08:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "뉴스핌",
-      "kind": "언론 보도 모음",
-      "title": "[프로야구] KBO, 유망주 성장 돕는 '2026 넥스트레벨 캠프' 마무리 - 뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ycmExaEFzb1hSTXdvMUo0NGkzYlJoY3FCOUEwWUdMLXRsdWM3T3ZmM1ZIWHptWmQ0ektMOWYtcjdFOHJxVXR2RFB3YmkzVDNHeVQ0YzdLOGZWSjc2?oc=5",
-      "date": "2026-11-27T06:49:00+00:00"
     },
     {
       "league": "MLB",
