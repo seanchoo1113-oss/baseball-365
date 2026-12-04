@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-04T13:42:08.417000+00:00",
+  "updated": "2026-12-04T15:27:06.134031+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "MLBPA Sets Lockout Stipends For Players",
+      "url": "https://www.mlbtraderumors.com/2026/12/mlbpa-stipends-225k-per-year-2028.html",
+      "date": "2026-12-04T15:13:52+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "The Opener: This Day In Baseball, Marte, Padres",
+      "url": "https://www.mlbtraderumors.com/2026/12/the-opener-this-day-in-baseball-marte-padres.html",
+      "date": "2026-12-04T14:43:23+00:00"
+    },
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
@@ -216,24 +234,6 @@
       "title": "[프로야구] 포지션별 최고 별 누구…8일 KBO 골든글러브 시상식 - 뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBxQXAtT2FOeDBiVzljWUU3dXpodTE4SGRTcU5oZXpBb1B4enVBN3d4NXIxeEpMNkZFNTJFb0NxSmpFZjdwcFJmVHl3OXcteGtXY1cwWUYwTkRnNGsz?oc=5",
       "date": "2026-12-03T02:34:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Yankees, Greg Jones Agree To Minor League Deal",
-      "url": "https://www.mlbtraderumors.com/2026/12/yankees-greg-jones-agree-to-minor-league-deal.html",
-      "date": "2026-12-03T01:21:19+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Athletics Sign George Valera To Minor League Deal",
-      "url": "https://www.mlbtraderumors.com/2026/12/athletics-sign-george-valera-to-minor-league-deal.html",
-      "date": "2026-12-02T23:45:15+00:00"
     },
     {
       "league": "KBO",
@@ -497,5 +497,10 @@
       "date": "2026-11-06T14:16:48+00:00"
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "source": "Google 뉴스 검색",
+      "message": "HTTP Error 429: Too Many Requests"
+    }
+  ]
 }
