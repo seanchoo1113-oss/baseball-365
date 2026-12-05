@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T07:37:26.727333+00:00",
+  "updated": "2026-12-05T09:13:35.927671+00:00",
   "items": [
     {
       "league": "MLB",
@@ -337,6 +337,15 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "기호일보",
+      "kind": "언론 보도 모음",
+      "title": "프로야구 골든글러브 시상식, 8일 서울 롯데호텔서 개최 - 기호일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAxQ0tjSlg4NUlCV3dsUlQzc29jU0NGN215eVRNVjJiSjlDMGVwWGNjVDlBQUNXWnA5VDFnZE1ET1pFaEItZXZ0MXJaaDdDdDhZLWo1TFJVdl9sYTJ2aGFqSDA3MkFuYkRBa1VuNVJjSQ?oc=5",
+      "date": "2026-12-03T01:34:07+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "뉴스핌",
       "kind": "언론 보도 모음",
       "title": "[프로야구] KBO, 윈터미팅 개최…각 분야 전문가 초빙해 韓 야구 성장 논의 - 뉴스핌",
@@ -445,24 +454,6 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "금강일보",
-      "kind": "언론 보도 모음",
-      "title": "2027 KBO FA 일정·현황 총정리 - 금강일보",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBlU0JPb2pldDJSclotM1lTNnQwRElkdWRZVTVpSEpHcG83dGFadlZMSW9zOXlrRWhaanI4VWtscUlmbm5ld04zMzVVaGprb20tUm9LbnJRWHdTOW9NSHdYWTdiRVkyU1Iwd0E?oc=5",
-      "date": "2026-12-01T04:25:56+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "연합뉴스",
-      "kind": "언론 보도 모음",
-      "title": "'슈퍼스타' 김도영, 프로야구 선수들이 뽑은 올해의 선수 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wN2tKTFFSbnFIajNzVXo2bEY2eVBJU1puVGhDMURNc283dDlzUWhiOU1HRjR2SjBMd09Ecm5iaTVKYS1SZXRsd29hSmUzc1NqclFacEdZaEZvMmtEc3FfYQ?oc=5",
-      "date": "2026-12-01T03:36:09+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "뉴스핌",
       "kind": "언론 보도 모음",
       "title": "KIA 이범호 감독, KBO 야구인 골프대회 우승…최다 버디상까지 2관왕 - 뉴스핌",
@@ -522,6 +513,15 @@
       "title": "이범호 KIA 감독, 제43회 KBO 야구인 골프대회 우승... 최다 버디상까지 '2관왕' - 머니투데이",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBoNFd6YVFHNWNOSS0zZVoyLXQzdHVNQ0JWeVlFMF9lbUc2NHh3TFJHWFJfdHp1SnNZbWF4N3FELWRnTUJ1eE1GaXZhMENXMW1PZ3dEeThIaURVb29OdTlaM0p2aXYzem4waVHSAW9BVV95cUxQRzFWZDdMNnNyM21Kdmw0aHFhTElPYmFGQ2FTVmFSbVBXZG9rcmFXYVI0d20tRFN6eVAwN3R0NVdHX1o5TnZpTXZ6ZE9iQm5fQU9VV3AxZkVWd2gyUS10dEs5Zmd0c0poMEVBWFgxODg?oc=5",
       "date": "2026-11-30T07:29:49+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "이투데이",
+      "kind": "언론 보도 모음",
+      "title": "KIA 이범호 감독, KBO 야구인 골프대회 우승⋯버디 5개로 최다버디상도 - 이투데이",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1OUHd1TjhGb3BNN2MtSy1NYWhxSTdRTEc1bVAydjVQbTE1YjJEN1BPVFV5R1paWGxQemRBRUZwVFFocElmR0I2Q2NPT3dkSFYtVUE1aw?oc=5",
+      "date": "2026-11-30T07:20:00+00:00"
     },
     {
       "league": "KBO",
