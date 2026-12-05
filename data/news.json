@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-05T11:13:13.418772+00:00",
+  "updated": "2026-12-05T13:28:40.957309+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Twins Sign Taj Bradley To Five-Year Extension",
+      "url": "https://www.mlbtraderumors.com/2026/12/twins-taj-bradley-extension.html",
+      "date": "2026-12-05T13:26:33+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB.com",
@@ -261,15 +270,6 @@
       "title": "10 moments that defined Lee Smith's career",
       "url": "https://www.mlb.com/news/lee-smith-top-career-moments",
       "date": "2026-12-04T04:23:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "This Date In Transactions History: The Mariners & Phillies Swing A Win-Win Trade",
-      "url": "https://www.mlbtraderumors.com/2026/12/this-date-in-transactions-history-the-mariners-phillies-swing-a-win-win-trade.html",
-      "date": "2026-12-04T03:48:24+00:00"
     },
     {
       "league": "MLB",
