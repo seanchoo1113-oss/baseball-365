@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-05T03:22:57.887087+00:00",
+  "updated": "2026-12-05T05:23:19.389334+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "The best baseball players born on Dec. 5",
+      "url": "https://www.mlb.com/news/baseball-birthdays-for-december-5",
+      "date": "2026-12-05T05:00:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "NPB’s Yakult Swallows Sign Garrett Acton, Nick Garcia",
+      "url": "https://www.mlbtraderumors.com/2026/12/npbs-yakult-swallows-sign-garrett-acton-nick-garcia.html",
+      "date": "2026-12-05T03:59:48+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -228,15 +246,6 @@
     },
     {
       "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "The best baseball players born on Dec. 4",
-      "url": "https://www.mlb.com/news/baseball-birthdays-for-december-4",
-      "date": "2026-12-04T05:00:00+00:00"
-    },
-    {
-      "league": "MLB",
       "source": "MLB Trade Rumors",
       "publisher": "MLB Trade Rumors",
       "kind": "이적시장 보도",
@@ -270,15 +279,6 @@
       "title": "5 reasons Dustin Pedroia belongs in the Hall of Fame",
       "url": "https://www.mlb.com/news/dustin-pedroia-hall-of-fame-case",
       "date": "2026-12-04T01:59:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "NPB’s Hiroshima Carp Sign Easton McGee, Re-Sign Elehuris Montero",
-      "url": "https://www.mlbtraderumors.com/2026/12/npbs-hiroshima-carp-sign-easton-mcgee-re-sign-elehuris-montero.html",
-      "date": "2026-12-04T01:27:20+00:00"
     },
     {
       "league": "KBO",
@@ -333,6 +333,15 @@
       "title": "[프로야구] 포지션별 최고 별 누구…8일 KBO 골든글러브 시상식 - 뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBxQXAtT2FOeDBiVzljWUU3dXpodTE4SGRTcU5oZXpBb1B4enVBN3d4NXIxeEpMNkZFNTJFb0NxSmpFZjdwcFJmVHl3OXcteGtXY1cwWUYwTkRnNGsz?oc=5",
       "date": "2026-12-03T02:34:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "기호일보",
+      "kind": "언론 보도 모음",
+      "title": "프로야구 골든글러브 시상식, 8일 서울 롯데호텔서 개최 - 기호일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAxQ0tjSlg4NUlCV3dsUlQzc29jU0NGN215eVRNVjJiSjlDMGVwWGNjVDlBQUNXWnA5VDFnZE1ET1pFaEItZXZ0MXJaaDdDdDhZLWo1TFJVdl9sYTJ2aGFqSDA3MkFuYkRBa1VuNVJjSQ?oc=5",
+      "date": "2026-12-03T01:34:07+00:00"
     },
     {
       "league": "KBO",
@@ -436,15 +445,6 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "뉴스신",
-      "kind": "언론 보도 모음",
-      "title": "제43회 KBO 야구인 골프대회, KIA 이범호 감독 우승 - 뉴스신",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wYlBGTmc0cm5iS0F5blIyRUUwOEpUQlJSR1pXS0l1OVFYSUo2WlkydDBjU24zTDU1NldsYkVpMUctOWJSeU50Qmc3Vnl4RFhIUHRsUFh6UXNtWGFMRnhLNUdTYXcwNGZ3S0pxS0otSDdwZ9IBckFVX3lxTE0wYlBGTmc0cm5iS0F5blIyRUUwOEpUQlJSR1pXS0l1OVFYSUo2WlkydDBjU24zTDU1NldsYkVpMUctOWJSeU50Qmc3Vnl4RFhIUHRsUFh6UXNtWGFMRnhLNUdTYXcwNGZ3S0pxS0otSDdwZw?oc=5",
-      "date": "2026-12-01T12:20:52+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "연합뉴스",
       "kind": "언론 보도 모음",
       "title": "박해민 프로야구선수협회장 \"ABS 조정 의견 내년 초 KBO에 전달\" - 연합뉴스",
@@ -454,11 +454,11 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "연합뉴스",
+      "publisher": "금강일보",
       "kind": "언론 보도 모음",
-      "title": "고종욱, 연봉 1억원에 프로야구 키움과 계약…8년 만에 복귀 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QSW5ieF9iUnJVV2tpeHFYTncyWFZXSl9OU1ktNFZCZ2ZaQ2hFa2xNcm1EamtNVG5Nc3BXRXI3NlgxU09lZEN1cjNDQmhSRXlLcFhwbWpKcFpiZFRHUlM3MdIBYEFVX3lxTE9QSW5ieF9iUnJVV2tpeHFYTncyWFZXSl9OU1ktNFZCZ2ZaQ2hFa2xNcm1EamtNVG5Nc3BXRXI3NlgxU09lZEN1cjNDQmhSRXlLcFhwbWpKcFpiZFRHUlM3MQ?oc=5",
-      "date": "2026-12-01T05:10:34+00:00"
+      "title": "2027 KBO FA 일정·현황 총정리 - 금강일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBlU0JPb2pldDJSclotM1lTNnQwRElkdWRZVTVpSEpHcG83dGFadlZMSW9zOXlrRWhaanI4VWtscUlmbm5ld04zMzVVaGprb20tUm9LbnJRWHdTOW9NSHdYWTdiRVkyU1Iwd0E?oc=5",
+      "date": "2026-12-01T04:25:56+00:00"
     },
     {
       "league": "KBO",
