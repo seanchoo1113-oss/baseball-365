@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-04T23:15:17.444999+00:00",
+  "updated": "2026-12-05T01:49:54.041900+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "White Sox, Jair Camargo Agree To Minor League Deal",
+      "url": "https://www.mlbtraderumors.com/2026/12/white-sox-jair-camargo-agree-to-minor-league-deal.html",
+      "date": "2026-12-05T01:19:26+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Orioles Sign Angel Perdomo To Minor League Deal",
+      "url": "https://www.mlbtraderumors.com/2026/12/orioles-sign-angel-perdomo-to-minor-league-deal.html",
+      "date": "2026-12-04T23:45:09+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Gentlemen, start your Turbo Tubs! Twins' affiliate launches new identity for '27",
+      "url": "https://www.mlb.com/news/twins-double-a-affiliate-unveils-turbo-tubs-logos",
+      "date": "2026-12-04T23:00:00+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -252,24 +279,6 @@
       "title": "Padres Sign Luis Rengifo, TJ Friedl, Sauryn Lao To Minor League Deals",
       "url": "https://www.mlbtraderumors.com/2026/12/padres-sign-luis-rengifo-tj-friedl-sauryn-lao-to-minor-league-deals.html",
       "date": "2026-12-03T23:20:03+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Dodgers Notes: Infield, Bullpen, Whatley",
-      "url": "https://www.mlbtraderumors.com/2026/12/dodgers-notes-infield-bullpen-whatley.html",
-      "date": "2026-12-03T21:25:03+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Mets To Sign Jyun-Yue Tseng To Minor League Deal",
-      "url": "https://www.mlbtraderumors.com/2026/12/mets-to-sign-jyun-yue-tseng-to-minor-league-deal.html",
-      "date": "2026-12-03T20:40:39+00:00"
     },
     {
       "league": "KBO",
