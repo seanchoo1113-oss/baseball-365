@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-05T15:01:44.493847+00:00",
+  "updated": "2026-12-05T17:09:37.463968+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "This Date In Transactions History: The Blue Jays/Padres 1990 Blockbuster",
+      "url": "https://www.mlbtraderumors.com/2026/12/this-date-in-transactions-history-the-blue-jays-padres-1990-blockbuster.html",
+      "date": "2026-12-05T16:21:24+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -255,15 +264,6 @@
     },
     {
       "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Support MLBTR With A Trade Rumors Front Office Subscription",
-      "url": "https://www.mlbtraderumors.com/2026/12/support-mlbtr-with-a-trade-rumors-front-office-subscription-6.html",
-      "date": "2026-12-04T05:00:51+00:00"
-    },
-    {
-      "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
@@ -445,20 +445,20 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "YTN",
+      "kind": "언론 보도 모음",
+      "title": "프로야구선수협회 \"ABS 조정 의견 내년 초 KBO에 전달\" - YTN",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBpUzZHaEtweHp2bUlfbTVVNHFNSlhFb3NHSml4UTEzUVRMdFhablVpQjVaNzBEdnU2MmN6ZTVvUXVZcXg5S1N1MEdzRkVUUk5yWGtpcjJDTGFZWDFpdGc?oc=5",
+      "date": "2026-12-01T14:41:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "연합뉴스",
       "kind": "언론 보도 모음",
       "title": "박해민 프로야구선수협회장 \"ABS 조정 의견 내년 초 KBO에 전달\" - 연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vQ21aVWlCREF6RWJrRkYyMmgybkN6d1U3QUdQSU9JdlVyeVpzbGtBdDlYZnFhUU1INDlTQnVXN0w3R2NoNGttN0p4S21FNjVTYmV4aWpneW5hYjjSAWBBVV95cUxPMnQ3WFdtYi10bUhKWWY0RjRNUVVQUUkwWEV4aGhVTUE3Zk0zelN6MkV5eE9uQkE4cm5ncmpVZ01vOFk1ZDhCMFdXc1pKMHYwakJqMU5WZTRFT3lNTGVCdTM?oc=5",
       "date": "2026-12-01T06:20:01+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "금강일보",
-      "kind": "언론 보도 모음",
-      "title": "2027 KBO FA 일정·현황 총정리 - 금강일보",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBlU0JPb2pldDJSclotM1lTNnQwRElkdWRZVTVpSEpHcG83dGFadlZMSW9zOXlrRWhaanI4VWtscUlmbm5ld04zMzVVaGprb20tUm9LbnJRWHdTOW9NSHdYWTdiRVkyU1Iwd0E?oc=5",
-      "date": "2026-12-01T04:25:56+00:00"
     },
     {
       "league": "KBO",
@@ -587,10 +587,5 @@
       "date": "2024-12-05T05:00:00+00:00"
     }
   ],
-  "errors": [
-    {
-      "source": "Google 뉴스 검색",
-      "message": "HTTP Error 429: Too Many Requests"
-    }
-  ]
+  "errors": []
 }
