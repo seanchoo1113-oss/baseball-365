@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T09:13:35.927671+00:00",
+  "updated": "2026-12-05T11:13:13.418772+00:00",
   "items": [
     {
       "league": "MLB",
@@ -454,6 +454,15 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "금강일보",
+      "kind": "언론 보도 모음",
+      "title": "2027 KBO FA 일정·현황 총정리 - 금강일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBlU0JPb2pldDJSclotM1lTNnQwRElkdWRZVTVpSEpHcG83dGFadlZMSW9zOXlrRWhaanI4VWtscUlmbm5ld04zMzVVaGprb20tUm9LbnJRWHdTOW9NSHdYWTdiRVkyU1Iwd0E?oc=5",
+      "date": "2026-12-01T04:25:56+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "뉴스핌",
       "kind": "언론 보도 모음",
       "title": "KIA 이범호 감독, KBO 야구인 골프대회 우승…최다 버디상까지 2관왕 - 뉴스핌",
@@ -486,15 +495,6 @@
       "title": "KBO, 2027년 보류 선수 명단 공시…롯데 최다 62명 - 연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DZWNSNTI0MExGLUkwUWh4ZzdXcWxYTDVyeWo2a0p5dUZodFN0WmV0bzhUemJpREd5TlhSVmQ3dHlVYVpQaHZxemtkZUlIVUNfLU40Uk9PbDc5U2PSAWBBVV95cUxQQXhJUEhHbC1pTXU1Y25BRDhOZkJhUnBlYWhFdl9GdGVIbkNvSXhuVUVGU1lRTnR5TjdrRDlnUE85NnZwYnZVd19pdGNWTDloN3VCMENiSUdFN09fdXdEV08?oc=5",
       "date": "2026-11-30T09:09:59+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "마이데일리",
-      "kind": "언론 보도 모음",
-      "title": "`가을야구 마지막 무대는 못갔지만` 이범호 KIA 감독, KBO 야구인 골프대회 미소 - 마이데일리",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoQUJWMlJkcWNneFZNUVVIdE1GQkQ2OVNsLW5EZlM2ZkVVT0lzVTdXX2VGTkhHT3FqMmVnYkVfQXBrOVhVaDFlZkNxdlM5QXFaRF96ZE5jUWlid0V4ZkZSQw?oc=5",
-      "date": "2026-11-30T08:38:12+00:00"
     },
     {
       "league": "KBO",
