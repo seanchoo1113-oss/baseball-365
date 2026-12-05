@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-05T19:16:48.036711+00:00",
+  "updated": "2026-12-05T21:06:07.710565+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Cubs Sign Four Players To Minor League Deals",
+      "url": "https://www.mlbtraderumors.com/2026/12/cubs-sign-four-players-to-minor-league-deals.html",
+      "date": "2026-12-05T21:01:29+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Yankees Have Shown Interest In Casey Schmitt",
+      "url": "https://www.mlbtraderumors.com/2026/12/yankees-have-shown-interest-in-casey-schmitt.html",
+      "date": "2026-12-05T20:05:31+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -174,30 +192,12 @@
     },
     {
       "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Are You A Current Or Former MLB Player?",
-      "url": "https://www.mlbtraderumors.com/2026/12/are-you-a-current-or-former-mlb-player-2.html",
-      "date": "2026-12-04T17:21:41+00:00"
-    },
-    {
-      "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
       "title": "1 memorable cult hero from every team",
       "url": "https://www.mlb.com/news/cult-heroes-for-all-30-major-league-teams",
       "date": "2026-12-04T17:08:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Yankees Add Joe Espada To Player Development Department",
-      "url": "https://www.mlbtraderumors.com/2026/12/yankees-hire-joe-espada-player-development-senior-director.html",
-      "date": "2026-12-04T16:27:41+00:00"
     },
     {
       "league": "MLB",
@@ -337,6 +337,15 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "기호일보",
+      "kind": "언론 보도 모음",
+      "title": "프로야구 골든글러브 시상식, 8일 서울 롯데호텔서 개최 - 기호일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAxQ0tjSlg4NUlCV3dsUlQzc29jU0NGN215eVRNVjJiSjlDMGVwWGNjVDlBQUNXWnA5VDFnZE1ET1pFaEItZXZ0MXJaaDdDdDhZLWo1TFJVdl9sYTJ2aGFqSDA3MkFuYkRBa1VuNVJjSQ?oc=5",
+      "date": "2026-12-03T01:34:07+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "뉴스핌",
       "kind": "언론 보도 모음",
       "title": "[프로야구] KBO, 윈터미팅 개최…각 분야 전문가 초빙해 韓 야구 성장 논의 - 뉴스핌",
@@ -450,15 +459,6 @@
       "title": "박해민 프로야구선수협회장 \"ABS 조정 의견 내년 초 KBO에 전달\" - 연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vQ21aVWlCREF6RWJrRkYyMmgybkN6d1U3QUdQSU9JdlVyeVpzbGtBdDlYZnFhUU1INDlTQnVXN0w3R2NoNGttN0p4S21FNjVTYmV4aWpneW5hYjjSAWBBVV95cUxPMnQ3WFdtYi10bUhKWWY0RjRNUVVQUUkwWEV4aGhVTUE3Zk0zelN6MkV5eE9uQkE4cm5ncmpVZ01vOFk1ZDhCMFdXc1pKMHYwakJqMU5WZTRFT3lNTGVCdTM?oc=5",
       "date": "2026-12-01T06:20:01+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "금강일보",
-      "kind": "언론 보도 모음",
-      "title": "2027 KBO FA 일정·현황 총정리 - 금강일보",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBlU0JPb2pldDJSclotM1lTNnQwRElkdWRZVTVpSEpHcG83dGFadlZMSW9zOXlrRWhaanI4VWtscUlmbm5ld04zMzVVaGprb20tUm9LbnJRWHdTOW9NSHdYWTdiRVkyU1Iwd0E?oc=5",
-      "date": "2026-12-01T04:25:56+00:00"
     },
     {
       "league": "KBO",
