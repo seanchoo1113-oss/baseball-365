@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-05T01:49:54.041900+00:00",
+  "updated": "2026-12-05T03:22:57.887087+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Cardinals To Hire Kyle Burris As Assistant GM",
+      "url": "https://www.mlbtraderumors.com/2026/12/cardinals-to-hire-kyle-burris-as-assistant-gm.html",
+      "date": "2026-12-05T02:42:53+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -36,6 +45,15 @@
       "title": "MLB Mailbag: Angels, Webb, Duran, Mariners, Pirates, DFA Limbo",
       "url": "https://www.mlbtraderumors.com/2026/12/mlb-mailbag-angels-webb-duran-mariners-pirates-dfa-limbo.html",
       "date": "2026-12-04T22:47:03+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Former saves leader Estévez among 13 Giants non-roster invitees",
+      "url": "https://www.mlb.com/news/giants-2027-spring-training-non-roster-invitees",
+      "date": "2026-12-04T22:13:31+00:00"
     },
     {
       "league": "MLB",
@@ -272,15 +290,6 @@
       "date": "2026-12-04T01:01:42+00:00"
     },
     {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Padres Sign Luis Rengifo, TJ Friedl, Sauryn Lao To Minor League Deals",
-      "url": "https://www.mlbtraderumors.com/2026/12/padres-sign-luis-rengifo-tj-friedl-sauryn-lao-to-minor-league-deals.html",
-      "date": "2026-12-03T23:20:03+00:00"
-    },
-    {
       "league": "KBO",
       "source": "Google 뉴스 검색",
       "publisher": "조선일보",
@@ -368,24 +377,6 @@
       "kind": "공식 매체",
       "title": "Every team's retired numbers",
       "url": "https://www.mlb.com/news/every-mlb-team-s-retired-numbers-c300753386",
-      "date": "2026-12-02T05:30:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Best debut season in each team's history",
-      "url": "https://www.mlb.com/news/best-debut-season-in-each-mlb-team-s-history",
-      "date": "2026-12-02T05:30:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "1 guy you forgot was ever on your favorite team",
-      "url": "https://www.mlb.com/news/each-mlb-team-s-players-you-forgot-played-for-them",
       "date": "2026-12-02T05:30:00+00:00"
     },
     {
@@ -555,15 +546,6 @@
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
-      "title": "The best season in every club's history",
-      "url": "https://www.mlb.com/news/best-regular-season-record-for-every-mlb-team-c293612050",
-      "date": "2026-11-24T04:13:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
       "title": "Lester lands on HOF ballot with interesting choice for voters",
       "url": "https://www.mlb.com/news/jon-lester-case-for-baseball-hall-of-fame",
       "date": "2026-11-16T17:06:29+00:00"
@@ -573,9 +555,36 @@
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
+      "title": "Is four-time World Series champ Bochy a HOF slam dunk?",
+      "url": "https://www.mlb.com/news/bruce-bochy-baseball-hall-of-fame-case",
+      "date": "2026-11-14T16:11:11+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Making the Hall of Fame case for the long, varied career of Bill White",
+      "url": "https://www.mlb.com/news/bill-white-case-for-hall-of-fame-on-contemporary-baseball-era-ballot",
+      "date": "2026-11-08T02:01:41+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
       "title": "Baker's illustrious résumé boasts clear case for Cooperstown",
       "url": "https://www.mlb.com/news/dusty-baker-case-to-be-voted-into-national-baseball-hall-of-fame",
       "date": "2026-11-06T14:16:48+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Reliever was traded for same HOFer -- twice",
+      "url": "https://www.mlb.com/news/rickey-henderson-eric-plunk-trades-history",
+      "date": "2024-12-05T05:00:00+00:00"
     }
   ],
   "errors": []
