@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T07:36:42.053382+00:00",
+  "updated": "2026-12-06T09:11:44.323963+00:00",
   "items": [
     {
       "league": "MLB",
@@ -171,6 +171,15 @@
       "title": "NPB’s Yakult Swallows Sign Garrett Acton, Nick Garcia",
       "url": "https://www.mlbtraderumors.com/2026/12/npbs-yakult-swallows-sign-garrett-acton-nick-garcia.html",
       "date": "2026-12-05T03:59:48+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "위키트리",
+      "kind": "언론 보도 모음",
+      "title": "KBO 최다 관중 행진이 안방으로…‘기프트’ 등 야구 드라마 5편 줄줄이 출격 - 위키트리",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pY3JSMkpLZFRicWdXZDFKdVlSd2dzaFBxeGZnY01rdGpfZVJjM2JzR0dWOFY5djg5bENGajJpLTRJdFBQdjZhS0NNYjRNMTV4clJKdHlB?oc=5",
+      "date": "2026-12-05T03:31:00+00:00"
     },
     {
       "league": "MLB",
@@ -373,15 +382,6 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "기호일보",
-      "kind": "언론 보도 모음",
-      "title": "프로야구 골든글러브 시상식, 8일 서울 롯데호텔서 개최 - 기호일보",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAxQ0tjSlg4NUlCV3dsUlQzc29jU0NGN215eVRNVjJiSjlDMGVwWGNjVDlBQUNXWnA5VDFnZE1ET1pFaEItZXZ0MXJaaDdDdDhZLWo1TFJVdl9sYTJ2aGFqSDA3MkFuYkRBa1VuNVJjSQ?oc=5",
-      "date": "2026-12-03T01:34:07+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "뉴스핌",
       "kind": "언론 보도 모음",
       "title": "[프로야구] KBO, 윈터미팅 개최…각 분야 전문가 초빙해 韓 야구 성장 논의 - 뉴스핌",
@@ -436,6 +436,15 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "일간스포츠",
+      "kind": "언론 보도 모음",
+      "title": "[포토]허구연 KBO총재, 마르디 메크르디 프로야구대상 격려사 - 일간스포츠",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QZVdSQWN4OVFHV0tmcTVfcmsyendCaXM0cUdoWlVwcTV5TERqLWppT3pxTy1UclBkVGZvNnFkNHJaTkU4cXptY1VrWXluN3BvMEk1YlplSjJZaFU?oc=5",
+      "date": "2026-12-02T02:39:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "YTN",
       "kind": "언론 보도 모음",
       "title": "프로야구선수협회 \"ABS 조정 의견 내년 초 KBO에 전달\" - YTN",
@@ -459,15 +468,6 @@
       "title": "2027 KBO FA 일정·현황 총정리 - 금강일보",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBlU0JPb2pldDJSclotM1lTNnQwRElkdWRZVTVpSEpHcG83dGFadlZMSW9zOXlrRWhaanI4VWtscUlmbm5ld04zMzVVaGprb20tUm9LbnJRWHdTOW9NSHdYWTdiRVkyU1Iwd0E?oc=5",
       "date": "2026-12-01T04:25:56+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "천지일보",
-      "kind": "언론 보도 모음",
-      "title": "[야구] KBO, 2027년 보류 선수 명단 공시… 롯데 최다 62명 - 천지일보",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42NTAwNGlJX29RVU1ZUGdfS0k2cW1KS3kyRG1xeWdtUGlDWWQwRFFQbzZCclJhZjhIYkhrTHJhdWJvVHJteHFvMk92aWZ2V25xZnJGeTJjOVd3cTEwWnZ5Z2NKN3Y1SjhScmc?oc=5",
-      "date": "2026-12-01T03:47:42+00:00"
     },
     {
       "league": "KBO",
@@ -535,11 +535,11 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "SPOTV NEWS",
+      "publisher": "미디어라이프 중부신문",
       "kind": "언론 보도 모음",
-      "title": "KBO 야구인 골프대회 올해도 개최…10개 구단 감독-코치-선수 등 참가 - SPOTV NEWS",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kNllPY2RZbjNOODhuQWVpLUlDT3hOajAtT2hTbG5EcGtlUWpBTkE5Z2ZfT2J4b2h5R0Fac0VWU1R0dTVNS2hzdXhhcVAtNmpBa3IwbDRoekFUOEJDTk9ySDd2X3RNb0RnR2xYSHloSU8?oc=5",
-      "date": "2026-11-29T07:58:09+00:00"
+      "title": "제43회 KBO 야구인 골프대회 개최 - 미디어라이프 중부신문",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1HY01uT19HamhiX3dRYzNrUkktQ0MzUThoUnZiMmlIbHBhSFJNUlg3NjFudnVyN2FDeVhKRXZmOWtzRUlMR0lCaEMtQXV1VFFVOHZTemJFWXpZdEYz?oc=5",
+      "date": "2026-11-29T23:50:09+00:00"
     },
     {
       "league": "MLB",
