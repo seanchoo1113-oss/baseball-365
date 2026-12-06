@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-05T23:02:01.318761+00:00",
+  "updated": "2026-12-06T01:36:34.363902+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Guardians Checked In With Austin Hedges",
+      "url": "https://www.mlbtraderumors.com/2026/12/guardians-checked-in-with-austin-hedges.html",
+      "date": "2026-12-06T01:26:13+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Twins Sign Ricky Vanasco To Minor League Deal",
+      "url": "https://www.mlbtraderumors.com/2026/12/twins-sign-ricky-vanasco-to-minor-league-deal.html",
+      "date": "2026-12-05T23:52:53+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -165,24 +183,6 @@
     },
     {
       "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Astros Announce Coaching Staff",
-      "url": "https://www.mlbtraderumors.com/2026/12/astros-announce-coaching-staff-2.html",
-      "date": "2026-12-04T21:35:04+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Reds Agree To Minor League Deal With Orlando Arcia",
-      "url": "https://www.mlbtraderumors.com/2026/12/reds-sign-orlando-arcia-pj-higgins-cj-van-eyk.html",
-      "date": "2026-12-04T21:15:42+00:00"
-    },
-    {
-      "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
@@ -243,6 +243,15 @@
       "title": "Buehrle didn't need flash to be worthy of Hall of Fame",
       "url": "https://www.mlb.com/news/mark-buehrle-career-hall-of-fame-worthy",
       "date": "2026-12-04T11:15:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "시사IN",
+      "kind": "언론 보도 모음",
+      "title": "롯데 34년 무관, 각본 같은 승리… 2026 KBO 올해의 장면들 [경기장의 안과 밖] - 시사IN",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XNldnUVRBemRIN3ZiWS14bG1NRjRQU2J3b3dUNDdabl9JZTA1RUx1NU82RFF1NmJDN2tTX29pMlo0cDV1dHFUUXBVMG5MX2t0dlBiM0UxdU5LRWk1QS1VM0hOaTdOUkx2a1E?oc=5",
+      "date": "2026-12-04T08:00:00+00:00"
     },
     {
       "league": "KBO",
@@ -321,15 +330,6 @@
       "source": "Google 뉴스 검색",
       "publisher": "연합뉴스",
       "kind": "언론 보도 모음",
-      "title": "프로야구 두산 정수빈, 골든글러브 시상식서 페어플레이상 수상 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAyZ3FFMW1LRkV4dElzVXZaMTN5Zi00S2RYWmw2RXRXeEV4UkhJOVRWalFWcElBUUFONUlrVExSVktueHBWWGJVemdVR1FlS3U0ZF9Ga2NSUTljV2pMSUlPdNIBYEFVX3lxTFAyZ3FFMW1LRkV4dElzVXZaMTN5Zi00S2RYWmw2RXRXeEV4UkhJOVRWalFWcElBUUFONUlrVExSVktueHBWWGJVemdVR1FlS3U0ZF9Ga2NSUTljV2pMSUlPdA?oc=5",
-      "date": "2026-12-03T06:15:56+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "연합뉴스",
-      "kind": "언론 보도 모음",
       "title": "구자욱, SSG와 8년 총액 308억원 FA 계약…KBO 역대 최고액 - 연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoVUdJSnVEUHVCZXNfTmhDLXVySm03NEYzQkt4Y0N5bnFHMW1hdXJYSDRzb2ExeFlaTEFwWS1tUDJYQTg3a25MZTBkN2l3RnFfLUZJdzJFVEw4V1nSAWBBVV95cUxQT0s3NFlrZkNMUUs3YUY1NXBLc3RBZElMQVJ3Sm1zcGx0N29USzNfdkR2c1JOUE9qUE1QR0ctZ0lxbVRzQVc0MjJQTW14MHdkQjNSNzdEWmpXaHVMd2k5WVM?oc=5",
       "date": "2026-12-03T05:36:26+00:00"
@@ -346,20 +346,29 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "기호일보",
+      "kind": "언론 보도 모음",
+      "title": "프로야구 골든글러브 시상식, 8일 서울 롯데호텔서 개최 - 기호일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAxQ0tjSlg4NUlCV3dsUlQzc29jU0NGN215eVRNVjJiSjlDMGVwWGNjVDlBQUNXWnA5VDFnZE1ET1pFaEItZXZ0MXJaaDdDdDhZLWo1TFJVdl9sYTJ2aGFqSDA3MkFuYkRBa1VuNVJjSQ?oc=5",
+      "date": "2026-12-03T01:34:07+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "머니투데이",
+      "kind": "언론 보도 모음",
+      "title": "'MLB·日 전문가까지 총출동' KBO 윈터미팅 개최, 울산 웨일즈 포함 250명 모여 한국 야구 미래 논의한다 - 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1fMnRXNE5udDdPWlo2elNpeEt1UjZ2aEJSd1I0c3BCOVVjQTctdzVkMlZkNk96amR1X2Ixa1VBQmRIbE91MEpDUTB4VG54NTM5RnN6ZFFzRmpnTGktc001bEw2SW5KbXZMSUHSAW9BVV95cUxPdDR5Z1BTNHhDS0N1cElaeml5c1NuR0ZXUFdFNV9hSk9ZODBYNFJHcWp4cG1iQlh6bFMwR0IzODNFSXNIb21pQVZpNmlPelZYTmVSam9Wa0xqWWc0S1o1NDJDdW15NF9laVZ1V1d0NXM?oc=5",
+      "date": "2026-12-02T13:01:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "뉴스핌",
       "kind": "언론 보도 모음",
       "title": "[프로야구] KBO, 윈터미팅 개최…각 분야 전문가 초빙해 韓 야구 성장 논의 - 뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBuQnZoSWZORUI0RXlRQW1mN3FOUjJrc1FhdE5hVFVTX3c3WXBXazNMTlpCWG9yM1hYVXFOTERlZlRMV0Ric1BKek1uUGVSdHhzVlRQMFhrczd0Y0xT?oc=5",
       "date": "2026-12-02T08:58:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "시사IN",
-      "kind": "언론 보도 모음",
-      "title": "롯데 34년 무관, 각본 같은 승리… 2026 KBO 올해의 장면들 [경기장의 안과 밖] - 시사IN",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XNldnUVRBemRIN3ZiWS14bG1NRjRQU2J3b3dUNDdabl9JZTA1RUx1NU82RFF1NmJDN2tTX29pMlo0cDV1dHFUUXBVMG5MX2t0dlBiM0UxdU5LRWk1QS1VM0hOaTdOUkx2a1E?oc=5",
-      "date": "2026-12-02T08:25:00+00:00"
     },
     {
       "league": "MLB",
@@ -513,15 +522,6 @@
       "title": "이범호 KIA 감독, 제43회 KBO 야구인 골프대회 우승... 최다 버디상까지 '2관왕' - 머니투데이",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBoNFd6YVFHNWNOSS0zZVoyLXQzdHVNQ0JWeVlFMF9lbUc2NHh3TFJHWFJfdHp1SnNZbWF4N3FELWRnTUJ1eE1GaXZhMENXMW1PZ3dEeThIaURVb29OdTlaM0p2aXYzem4waVHSAW9BVV95cUxQRzFWZDdMNnNyM21Kdmw0aHFhTElPYmFGQ2FTVmFSbVBXZG9rcmFXYVI0d20tRFN6eVAwN3R0NVdHX1o5TnZpTXZ6ZE9iQm5fQU9VV3AxZkVWd2gyUS10dEs5Zmd0c0poMEVBWFgxODg?oc=5",
       "date": "2026-11-30T07:29:49+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "이투데이",
-      "kind": "언론 보도 모음",
-      "title": "KIA 이범호 감독, KBO 야구인 골프대회 우승⋯버디 5개로 최다버디상도 - 이투데이",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1OUHd1TjhGb3BNN2MtSy1NYWhxSTdRTEc1bVAydjVQbTE1YjJEN1BPVFV5R1paWGxQemRBRUZwVFFocElmR0I2Q2NPT3dkSFYtVUE1aw?oc=5",
-      "date": "2026-11-30T07:20:00+00:00"
     },
     {
       "league": "KBO",
