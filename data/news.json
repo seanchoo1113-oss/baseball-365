@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-06T13:23:53.112636+00:00",
+  "updated": "2026-12-06T15:05:24.323443+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "The Opener: Dominican Winter League, Phillies, Civale",
+      "url": "https://www.mlbtraderumors.com/2026/12/the-opener-dominican-winter-league-phillies-civale.html",
+      "date": "2026-12-06T14:09:17+00:00"
+    },
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
@@ -189,15 +198,6 @@
       "title": "Cardinals To Hire Kyle Burris As Assistant GM",
       "url": "https://www.mlbtraderumors.com/2026/12/cardinals-to-hire-kyle-burris-as-assistant-gm.html",
       "date": "2026-12-05T02:42:53+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "White Sox, Jair Camargo Agree To Minor League Deal",
-      "url": "https://www.mlbtraderumors.com/2026/12/white-sox-jair-camargo-agree-to-minor-league-deal.html",
-      "date": "2026-12-05T01:19:26+00:00"
     },
     {
       "league": "MLB",
