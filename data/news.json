@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-06T21:07:50.483731+00:00",
+  "updated": "2026-12-06T23:03:53.430496+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "MLBTR Live Chat",
+      "url": "https://www.mlbtraderumors.com/2026/12/mlbtr-live-chat-929.html",
+      "date": "2026-12-06T21:37:55+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -63,6 +72,15 @@
       "title": "The Opener: Dominican Winter League, Phillies, Civale",
       "url": "https://www.mlbtraderumors.com/2026/12/the-opener-dominican-winter-league-phillies-civale.html",
       "date": "2026-12-06T14:09:17+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "경기신문",
+      "kind": "언론 보도 모음",
+      "title": "'황금장갑의 주인공은?' KBO 골든글러브 시상식 8일 개최 - 경기신문",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84c0pkaE1DelRNMEVaaDQ4c2JVOENKRmRnVGVud25ISmZCT0ZjV0pHbjFlcWR3c1B3SkZJNVJldzJVRWlTTi1EWEZRUFlxRUh3VkFPbzIxbVdFQVY1UEx5UkdR?oc=5",
+      "date": "2026-12-06T05:21:23+00:00"
     },
     {
       "league": "MLB",
@@ -189,24 +207,6 @@
       "title": "Mets Sign Dietrich Enns, Matt Canterino To Minor League Deals",
       "url": "https://www.mlbtraderumors.com/2026/12/mets-sign-dietrich-enns-matt-canterino-to-minor-league-deals.html",
       "date": "2026-12-05T18:28:57+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Orioles Notes: Rogers, Westburg, Coaching Staff",
-      "url": "https://www.mlbtraderumors.com/2026/12/orioles-notes-rogers-westburg-coaching-staff.html",
-      "date": "2026-12-05T17:32:29+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "위키트리",
-      "kind": "언론 보도 모음",
-      "title": "KBO 최다 관중 행진이 안방으로…‘기프트’ 등 야구 드라마 5편 줄줄이 출격 - 위키트리",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pY3JSMkpLZFRicWdXZDFKdVlSd2dzaFBxeGZnY01rdGpfZVJjM2JzR0dWOFY5djg5bENGajJpLTRJdFBQdjZhS0NNYjRNMTV4clJKdHlB?oc=5",
-      "date": "2026-12-05T03:31:00+00:00"
     },
     {
       "league": "MLB",
@@ -366,15 +366,6 @@
       "source": "Google 뉴스 검색",
       "publisher": "연합뉴스",
       "kind": "언론 보도 모음",
-      "title": "프로야구 두산 정수빈, 골든글러브 시상식서 페어플레이상 수상 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0S0ZtMTFqV3RwVzlJM3dGdnZFbGtCeUh1SFpFMEVJLVRQT1hzd3BlTnhua05NOUxLVUY2QThfa2NzX1UzSEFHTUNPSGY0SXJtVWFPcDkzb1RLdzTSAWBBVV95cUxQMmdxRTFtS0ZFeHRJc1V2WjEzeWYtNEtkWFpsNkV0V3hFeFJISTlUVmpRVnBJQVFBTjVJa1RMUlZLbnhwVlhiVXpnVUdRZUt1NGRfRmtjUlE5Y1dqTElJT3Q?oc=5",
-      "date": "2026-12-03T06:15:56+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "연합뉴스",
-      "kind": "언론 보도 모음",
       "title": "구자욱, SSG와 8년 총액 308억원 FA 계약…KBO 역대 최고액 - 연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoVUdJSnVEUHVCZXNfTmhDLXVySm03NEYzQkt4Y0N5bnFHMW1hdXJYSDRzb2ExeFlaTEFwWS1tUDJYQTg3a25MZTBkN2l3RnFfLUZJdzJFVEw4V1nSAWBBVV95cUxQT0s3NFlrZkNMUUs3YUY1NXBLc3RBZElMQVJ3Sm1zcGx0N29USzNfdkR2c1JOUE9qUE1QR0ctZ0lxbVRzQVc0MjJQTW14MHdkQjNSNzdEWmpXaHVMd2k5WVM?oc=5",
       "date": "2026-12-03T05:36:26+00:00"
@@ -387,6 +378,15 @@
       "title": "[프로야구] 포지션별 최고 별 누구…8일 KBO 골든글러브 시상식 - 뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBxQXAtT2FOeDBiVzljWUU3dXpodTE4SGRTcU5oZXpBb1B4enVBN3d4NXIxeEpMNkZFNTJFb0NxSmpFZjdwcFJmVHl3OXcteGtXY1cwWUYwTkRnNGsz?oc=5",
       "date": "2026-12-03T02:34:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "머니투데이",
+      "kind": "언론 보도 모음",
+      "title": "'MLB·日 전문가까지 총출동' KBO 윈터미팅 개최, 울산 웨일즈 포함 250명 모여 한국 야구 미래 논의한다 - 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1fMnRXNE5udDdPWlo2elNpeEt1UjZ2aEJSd1I0c3BCOVVjQTctdzVkMlZkNk96amR1X2Ixa1VBQmRIbE91MEpDUTB4VG54NTM5RnN6ZFFzRmpnTGktc001bEw2SW5KbXZMSUHSAW9BVV95cUxPdDR5Z1BTNHhDS0N1cElaeml5c1NuR0ZXUFdFNV9hSk9ZODBYNFJHcWp4cG1iQlh6bFMwR0IzODNFSXNIb21pQVZpNmlPelZYTmVSam9Wa0xqWWc0S1o1NDJDdW15NF9laVZ1V1d0NXM?oc=5",
+      "date": "2026-12-02T13:01:00+00:00"
     },
     {
       "league": "KBO",
@@ -454,15 +454,6 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "금강일보",
-      "kind": "언론 보도 모음",
-      "title": "2027 KBO FA 일정·현황 총정리 - 금강일보",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBlU0JPb2pldDJSclotM1lTNnQwRElkdWRZVTVpSEpHcG83dGFadlZMSW9zOXlrRWhaanI4VWtscUlmbm5ld04zMzVVaGprb20tUm9LbnJRWHdTOW9NSHdYWTdiRVkyU1Iwd0E?oc=5",
-      "date": "2026-12-01T04:25:56+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "천지일보",
       "kind": "언론 보도 모음",
       "title": "[야구] KBO, 2027년 보류 선수 명단 공시… 롯데 최다 62명 - 천지일보",
@@ -477,6 +468,15 @@
       "title": "KIA 이범호 감독, KBO 야구인 골프대회 우승…최다 버디상까지 2관왕 - 뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBsNDVnUUZYbWhwUjNCSFVJaGFVdVVMLUJOendKZFRvN0k0UW9lS2NDUWpzUmJKTUEzYzltTWczS2dydlozT05kSlpKVE1lNGFpcGNEUW9pc1U0dTJN?oc=5",
       "date": "2026-11-30T11:30:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "조선일보",
+      "kind": "언론 보도 모음",
+      "title": "\"우승 감독님!\" 축하 세례 이렇게 좋을 수 없다…이제는 V10 정조준 \"목표 의식 생겼네요\" - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSXlFNjlianpQZTVsR01WaVdQdjdTTWt6b0drbmd0QVpqWk16YkczdU8tamtBRFJIZUdPODJaZVdrM0xyUUY2QV9UWEx1d2hqaENGWkJvRUdsWmJrZnJ5eUprcVIyTnE1YzFRUXFBTUZYdldaSGVsd2hKUy1hek5nU25fUQ?oc=5",
+      "date": "2026-11-30T11:00:00+00:00"
     },
     {
       "league": "KBO",
