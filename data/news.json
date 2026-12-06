@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-06T09:11:44.323963+00:00",
+  "updated": "2026-12-06T11:10:11.687932+00:00",
   "items": [
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "경기신문",
+      "kind": "언론 보도 모음",
+      "title": "'황금장갑의 주인공은?' KBO 골든글러브 시상식 8일 개최 - 경기신문",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84c0pkaE1DelRNMEVaaDQ4c2JVOENKRmRnVGVud25ISmZCT0ZjV0pHbjFlcWR3c1B3SkZJNVJldzJVRWlTTi1EWEZRUFlxRUh3VkFPbzIxbVdFQVY1UEx5UkdR?oc=5",
+      "date": "2026-12-06T05:21:23+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB.com",
@@ -171,15 +180,6 @@
       "title": "NPB’s Yakult Swallows Sign Garrett Acton, Nick Garcia",
       "url": "https://www.mlbtraderumors.com/2026/12/npbs-yakult-swallows-sign-garrett-acton-nick-garcia.html",
       "date": "2026-12-05T03:59:48+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "위키트리",
-      "kind": "언론 보도 모음",
-      "title": "KBO 최다 관중 행진이 안방으로…‘기프트’ 등 야구 드라마 5편 줄줄이 출격 - 위키트리",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pY3JSMkpLZFRicWdXZDFKdVlSd2dzaFBxeGZnY01rdGpfZVJjM2JzR0dWOFY5djg5bENGajJpLTRJdFBQdjZhS0NNYjRNMTV4clJKdHlB?oc=5",
-      "date": "2026-12-05T03:31:00+00:00"
     },
     {
       "league": "MLB",
@@ -382,6 +382,24 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "기호일보",
+      "kind": "언론 보도 모음",
+      "title": "프로야구 골든글러브 시상식, 8일 서울 롯데호텔서 개최 - 기호일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAxQ0tjSlg4NUlCV3dsUlQzc29jU0NGN215eVRNVjJiSjlDMGVwWGNjVDlBQUNXWnA5VDFnZE1ET1pFaEItZXZ0MXJaaDdDdDhZLWo1TFJVdl9sYTJ2aGFqSDA3MkFuYkRBa1VuNVJjSQ?oc=5",
+      "date": "2026-12-03T01:34:07+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "머니투데이",
+      "kind": "언론 보도 모음",
+      "title": "'MLB·日 전문가까지 총출동' KBO 윈터미팅 개최, 울산 웨일즈 포함 250명 모여 한국 야구 미래 논의한다 - 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1fMnRXNE5udDdPWlo2elNpeEt1UjZ2aEJSd1I0c3BCOVVjQTctdzVkMlZkNk96amR1X2Ixa1VBQmRIbE91MEpDUTB4VG54NTM5RnN6ZFFzRmpnTGktc001bEw2SW5KbXZMSUHSAW9BVV95cUxPdDR5Z1BTNHhDS0N1cElaeml5c1NuR0ZXUFdFNV9hSk9ZODBYNFJHcWp4cG1iQlh6bFMwR0IzODNFSXNIb21pQVZpNmlPelZYTmVSam9Wa0xqWWc0S1o1NDJDdW15NF9laVZ1V1d0NXM?oc=5",
+      "date": "2026-12-02T13:01:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "뉴스핌",
       "kind": "언론 보도 모음",
       "title": "[프로야구] KBO, 윈터미팅 개최…각 분야 전문가 초빙해 韓 야구 성장 논의 - 뉴스핌",
@@ -418,29 +436,11 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "이투데이",
-      "kind": "언론 보도 모음",
-      "title": "'45홈런' 김도영, KBO MVP 이어 프로야구대상⋯구자욱ㆍ곽빈도 수상 - 이투데이",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5vcERENzV1M0wtVUVOOVFYZ1N5VllsNkZ2LW1qOVhSUXZFXzJfN21rckhhMEZKWjl0XzZNQ3p1NkJ6OEVQLWItbXg2S0gtcEZMeFdjTQ?oc=5",
-      "date": "2026-12-02T04:58:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "연합뉴스",
       "kind": "언론 보도 모음",
       "title": "KBO, 윈터미팅 개최…MLB 등 전문가 초빙 강연 - 연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oN1ZqN2FYZW1NMGI4QXRUd2NxU0ZHcXZpRkwyQXA3cVhJSkpRZFhQaXZ0MkVDYkFNbnpNOGdjZmtXZzI4Z0prYUJ5ZmdNMFJYUUxQV0ZDMDhOWlHSAWBBVV95cUxNZDZVMElNbTNUQlJwMWk2MjlwYzJPZzVWcWhnV25kRDdESTMtNnNTSzdLaTE4X3JSRDhzVEFUOWxvcEt4eEFHNWtFdVFUeHk5M0FoRXZuME1ETS1pdWk0U0U?oc=5",
       "date": "2026-12-02T02:54:45+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "일간스포츠",
-      "kind": "언론 보도 모음",
-      "title": "[포토]허구연 KBO총재, 마르디 메크르디 프로야구대상 격려사 - 일간스포츠",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QZVdSQWN4OVFHV0tmcTVfcmsyendCaXM0cUdoWlVwcTV5TERqLWppT3pxTy1UclBkVGZvNnFkNHJaTkU4cXptY1VrWXluN3BvMEk1YlplSjJZaFU?oc=5",
-      "date": "2026-12-02T02:39:00+00:00"
     },
     {
       "league": "KBO",
