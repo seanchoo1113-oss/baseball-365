@@ -1,6 +1,42 @@
 {
-  "updated": "2026-12-07T03:21:23.249465+00:00",
+  "updated": "2026-12-07T05:36:45.634663+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "The best baseball players born on Dec. 7",
+      "url": "https://www.mlb.com/news/baseball-birthdays-for-december-7",
+      "date": "2026-12-07T05:00:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Eddie Rosario Retires",
+      "url": "https://www.mlbtraderumors.com/2026/12/eddie-rosario-retires.html",
+      "date": "2026-12-07T04:32:30+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "How Bochy and Baker stack up among the game’s legendary managers",
+      "url": "https://www.mlb.com/news/bruce-bochy-dusty-baker-2027-hall-of-fame-did-you-know",
+      "date": "2026-12-07T04:11:22+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "AL East Notes: Red Sox, Yankees, Taira, Blue Jays, Grichuk",
+      "url": "https://www.mlbtraderumors.com/2026/12/al-east-notes-red-sox-yankees-taira-blue-jays-grichuk.html",
+      "date": "2026-12-07T03:33:40+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB.com",
@@ -15,9 +51,27 @@
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
+      "title": "The L.A. Browns? How one day in '41 changed MLB",
+      "url": "https://www.mlb.com/news/the-story-of-the-los-angeles-browns-changed-baseball-forever",
+      "date": "2026-12-07T03:00:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
       "title": "Four-time World Series champ Bochy earns spot in Cooperstown",
       "url": "https://www.mlb.com/news/bruce-bochy-elected-to-national-baseball-hall-of-fame",
       "date": "2026-12-07T02:45:40+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Every manager to reach 2,000 wins",
+      "url": "https://www.mlb.com/news/managers-with-2000-career-wins",
+      "date": "2026-12-07T02:30:00+00:00"
     },
     {
       "league": "MLB",
@@ -147,15 +201,6 @@
     },
     {
       "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "The best baseball players born on Dec. 6",
-      "url": "https://www.mlb.com/news/baseball-birthdays-for-december-6",
-      "date": "2026-12-06T05:00:00+00:00"
-    },
-    {
-      "league": "MLB",
       "source": "MLB Trade Rumors",
       "publisher": "MLB Trade Rumors",
       "kind": "이적시장 보도",
@@ -192,15 +237,6 @@
     },
     {
       "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Aaron Civale To Compete For Rotation Spot With Red Sox",
-      "url": "https://www.mlbtraderumors.com/2026/12/aaron-civale-to-compete-for-rotation-spot-with-red-sox.html",
-      "date": "2026-12-05T22:33:48+00:00"
-    },
-    {
-      "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
@@ -225,24 +261,6 @@
       "title": "Every Baseball Hall of Fame class, ranked",
       "url": "https://www.mlb.com/news/every-baseball-hall-of-fame-class-ranked",
       "date": "2026-12-05T21:49:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Cubs Sign Four Players To Minor League Deals",
-      "url": "https://www.mlbtraderumors.com/2026/12/cubs-sign-four-players-to-minor-league-deals.html",
-      "date": "2026-12-05T21:01:29+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "위키트리",
-      "kind": "언론 보도 모음",
-      "title": "KBO 최다 관중 행진이 안방으로…‘기프트’ 등 야구 드라마 5편 줄줄이 출격 - 위키트리",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pY3JSMkpLZFRicWdXZDFKdVlSd2dzaFBxeGZnY01rdGpfZVJjM2JzR0dWOFY5djg5bENGajJpLTRJdFBQdjZhS0NNYjRNMTV4clJKdHlB?oc=5",
-      "date": "2026-12-05T03:31:00+00:00"
     },
     {
       "league": "MLB",
@@ -288,15 +306,6 @@
       "title": "1 memorable cult hero from every team",
       "url": "https://www.mlb.com/news/cult-heroes-for-all-30-major-league-teams",
       "date": "2026-12-04T17:08:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "The 18th-inning swing that still holds special place in Astros history",
-      "url": "https://www.mlb.com/news/remembering-chris-burke-homer-in-game-4-of-2005-nlds",
-      "date": "2026-12-04T16:12:44+00:00"
     },
     {
       "league": "MLB",
@@ -452,24 +461,6 @@
       "date": "2026-12-02T02:54:45+00:00"
     },
     {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Posey, Lester headline 14 newcomers to Hall of Fame ballot",
-      "url": "https://www.mlb.com/news/2027-hall-of-fame-ballot-debuts",
-      "date": "2026-12-01T18:44:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Remembering '27 HOF candidates as prospects",
-      "url": "https://www.mlb.com/news/2027-hall-of-fame-candidates-as-prospects",
-      "date": "2026-12-01T16:28:47+00:00"
-    },
-    {
       "league": "KBO",
       "source": "Google 뉴스 검색",
       "publisher": "YTN",
@@ -513,6 +504,15 @@
       "title": "KIA 이범호 감독, KBO 야구인 골프대회 우승…최다 버디상까지 2관왕 - 뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBsNDVnUUZYbWhwUjNCSFVJaGFVdVVMLUJOendKZFRvN0k0UW9lS2NDUWpzUmJKTUEzYzltTWczS2dydlozT05kSlpKVE1lNGFpcGNEUW9pc1U0dTJN?oc=5",
       "date": "2026-11-30T11:30:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "조선일보",
+      "kind": "언론 보도 모음",
+      "title": "\"우승 감독님!\" 축하 세례 이렇게 좋을 수 없다…이제는 V10 정조준 \"목표 의식 생겼네요\" - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSXlFNjlianpQZTVsR01WaVdQdjdTTWt6b0drbmd0QVpqWk16YkczdU8tamtBRFJIZUdPODJaZVdrM0xyUUY2QV9UWEx1d2hqaENGWkJvRUdsWmJrZnJ5eUprcVIyTnE1YzFRUXFBTUZYdldaSGVsd2hKUy1hek5nU25fUQ?oc=5",
+      "date": "2026-11-30T11:00:00+00:00"
     },
     {
       "league": "KBO",
