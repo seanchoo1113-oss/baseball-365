@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T19:48:41.372528+00:00",
+  "updated": "2026-12-07T21:19:02.609387+00:00",
   "items": [
     {
       "league": "MLB",
@@ -8,7 +8,16 @@
       "kind": "이적시장 보도",
       "title": "Trade Rumors Front Office Subscriber Chat, Today 3pm CT",
       "url": "https://www.mlbtraderumors.com/2026/12/trade-rumors-front-office-subscriber-chat-today-3pm-ct-31.html",
-      "date": "2026-12-07T19:33:47+00:00"
+      "date": "2026-12-07T21:00:47+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Marlins Notes: Alcantara, Free Agency, Marsee",
+      "url": "https://www.mlbtraderumors.com/2026/12/marlins-rumors-sandy-alcantara-extension-jakob-marsee-rehab.html",
+      "date": "2026-12-07T20:54:08+00:00"
     },
     {
       "league": "MLB",
@@ -290,15 +299,6 @@
       "date": "2026-12-06T17:37:56+00:00"
     },
     {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Padres Notes: Chisholm, Tatis, Montas",
-      "url": "https://www.mlbtraderumors.com/2026/12/padres-notes-chisholm-tatis-montas.html",
-      "date": "2026-12-06T17:14:46+00:00"
-    },
-    {
       "league": "KBO",
       "source": "Google 뉴스 검색",
       "publisher": "경기신문",
@@ -535,6 +535,15 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "한겨레",
+      "kind": "언론 보도 모음",
+      "title": "KBO리그 MVP 김도영, 선수들이 뽑은 ‘올해의 선수’ 선정 - 한겨레",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80M2JCUm9EVHFFb2EzRlZmYVhiUWVTc00zODhqUl95cHF6czFnNHpJSHNralZrNlloVUNLRG8zaHFGNU9jR1NPRkg5TlNKX2hEdlBaUmVKb01zalVKcXRQZldXS3dxdkk?oc=5",
+      "date": "2026-12-01T08:30:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "연합뉴스",
       "kind": "언론 보도 모음",
       "title": "박해민 프로야구선수협회장 \"ABS 조정 의견 내년 초 KBO에 전달\" - 연합뉴스",
@@ -558,15 +567,6 @@
       "title": "2027 KBO FA 일정·현황 총정리 - 금강일보",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBlU0JPb2pldDJSclotM1lTNnQwRElkdWRZVTVpSEpHcG83dGFadlZMSW9zOXlrRWhaanI4VWtscUlmbm5ld04zMzVVaGprb20tUm9LbnJRWHdTOW9NSHdYWTdiRVkyU1Iwd0E?oc=5",
       "date": "2026-12-01T04:25:56+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "천지일보",
-      "kind": "언론 보도 모음",
-      "title": "[야구] KBO, 2027년 보류 선수 명단 공시… 롯데 최다 62명 - 천지일보",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42NTAwNGlJX29RVU1ZUGdfS0k2cW1KS3kyRG1xeWdtUGlDWWQwRFFQbzZCclJhZjhIYkhrTHJhdWJvVHJteHFvMk92aWZ2V25xZnJGeTJjOVd3cTEwWnZ5Z2NKN3Y1SjhScmc?oc=5",
-      "date": "2026-12-01T03:47:42+00:00"
     },
     {
       "league": "KBO",
