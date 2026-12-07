@@ -1,14 +1,41 @@
 {
-  "updated": "2026-12-06T23:03:53.430496+00:00",
+  "updated": "2026-12-07T01:43:33.770861+00:00",
   "items": [
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
       "publisher": "MLB Trade Rumors",
       "kind": "이적시장 보도",
-      "title": "MLBTR Live Chat",
+      "title": "Dusty Baker, Bruce Bochy Elected To Baseball Hall Of Fame",
+      "url": "https://www.mlbtraderumors.com/2026/12/dusty-baker-bruce-bochy-elected-to-baseball-hall-of-fame.html",
+      "date": "2026-12-07T01:27:46+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Hall of Fame welcomes world-class skippers Bochy, Baker on Contemporary Era ballot",
+      "url": "https://www.mlb.com/news/hall-of-fame-contemporary-baseball-era-committee-ballot-results-2026",
+      "date": "2026-12-07T01:22:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Jack Hiatt Passes Away",
+      "url": "https://www.mlbtraderumors.com/2026/12/jack-hiatt-passes-away.html",
+      "date": "2026-12-07T00:39:10+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "MLBTR Chat Transcript",
       "url": "https://www.mlbtraderumors.com/2026/12/mlbtr-live-chat-929.html",
-      "date": "2026-12-06T21:37:55+00:00"
+      "date": "2026-12-06T23:46:55+00:00"
     },
     {
       "league": "MLB",
@@ -72,24 +99,6 @@
       "title": "The Opener: Dominican Winter League, Phillies, Civale",
       "url": "https://www.mlbtraderumors.com/2026/12/the-opener-dominican-winter-league-phillies-civale.html",
       "date": "2026-12-06T14:09:17+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "경기신문",
-      "kind": "언론 보도 모음",
-      "title": "'황금장갑의 주인공은?' KBO 골든글러브 시상식 8일 개최 - 경기신문",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84c0pkaE1DelRNMEVaaDQ4c2JVOENKRmRnVGVud25ISmZCT0ZjV0pHbjFlcWR3c1B3SkZJNVJldzJVRWlTTi1EWEZRUFlxRUh3VkFPbzIxbVdFQVY1UEx5UkdR?oc=5",
-      "date": "2026-12-06T05:21:23+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "The case for each HOF Contemporary Era candidate",
-      "url": "https://www.mlb.com/news/case-for-2027-mlb-hall-of-fame-contemporary-era-candidates",
-      "date": "2026-12-06T05:01:00+00:00"
     },
     {
       "league": "MLB",
@@ -191,22 +200,22 @@
       "date": "2026-12-05T21:01:29+00:00"
     },
     {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Yankees Have Shown Interest In Casey Schmitt",
-      "url": "https://www.mlbtraderumors.com/2026/12/yankees-have-shown-interest-in-casey-schmitt.html",
-      "date": "2026-12-05T20:05:31+00:00"
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "연합뉴스",
+      "kind": "언론 보도 모음",
+      "title": "구자욱 이어 페덱마저 떠난 삼성…일본프로야구 지바롯데 입단 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuNjVnQk43RnJtMjdkaWZqZDl2cFVJUXR3N3FIcFN0SUxyQXU3ZU9oMmpwOHZ3TXJ4cm5XSGxEd2dYdDUzdXZ3bDg2ME5GbV9TampZamFKU3hkYlhBSW9HYdIBYEFVX3lxTFBuNjVnQk43RnJtMjdkaWZqZDl2cFVJUXR3N3FIcFN0SUxyQXU3ZU9oMmpwOHZ3TXJ4cm5XSGxEd2dYdDUzdXZ3bDg2ME5GbV9TampZamFKU3hkYlhBSW9HYQ?oc=5",
+      "date": "2026-12-05T05:04:43+00:00"
     },
     {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Mets Sign Dietrich Enns, Matt Canterino To Minor League Deals",
-      "url": "https://www.mlbtraderumors.com/2026/12/mets-sign-dietrich-enns-matt-canterino-to-minor-league-deals.html",
-      "date": "2026-12-05T18:28:57+00:00"
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "위키트리",
+      "kind": "언론 보도 모음",
+      "title": "KBO 최다 관중 행진이 안방으로…‘기프트’ 등 야구 드라마 5편 줄줄이 출격 - 위키트리",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pY3JSMkpLZFRicWdXZDFKdVlSd2dzaFBxeGZnY01rdGpfZVJjM2JzR0dWOFY5djg5bENGajJpLTRJdFBQdjZhS0NNYjRNMTV4clJKdHlB?oc=5",
+      "date": "2026-12-05T03:31:00+00:00"
     },
     {
       "league": "MLB",
@@ -240,15 +249,6 @@
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
-      "title": "Why Gaston, greatest manager in Blue Jays history, is worthy of HOF",
-      "url": "https://www.mlb.com/news/cito-gaston-hall-of-fame-case",
-      "date": "2026-12-04T20:37:37+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
       "title": "6 reasons David Wright belongs in the Hall",
       "url": "https://www.mlb.com/news/david-wright-hall-of-fame-case",
       "date": "2026-12-04T18:00:00+00:00"
@@ -261,15 +261,6 @@
       "title": "1 memorable cult hero from every team",
       "url": "https://www.mlb.com/news/cult-heroes-for-all-30-major-league-teams",
       "date": "2026-12-04T17:08:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Groundbreaking exec Alderson a worthy Hall of Fame candidate",
-      "url": "https://www.mlb.com/news/sandy-alderson-baseball-hall-of-fame-case",
-      "date": "2026-12-04T16:20:38+00:00"
     },
     {
       "league": "MLB",
@@ -366,6 +357,15 @@
       "source": "Google 뉴스 검색",
       "publisher": "연합뉴스",
       "kind": "언론 보도 모음",
+      "title": "프로야구 두산 정수빈, 골든글러브 시상식서 페어플레이상 수상 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0S0ZtMTFqV3RwVzlJM3dGdnZFbGtCeUh1SFpFMEVJLVRQT1hzd3BlTnhua05NOUxLVUY2QThfa2NzX1UzSEFHTUNPSGY0SXJtVWFPcDkzb1RLdzTSAWBBVV95cUxQMmdxRTFtS0ZFeHRJc1V2WjEzeWYtNEtkWFpsNkV0V3hFeFJISTlUVmpRVnBJQVFBTjVJa1RMUlZLbnhwVlhiVXpnVUdRZUt1NGRfRmtjUlE5Y1dqTElJT3Q?oc=5",
+      "date": "2026-12-03T06:15:56+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "연합뉴스",
+      "kind": "언론 보도 모음",
       "title": "구자욱, SSG와 8년 총액 308억원 FA 계약…KBO 역대 최고액 - 연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoVUdJSnVEUHVCZXNfTmhDLXVySm03NEYzQkt4Y0N5bnFHMW1hdXJYSDRzb2ExeFlaTEFwWS1tUDJYQTg3a25MZTBkN2l3RnFfLUZJdzJFVEw4V1nSAWBBVV95cUxQT0s3NFlrZkNMUUs3YUY1NXBLc3RBZElMQVJ3Sm1zcGx0N29USzNfdkR2c1JOUE9qUE1QR0ctZ0lxbVRzQVc0MjJQTW14MHdkQjNSNzdEWmpXaHVMd2k5WVM?oc=5",
       "date": "2026-12-03T05:36:26+00:00"
@@ -398,13 +398,13 @@
       "date": "2026-12-02T08:58:00+00:00"
     },
     {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "시사IN",
-      "kind": "언론 보도 모음",
-      "title": "롯데 34년 무관, 각본 같은 승리… 2026 KBO 올해의 장면들 [경기장의 안과 밖] - 시사IN",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XNldnUVRBemRIN3ZiWS14bG1NRjRQU2J3b3dUNDdabl9JZTA1RUx1NU82RFF1NmJDN2tTX29pMlo0cDV1dHFUUXBVMG5MX2t0dlBiM0UxdU5LRWk1QS1VM0hOaTdOUkx2a1E?oc=5",
-      "date": "2026-12-02T08:25:00+00:00"
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Australian Baseball League now available on MLB.TV",
+      "url": "https://www.mlb.com/news/australian-baseball-league-on-mlb-tv-for-2026-27-season",
+      "date": "2026-12-02T05:30:00+00:00"
     },
     {
       "league": "MLB",
@@ -420,8 +420,17 @@
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
-      "title": "Australian Baseball League now available on MLB.TV",
-      "url": "https://www.mlb.com/news/australian-baseball-league-on-mlb-tv-for-2026-27-season",
+      "title": "Every team's retired numbers",
+      "url": "https://www.mlb.com/news/every-mlb-team-s-retired-numbers-c300753386",
+      "date": "2026-12-02T05:30:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Best debut season in each team's history",
+      "url": "https://www.mlb.com/news/best-debut-season-in-each-mlb-team-s-history",
       "date": "2026-12-02T05:30:00+00:00"
     },
     {
@@ -432,6 +441,24 @@
       "title": "KBO, 윈터미팅 개최…MLB 등 전문가 초빙 강연 - 연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oN1ZqN2FYZW1NMGI4QXRUd2NxU0ZHcXZpRkwyQXA3cVhJSkpRZFhQaXZ0MkVDYkFNbnpNOGdjZmtXZzI4Z0prYUJ5ZmdNMFJYUUxQV0ZDMDhOWlHSAWBBVV95cUxNZDZVMElNbTNUQlJwMWk2MjlwYzJPZzVWcWhnV25kRDdESTMtNnNTSzdLaTE4X3JSRDhzVEFUOWxvcEt4eEFHNWtFdVFUeHk5M0FoRXZuME1ETS1pdWk0U0U?oc=5",
       "date": "2026-12-02T02:54:45+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Posey, Lester headline 14 newcomers to Hall of Fame ballot",
+      "url": "https://www.mlb.com/news/2027-hall-of-fame-ballot-debuts",
+      "date": "2026-12-01T18:44:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Remembering '27 HOF candidates as prospects",
+      "url": "https://www.mlb.com/news/2027-hall-of-fame-candidates-as-prospects",
+      "date": "2026-12-01T16:28:47+00:00"
     },
     {
       "league": "KBO",
@@ -454,6 +481,15 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "금강일보",
+      "kind": "언론 보도 모음",
+      "title": "2027 KBO FA 일정·현황 총정리 - 금강일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBlU0JPb2pldDJSclotM1lTNnQwRElkdWRZVTVpSEpHcG83dGFadlZMSW9zOXlrRWhaanI4VWtscUlmbm5ld04zMzVVaGprb20tUm9LbnJRWHdTOW9NSHdYWTdiRVkyU1Iwd0E?oc=5",
+      "date": "2026-12-01T04:25:56+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "천지일보",
       "kind": "언론 보도 모음",
       "title": "[야구] KBO, 2027년 보류 선수 명단 공시… 롯데 최다 62명 - 천지일보",
@@ -468,15 +504,6 @@
       "title": "KIA 이범호 감독, KBO 야구인 골프대회 우승…최다 버디상까지 2관왕 - 뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBsNDVnUUZYbWhwUjNCSFVJaGFVdVVMLUJOendKZFRvN0k0UW9lS2NDUWpzUmJKTUEzYzltTWczS2dydlozT05kSlpKVE1lNGFpcGNEUW9pc1U0dTJN?oc=5",
       "date": "2026-11-30T11:30:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "조선일보",
-      "kind": "언론 보도 모음",
-      "title": "\"우승 감독님!\" 축하 세례 이렇게 좋을 수 없다…이제는 V10 정조준 \"목표 의식 생겼네요\" - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSXlFNjlianpQZTVsR01WaVdQdjdTTWt6b0drbmd0QVpqWk16YkczdU8tamtBRFJIZUdPODJaZVdrM0xyUUY2QV9UWEx1d2hqaENGWkJvRUdsWmJrZnJ5eUprcVIyTnE1YzFRUXFBTUZYdldaSGVsd2hKUy1hek5nU25fUQ?oc=5",
-      "date": "2026-11-30T11:00:00+00:00"
     },
     {
       "league": "KBO",
@@ -533,13 +560,13 @@
       "date": "2026-11-30T06:35:09+00:00"
     },
     {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "미디어라이프 중부신문",
-      "kind": "언론 보도 모음",
-      "title": "제43회 KBO 야구인 골프대회 개최 - 미디어라이프 중부신문",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1HY01uT19HamhiX3dRYzNrUkktQ0MzUThoUnZiMmlIbHBhSFJNUlg3NjFudnVyN2FDeVhKRXZmOWtzRUlMR0lCaEMtQXV1VFFVOHZTemJFWXpZdEYz?oc=5",
-      "date": "2026-11-29T23:50:09+00:00"
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "The best season in every club's history",
+      "url": "https://www.mlb.com/news/best-regular-season-record-for-every-mlb-team-c293612050",
+      "date": "2026-11-24T04:13:00+00:00"
     },
     {
       "league": "MLB",
@@ -549,33 +576,6 @@
       "title": "Lester lands on HOF ballot with interesting choice for voters",
       "url": "https://www.mlb.com/news/jon-lester-case-for-baseball-hall-of-fame",
       "date": "2026-11-16T17:06:29+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Is four-time World Series champ Bochy a HOF slam dunk?",
-      "url": "https://www.mlb.com/news/bruce-bochy-baseball-hall-of-fame-case",
-      "date": "2026-11-14T16:11:11+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Making the Hall of Fame case for the long, varied career of Bill White",
-      "url": "https://www.mlb.com/news/bill-white-case-for-hall-of-fame-on-contemporary-baseball-era-ballot",
-      "date": "2026-11-08T02:01:41+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Baker's illustrious résumé boasts clear case for Cooperstown",
-      "url": "https://www.mlb.com/news/dusty-baker-case-to-be-voted-into-national-baseball-hall-of-fame",
-      "date": "2026-11-06T14:16:48+00:00"
     },
     {
       "league": "MLB",
