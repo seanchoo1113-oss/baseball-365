@@ -1,14 +1,32 @@
 {
-  "updated": "2026-12-07T15:28:52.729494+00:00",
+  "updated": "2026-12-07T17:22:40.374455+00:00",
   "items": [
     {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "한국공공정책신문",
-      "kind": "언론 보도 모음",
-      "title": "300억 원 시대 맞은 KBO리그…프로야구 선수 몸값의 새로운 기준 - 한국공공정책신문",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBVLUo2eU5rTmRuUndDTGlxdkJBSFJmYUowRW5WaGY5ZTQ2Y2QzUVJpOUM3aXR5SWdhdzZSVmlwc3IwS0E?oc=5",
-      "date": "2026-12-07T15:03:59+00:00"
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Twins Plan To Continue Spending After Lockout",
+      "url": "https://www.mlbtraderumors.com/2026/12/twins-rumors-spend-more-lockout-first-base-second-base.html",
+      "date": "2026-12-07T16:46:30+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "The first time the Yankees' 'Core Four' played together, nobody noticed",
+      "url": "https://www.mlb.com/news/yankees-core-four-first-game-together-september-28-1996",
+      "date": "2026-12-07T15:38:41+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Legendary track record has Bochy set for just due in Cooperstown",
+      "url": "https://www.mlb.com/news/bruce-bochy-earns-hall-of-fame-spot-with-elite-managing-career",
+      "date": "2026-12-07T15:05:16+00:00"
     },
     {
       "league": "MLB",
@@ -45,6 +63,15 @@
       "title": "The best baseball players born on Dec. 7",
       "url": "https://www.mlb.com/news/baseball-birthdays-for-december-7",
       "date": "2026-12-07T05:00:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "뉴스핌",
+      "kind": "언론 보도 모음",
+      "title": "[프로야구] 2026 일구대상 김도영 수상, 최고 투타상에 각각 곽빈·구자욱 - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9jSWRieUVsU0hiSGF5amtRem9mLWNiMjdXNEYtV2FHTWVXbnJ1VU4xVkdLX0FHQ1NKS0xWbHd1REpaTkRWMmdUakhHYXN1QzNRSTVHV0N0bUlNQVV2?oc=5",
+      "date": "2026-12-07T04:50:00+00:00"
     },
     {
       "league": "MLB",
@@ -254,13 +281,13 @@
       "date": "2026-12-06T04:27:59+00:00"
     },
     {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "What’s The Plan At First Base For The Diamondbacks?",
-      "url": "https://www.mlbtraderumors.com/2026/12/whats-the-plan-at-first-base-for-the-diamondbacks.html",
-      "date": "2026-12-06T02:56:16+00:00"
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "뉴시스",
+      "kind": "언론 보도 모음",
+      "title": "유신고 야구, 내년 KBO 신인 드래프트 7명 배출…전국 1위 - 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwS1hfX25Pdm5YRHhSYzVUN2txU3VhTlZTUHZaOTU4SUtqcGE0UUpOUzZxaFZEN3R5S0JwOXV0R0N3b2VFNHhEUGdnSEhfM25DbDZYMFpQd25vT2Zsb0QzbtIBeEFVX3lxTFBPQk9VNGdSZzlVaEE4UmJaRTRQaVRxZG9Xc1FWMmx3RUJ3MDdueWdIbHAtekM1R2M4Q21LX2Q3TDc0LVdRRVJ1eXB6UkFIVzQwX2VmVUFPdEotbkNVYzI4bXQzZXVUaGE2endBZW9aMDR0alFNaGhVMQ?oc=5",
+      "date": "2026-12-06T03:26:00+00:00"
     },
     {
       "league": "MLB",
@@ -396,24 +423,6 @@
       "title": "'308억' 구자욱 몸값은…스벅 655만잔·인천∼대전 야구공 길 - 연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51MlZZTnhFdXN2Z1pqSnFvYzJVOUJDRHI1SzF2cjRDRmRYR2lPZHdXdnFtdFVDUkFkTGhkbzBDWGNpaGZfX2ptcndGbzU5QUFlNllrQlY5Z1BwYVHSAWBBVV95cUxPUmxlX25Kek9xc3I2ODgxTU14Mmo4Tk1lMWxEMFVWcWtCdXZSRmd3RzFvQ05BbXlzNUd4WnVLMU9kUFNvSHFobXZKcEc1MDRTY0NsRkdzTW5LeGZlNl9lcnM?oc=5",
       "date": "2026-12-04T02:41:19+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "5 reasons Dustin Pedroia belongs in the Hall of Fame",
-      "url": "https://www.mlb.com/news/dustin-pedroia-hall-of-fame-case",
-      "date": "2026-12-04T01:59:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "천지일보",
-      "kind": "언론 보도 모음",
-      "title": "[야구] 구자욱, SSG와 8년 총액 308억원 FA 계약… KBO 역대 최고액 - 천지일보",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9qSGZBY2lBWDhNWlZpOFhzel9FWFpGY3UtV3hVcEVST3RZRC00ZzlJTzVKWlFjQThZbVF5d0F2QW4wa0tZTTVNNmFMNzBUVHloWDZ1ZzJ1cHoxVHNaeUd1bTFQOXFJcVFYVUE?oc=5",
-      "date": "2026-12-04T01:01:42+00:00"
     },
     {
       "league": "KBO",
@@ -567,15 +576,6 @@
       "title": "KBO, 2027년 '보류 선수' 명단 공시 … 총 44명 제외 - 뉴데일리",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE95QkdEUzNkcTF5WllzTUp6UU45eXJsaFBmZjZjcmhuLU1ET1c2Rm9XVUxkRmpVdFI1TTRlNnFlaE5OeGwtT3FtaWptRk9DQ1pPZHBrX2RjbXFTY2VOb0J0eFVTd2lXbDN3alpCS1AtNXBhMmI4WkpqZ3YwONIBgAFBVV95cUxPQU50OHlSSzBVem9TT09Qd1JXakNsSTdfd2N6UnVJN3dsTnVubFVlRXRRYnYyLWlQeDg1eFJmODlTWnI4X0hHYW9FV3VfeEI5U2ZuUVFRdjE5V1M5bTkzaW9PZHpjMG1jWHFLWHlqLURwRXY3SHM0NElYQVdLNmluVw?oc=5",
       "date": "2026-11-30T21:30:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Lester lands on HOF ballot with interesting choice for voters",
-      "url": "https://www.mlb.com/news/jon-lester-case-for-baseball-hall-of-fame",
-      "date": "2026-11-16T17:06:29+00:00"
     },
     {
       "league": "MLB",
