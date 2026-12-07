@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T05:36:45.634663+00:00",
+  "updated": "2026-12-07T07:59:32.879397+00:00",
   "items": [
     {
       "league": "MLB",
@@ -400,6 +400,15 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "KBS 뉴스",
+      "kind": "언론 보도 모음",
+      "title": "구자욱, SSG와 8년 총액 308억원 FA 계약…KBO 역대 최고액 - KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBDbkJ5MDByNnB2dkoxTndPUy1CVDZoNGxjSHp0UmhOUTF4R0dKV01sSnBqbmUxX3JnOGpzZWVyYjl5VDh1YmpqOTFRT0luRTM1Y3hIRlh6SDNOSUZ4ZWYzbWZScmFQZw?oc=5",
+      "date": "2026-12-03T05:43:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "연합뉴스",
       "kind": "언론 보도 모음",
       "title": "구자욱, SSG와 8년 총액 308억원 FA 계약…KBO 역대 최고액 - 연합뉴스",
@@ -472,11 +481,29 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "TSN KOREA",
+      "kind": "언론 보도 모음",
+      "title": "김도영, 프로야구 선수들이 뽑은 '올해의 선수상'...KBO MVP 이어 선수협회 최고 영예 - TSN KOREA",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4xV1k5OUlOaVBoOV9EcGQxVU9vMDgzbDRHRmFSZHJvd3NaYVhsU3pKSkMzUWRYM0o5bkRDVmVsVzZsQml1dElLczY3TTZzdlllNXZyYnJmNUFGZ0czN2VMaw?oc=5",
+      "date": "2026-12-01T06:21:56+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "연합뉴스",
       "kind": "언론 보도 모음",
       "title": "박해민 프로야구선수협회장 \"ABS 조정 의견 내년 초 KBO에 전달\" - 연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vQ21aVWlCREF6RWJrRkYyMmgybkN6d1U3QUdQSU9JdlVyeVpzbGtBdDlYZnFhUU1INDlTQnVXN0w3R2NoNGttN0p4S21FNjVTYmV4aWpneW5hYjjSAWBBVV95cUxPMnQ3WFdtYi10bUhKWWY0RjRNUVVQUUkwWEV4aGhVTUE3Zk0zelN6MkV5eE9uQkE4cm5ncmpVZ01vOFk1ZDhCMFdXc1pKMHYwakJqMU5WZTRFT3lNTGVCdTM?oc=5",
       "date": "2026-12-01T06:20:01+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "한방통신사",
+      "kind": "언론 보도 모음",
+      "title": "제43회 KBO 야구인 골프대회, KIA 이범호 감독 우승 - 한방통신사",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BV1p6YnBXamw0dlJJVDVRQUhaLVZ4UzliVE1ZTTMwWTVoNHlKUHl6WmloYjV1ZUJUTmZQbzdLcHQ0SHNzTDRzdHF3cnE1MDNJcVkwQVo2UHpFcWc?oc=5",
+      "date": "2026-12-01T06:11:23+00:00"
     },
     {
       "league": "KBO",
@@ -540,33 +567,6 @@
       "title": "KBO, 2027년 보류 선수 명단 공시…롯데 최다 62명 - 연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DZWNSNTI0MExGLUkwUWh4ZzdXcWxYTDVyeWo2a0p5dUZodFN0WmV0bzhUemJpREd5TlhSVmQ3dHlVYVpQaHZxemtkZUlIVUNfLU40Uk9PbDc5U2PSAWBBVV95cUxQQXhJUEhHbC1pTXU1Y25BRDhOZkJhUnBlYWhFdl9GdGVIbkNvSXhuVUVGU1lRTnR5TjdrRDlnUE85NnZwYnZVd19pdGNWTDloN3VCMENiSUdFN09fdXdEV08?oc=5",
       "date": "2026-11-30T09:09:59+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "뉴시스",
-      "kind": "언론 보도 모음",
-      "title": "KIA 이범호 감독, 제43회 KBO 야구인 골프대회 우승 - 뉴시스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wZG52WkFxZURYSjFmVTZMRkl3MklBdk0ySGQ0UWd6RXVocV81aEdLTEwyRzRrREtqbzc2V1RVcWdHOFJPMHNTbWNjbnhmY19keVVLTkg0czFTZ3djOHVlX9IBeEFVX3lxTFBaUVlta09TR2RCMmZ5clZ0clVYQ1VKczRvUzRBUEk5cFhYa0hJSTZzUDc2YnRvZFNQY2xUQUY4MVZjUFF5YnB0WWstVmxHd3I5d3BKQXdXNEhYbXpKODZJWnhhQzRWMGZrNmVwUTRDUmtaR2k4Z21YMw?oc=5",
-      "date": "2026-11-30T07:54:58+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "머니투데이",
-      "kind": "언론 보도 모음",
-      "title": "이범호 KIA 감독, 제43회 KBO 야구인 골프대회 우승... 최다 버디상까지 '2관왕' - 머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBoNFd6YVFHNWNOSS0zZVoyLXQzdHVNQ0JWeVlFMF9lbUc2NHh3TFJHWFJfdHp1SnNZbWF4N3FELWRnTUJ1eE1GaXZhMENXMW1PZ3dEeThIaURVb29OdTlaM0p2aXYzem4waVHSAW9BVV95cUxQRzFWZDdMNnNyM21Kdmw0aHFhTElPYmFGQ2FTVmFSbVBXZG9rcmFXYVI0d20tRFN6eVAwN3R0NVdHX1o5TnZpTXZ6ZE9iQm5fQU9VV3AxZkVWd2gyUS10dEs5Zmd0c0poMEVBWFgxODg?oc=5",
-      "date": "2026-11-30T07:29:49+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "뉴스1",
-      "kind": "언론 보도 모음",
-      "title": "프로야구 LG, KBO리그 최초 해외 협업 상품 팝업 행사 - 뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5PRWVqaWVUaXh2dWR3VDF6QTZHbEgtOXN0Zk1NbElrWGZVTXlNLUhwOGRYeEJmTU9HMUtvR2JUYVJJd3pDV2lYS1gzLWZHZUNwdE80bHE2aw?oc=5",
-      "date": "2026-11-30T06:35:09+00:00"
     },
     {
       "league": "MLB",
