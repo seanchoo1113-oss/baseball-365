@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-08T03:21:48.622118+00:00",
+  "updated": "2026-12-08T05:25:38.168578+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "The best baseball players born on Dec. 8",
+      "url": "https://www.mlb.com/news/baseball-birthdays-for-december-8",
+      "date": "2026-12-08T05:00:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "KBO’s KT Wiz Sign Lewis Thorpe",
+      "url": "https://www.mlbtraderumors.com/2026/12/kbos-kt-wiz-sign-lewis-thorpe.html",
+      "date": "2026-12-08T04:01:54+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -114,6 +132,15 @@
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
+      "title": "Inside the Rockies' history drafting ... quarterbacks?",
+      "url": "https://www.mlb.com/news/quarterbacks-drafted-by-rockies",
+      "date": "2026-12-07T19:43:47+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
       "title": "Clase found guilty on all counts in betting scheme",
       "url": "https://www.mlb.com/news/emmanuel-clase-luis-ortiz-trial-verdict",
       "date": "2026-12-07T19:16:24+00:00"
@@ -191,6 +218,15 @@
       "date": "2026-12-07T15:02:09+00:00"
     },
     {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "일간스포츠",
+      "kind": "언론 보도 모음",
+      "title": "한국 프로야구 비디오 판독 운영 개선을 건의합니다 [IS 서포터즈] - 일간스포츠",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FM1hNRnFmNjI5c3Zib25ueEN1RG1RVDBqaWQtT3I2LTBBWHFNcTRPNDBhUkhma0JtbGN2UlV5M1Q0cUVPN2tDVDhocTlaeV9WRDh1UWRlNjc1ckk?oc=5",
+      "date": "2026-12-07T15:01:00+00:00"
+    },
+    {
       "league": "MLB",
       "source": "MLB Trade Rumors",
       "publisher": "MLB Trade Rumors",
@@ -198,33 +234,6 @@
       "title": "Twins Sign Steven Okert",
       "url": "https://www.mlbtraderumors.com/2026/12/twins-steven-okert-nearing-deal.html",
       "date": "2026-12-07T14:43:23+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "뉴스핌",
-      "kind": "언론 보도 모음",
-      "title": "[프로야구] 삼성, 원태인 잡고 '아쿼' 오러클린까지 복귀…2027시즌 외국인선수 구성 첫 발 - 뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9lRm9hM0ZSck5RZTRMU1lkaFF4ME85S2QyN0s0VWJfOHlKV0pvb3VEMk83cE9tWmFtNmZ3TU91dXdES0hkZEl5dlk3WW1STlUwN3ZNdjRkUWo2RHR5?oc=5",
-      "date": "2026-12-07T06:08:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "The best baseball players born on Dec. 7",
-      "url": "https://www.mlb.com/news/baseball-birthdays-for-december-7",
-      "date": "2026-12-07T05:00:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "뉴스핌",
-      "kind": "언론 보도 모음",
-      "title": "[프로야구] 2026 일구대상 김도영 수상, 최고 투타상에 각각 곽빈·구자욱 - 뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9jSWRieUVsU0hiSGF5amtRem9mLWNiMjdXNEYtV2FHTWVXbnJ1VU4xVkdLX0FHQ1NKS0xWbHd1REpaTkRWMmdUakhHYXN1QzNRSTVHV0N0bUlNQVV2?oc=5",
-      "date": "2026-12-07T04:50:00+00:00"
     },
     {
       "league": "MLB",
@@ -294,15 +303,6 @@
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
-      "title": "Everything you need to know about Baseball Hall of Fame voting",
-      "url": "https://www.mlb.com/news/baseball-hall-of-fame-voting-guide-dates-ballot-rules",
-      "date": "2026-12-07T01:52:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
       "title": "How many toothpicks has Dusty Baker chewed?",
       "url": "https://www.mlb.com/news/how-many-toothpicks-has-dusty-baker-chewed",
       "date": "2026-12-07T01:46:00+00:00"
@@ -324,15 +324,6 @@
       "title": "Hall of Fame welcomes world-class skippers Bochy, Baker on Contemporary Era ballot",
       "url": "https://www.mlb.com/news/hall-of-fame-contemporary-baseball-era-committee-ballot-results-2026",
       "date": "2026-12-07T01:23:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Jack Hiatt Passes Away",
-      "url": "https://www.mlbtraderumors.com/2026/12/jack-hiatt-passes-away.html",
-      "date": "2026-12-07T00:39:10+00:00"
     },
     {
       "league": "KBO",
@@ -366,36 +357,27 @@
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
-      "title": "Remembering Gehrig's special HOF election",
-      "url": "https://www.mlb.com/news/lou-gehrig-hall-of-fame-special-election",
-      "date": "2026-12-05T21:55:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
       "title": "HOF players and managers, broken down by team",
       "url": "https://www.mlb.com/news/hall-of-famers-broken-down-by-mlb-team-c302916132",
       "date": "2026-12-05T21:53:00+00:00"
     },
     {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Every Baseball Hall of Fame class, ranked",
-      "url": "https://www.mlb.com/news/every-baseball-hall-of-fame-class-ranked",
-      "date": "2026-12-05T21:49:00+00:00"
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "연합뉴스",
+      "kind": "언론 보도 모음",
+      "title": "구자욱 이어 페덱마저 떠난 삼성…일본프로야구 지바롯데 입단 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuNjVnQk43RnJtMjdkaWZqZDl2cFVJUXR3N3FIcFN0SUxyQXU3ZU9oMmpwOHZ3TXJ4cm5XSGxEd2dYdDUzdXZ3bDg2ME5GbV9TampZamFKU3hkYlhBSW9HYdIBYEFVX3lxTFBuNjVnQk43RnJtMjdkaWZqZDl2cFVJUXR3N3FIcFN0SUxyQXU3ZU9oMmpwOHZ3TXJ4cm5XSGxEd2dYdDUzdXZ3bDg2ME5GbV9TampZamFKU3hkYlhBSW9HYQ?oc=5",
+      "date": "2026-12-05T05:04:43+00:00"
     },
     {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "These MiLB ballparks are spreading cheer with truly impressive holiday lights shows",
-      "url": "https://www.mlb.com/news/minor-league-teams-holiday-lights-display-2026",
-      "date": "2026-12-04T15:03:06+00:00"
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "위키트리",
+      "kind": "언론 보도 모음",
+      "title": "KBO 최다 관중 행진이 안방으로…‘기프트’ 등 야구 드라마 5편 줄줄이 출격 - 위키트리",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pY3JSMkpLZFRicWdXZDFKdVlSd2dzaFBxeGZnY01rdGpfZVJjM2JzR0dWOFY5djg5bENGajJpLTRJdFBQdjZhS0NNYjRNMTV4clJKdHlB?oc=5",
+      "date": "2026-12-05T03:31:00+00:00"
     },
     {
       "league": "KBO",
@@ -441,6 +423,15 @@
       "title": "'308억' 구자욱 몸값은…스벅 655만잔·인천∼대전 야구공 길 - 연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51MlZZTnhFdXN2Z1pqSnFvYzJVOUJDRHI1SzF2cjRDRmRYR2lPZHdXdnFtdFVDUkFkTGhkbzBDWGNpaGZfX2ptcndGbzU5QUFlNllrQlY5Z1BwYVHSAWBBVV95cUxPUmxlX25Kek9xc3I2ODgxTU14Mmo4Tk1lMWxEMFVWcWtCdXZSRmd3RzFvQ05BbXlzNUd4WnVLMU9kUFNvSHFobXZKcEc1MDRTY0NsRkdzTW5LeGZlNl9lcnM?oc=5",
       "date": "2026-12-04T02:41:19+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "When Fernandomania ruled baseball",
+      "url": "https://www.mlb.com/news/fernando-valenzuela-fernandomania-ruled-baseball-in-1981",
+      "date": "2026-12-04T00:51:35+00:00"
     },
     {
       "league": "KBO",
@@ -526,6 +517,15 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "이투데이",
+      "kind": "언론 보도 모음",
+      "title": "선수 육성부터 e스포츠 마케팅까지⋯KBO 윈터미팅 3일 개최 - 이투데이",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBvUEtVak9GVjg3WjZJekFhVWs5aFZpTVlHR1FFM3JGUGFSQlFfdFVDVDREZFBQLU81M0JYR0ZwSW5ER3pVeld0SE1taE13SW01by1lWA?oc=5",
+      "date": "2026-12-02T05:13:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "YTN",
       "kind": "언론 보도 모음",
       "title": "프로야구선수협회 \"ABS 조정 의견 내년 초 KBO에 전달\" - YTN",
@@ -535,20 +535,20 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "경향신문",
-      "kind": "언론 보도 모음",
-      "title": "‘좀비 담배’로 히로시마서 방출된 야노 마사야 “KBO서 관심…날 가장 원하는 한국팀 가고파” - 경향신문",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZZkVVR3pyTUdGWVBkSVNzTkpXRmpkemRsN0p3S1pieWpPejFwWUQzM3NvSERwQ25DZUlCSW16WS1qRlBvSnAwRkdRMXIxNlpUVTJJcUdFQko1QdIBX0FVX3lxTE81bEc0MnUzSzc3M3dicjJ3aEdKX3ZpOUhabWxPLTI1V2JMU05GTk5McmdWdENYZjQ3MEZtSzZaY21aLWZ5Z3lXMlBmSjZseVg1Yll0UUJtbkpZTmhuVHlN?oc=5",
-      "date": "2026-12-01T11:21:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "한겨레",
       "kind": "언론 보도 모음",
       "title": "KBO리그 MVP 김도영, 선수들이 뽑은 ‘올해의 선수’ 선정 - 한겨레",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80M2JCUm9EVHFFb2EzRlZmYVhiUWVTc00zODhqUl95cHF6czFnNHpJSHNralZrNlloVUNLRG8zaHFGNU9jR1NPRkg5TlNKX2hEdlBaUmVKb01zalVKcXRQZldXS3dxdkk?oc=5",
       "date": "2026-12-01T08:30:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "강원도민일보",
+      "kind": "언론 보도 모음",
+      "title": "ABS 스트라이크 존 축소 움직임에 선수협회 “선수 의견 모아 전달할 것” - 강원도민일보",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fMVdJUWJfeHlLY21wSnNud2RhNjhmeHh6X0RwWDdMaUV4YWptRkw4LXNMSUJsMENnZkZMT2RmanZtQ3ZBbTVHaU1qNkpoQ1d4Z2haeGVqT0hKMm9CakhjN19fdDNzTUgx?oc=5",
+      "date": "2026-12-01T07:16:49+00:00"
     },
     {
       "league": "KBO",
@@ -569,22 +569,22 @@
       "date": "2026-12-01T06:11:23+00:00"
     },
     {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "조선일보",
-      "kind": "언론 보도 모음",
-      "title": "'좀비 담배' 파문에 'KBO 희롱' 거짓말까지 친 건가...KIA-KT-롯데에 물었다 \"영입 가능성 0%\" - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSlZYRDJ2N0VVeEZuTVBHa2ptZkhRSWNYZ1duaHJjcUZxQloyRXl1R2lHd3JUbjlpWXZzNU9KTmN1dHl0OU1hZDFpMmZUT0hxOThENDg0WDR2Y1pxRlRTc2x2dTZTN2NPcHI3aEVQUno1cWVObHIzVDRiNFlpQnQ5NnRuYw?oc=5",
-      "date": "2026-12-01T05:18:00+00:00"
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "The best catcher in every team’s history",
+      "url": "https://www.mlb.com/news/best-all-time-catcher-for-every-mlb-team",
+      "date": "2026-11-15T23:20:00+00:00"
     },
     {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "금강일보",
-      "kind": "언론 보도 모음",
-      "title": "2027 KBO FA 일정·현황 총정리 - 금강일보",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBlU0JPb2pldDJSclotM1lTNnQwRElkdWRZVTVpSEpHcG83dGFadlZMSW9zOXlrRWhaanI4VWtscUlmbm5ld04zMzVVaGprb20tUm9LbnJRWHdTOW9NSHdYWTdiRVkyU1Iwd0E?oc=5",
-      "date": "2026-12-01T04:25:56+00:00"
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "11 moments that got Moose to Cooperstown",
+      "url": "https://www.mlb.com/news/mike-mussina-s-top-moments-c303002702",
+      "date": "2022-12-08T06:42:00+00:00"
     }
   ],
   "errors": []
