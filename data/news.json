@@ -1,6 +1,51 @@
 {
-  "updated": "2026-12-07T23:23:02.809873+00:00",
+  "updated": "2026-12-08T01:41:49.115005+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Braves, Tyler Zuber Agree To Minor League Deal",
+      "url": "https://www.mlbtraderumors.com/2026/12/braves-tyler-zuber-agree-to-minor-league-deal.html",
+      "date": "2026-12-08T01:14:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Cooperstown is getting a whole lot cooler thanks to Dusty, toothpicks and all",
+      "url": "https://www.mlb.com/news/dusty-baker-lasting-impact-on-baseball",
+      "date": "2026-12-08T00:21:25+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Lockout Spotlight: San Diego Padres",
+      "url": "https://www.mlbtraderumors.com/2026/12/lockout-spotlight-san-diego-padres.html",
+      "date": "2026-12-07T23:41:16+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Rays kick off 'Week of Giving' by building playhouses for Habitat for Humanity homeowners",
+      "url": "https://www.mlb.com/news/rays-habitat-for-humanity-annual-week-of-giving",
+      "date": "2026-12-07T23:19:02+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Bochy becomes first Hall of Fame manager born outside the U.S.",
+      "url": "https://www.mlb.com/news/mlb-hall-of-famers-born-outside-the-united-states",
+      "date": "2026-12-07T23:11:00+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -18,15 +63,6 @@
       "title": "Watch all-access MLBx: Mumbai, MLB's first live event in India",
       "url": "https://www.mlb.com/news/watch-mlb-head-to-india-for-first-time-in-mlbx-mumbai",
       "date": "2026-12-07T22:44:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "WATCH LIVE: 2027 Contemporary Era Hall of Fame Press Conference",
-      "url": "https://adhoc-hlslive-fst-gcp.mlb.com/0bb92093-0410-4506-bae2-8ccd5666d2c2/2027-Contemporary-Era-Hall-of-Fame-Press-Conference.m3u8",
-      "date": "2026-12-07T21:32:36+00:00"
     },
     {
       "league": "MLB",
@@ -126,6 +162,15 @@
       "title": "The Opener: HOF Elections, Rosario, Winter Meetings",
       "url": "https://www.mlbtraderumors.com/2026/12/the-opener-hof-elections-rosario-winter-meetings.html",
       "date": "2026-12-07T15:02:09+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "일간스포츠",
+      "kind": "언론 보도 모음",
+      "title": "한국 프로야구 비디오 판독 운영 개선을 건의합니다 [IS 서포터즈] - 일간스포츠",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FM1hNRnFmNjI5c3Zib25ueEN1RG1RVDBqaWQtT3I2LTBBWHFNcTRPNDBhUkhma0JtbGN2UlV5M1Q0cUVPN2tDVDhocTlaeV9WRDh1UWRlNjc1ckk?oc=5",
+      "date": "2026-12-07T15:01:00+00:00"
     },
     {
       "league": "MLB",
@@ -272,24 +317,6 @@
       "date": "2026-12-06T23:46:55+00:00"
     },
     {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "NPB’s Yomiuri Giants Re-Sign Bobby Dalbec, Trey Cabbage",
-      "url": "https://www.mlbtraderumors.com/2026/12/npbs-yomiuri-giants-re-sign-bobby-dalbec-trey-cabbage.html",
-      "date": "2026-12-06T20:55:11+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Rockies Open To Trading From Position Player Depth",
-      "url": "https://www.mlbtraderumors.com/2026/12/rockies-open-to-trading-from-position-player-depth.html",
-      "date": "2026-12-06T20:08:43+00:00"
-    },
-    {
       "league": "KBO",
       "source": "Google 뉴스 검색",
       "publisher": "조선일보",
@@ -297,15 +324,6 @@
       "title": "김도영 삼진 잡은 대만 은행 직원, KBO행 거절했다 \"왕옌청 가라고 했지만\" - 조선일보",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNmd3Nk1Sd3JqLWdiT2pscUV0UXFpUnZoRmZZU04wZzFkbnpVSmx3Q0h1S2dkdVI1ODhjRW5lOU0zZjhMMmRYLW5fM3hUZkVEUFFnbkZYdmdNREFHSnppWkV6R3FRZk5Nb1hhaFlGVzRFSkRIWkVNbktiX0tmRjI2bTFQODFyWVJSdWJR?oc=5",
       "date": "2026-12-06T17:50:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Core Four? The story of how the Yankees found the 'Fab Five'",
-      "url": "https://www.mlb.com/news/how-yankees-found-core-players-for-1990s-dynasty",
-      "date": "2026-12-06T17:37:56+00:00"
     },
     {
       "league": "KBO",
@@ -355,20 +373,11 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "연합뉴스",
+      "publisher": "위키트리",
       "kind": "언론 보도 모음",
-      "title": "구자욱 이어 페덱마저 떠난 삼성…일본프로야구 지바롯데 입단 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuNjVnQk43RnJtMjdkaWZqZDl2cFVJUXR3N3FIcFN0SUxyQXU3ZU9oMmpwOHZ3TXJ4cm5XSGxEd2dYdDUzdXZ3bDg2ME5GbV9TampZamFKU3hkYlhBSW9HYdIBYEFVX3lxTFBuNjVnQk43RnJtMjdkaWZqZDl2cFVJUXR3N3FIcFN0SUxyQXU3ZU9oMmpwOHZ3TXJ4cm5XSGxEd2dYdDUzdXZ3bDg2ME5GbV9TampZamFKU3hkYlhBSW9HYQ?oc=5",
-      "date": "2026-12-05T05:04:43+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Astros announce coaching staff under Ausmus for 2027",
-      "url": "https://www.mlb.com/news/astros-coaching-staff-2027-season",
-      "date": "2026-12-04T21:36:00+00:00"
+      "title": "KBO 최다 관중 행진이 안방으로…‘기프트’ 등 야구 드라마 5편 줄줄이 출격 - 위키트리",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pY3JSMkpLZFRicWdXZDFKdVlSd2dzaFBxeGZnY01rdGpfZVJjM2JzR0dWOFY5djg5bENGajJpLTRJdFBQdjZhS0NNYjRNMTV4clJKdHlB?oc=5",
+      "date": "2026-12-05T03:31:00+00:00"
     },
     {
       "league": "MLB",
@@ -409,19 +418,19 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "머니투데이",
+      "publisher": "Chosunbiz",
       "kind": "언론 보도 모음",
-      "title": "야구팬들 설렌다! KBO 벌써 2027시즌 운영 계획 사업 논의…2026 윈터미팅 성황리 종료 - 머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10ZkZUZDB3NDFzX29zWGowelY0S1d2czlYcFlwNl95WWo4SFZFam9VRHgyQkYxdnhWOTBCVmZZNVNMSmFZeVhlTmFGai1KUEMzd084MkFoTkFoZ3o1YWN2S3dJWS1EV3dLRGfSAW9BVV95cUxOaHBqM09DX1NRc29Pck42R2tzZ1llYWlNdGVVal8yOWk4TWNQaGdJVkdESnZFdkVxLXN5Ry1yNHZzbHdXUl85TFNaNi1rdUxLcjhjYmtVajFkeElkR2NSY0JBSGtkNW9Da0E0VlRYbUk?oc=5",
-      "date": "2026-12-04T05:40:00+00:00"
+      "title": "야구팬들 설렌다! KBO 벌써 2027시즌 운영 계획+사업 논의…2026 윈터미팅 성황리 종료 - Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYXA5UjE2XzgzWi1zNHZBNENENGN3b3N4aGdoY1h0SHhRUkJkUFpTQmlpc1JxUEVEaV9hdXlvdU5GOGZVRGVTY09zbnJtVjlHeWxNMUZldGxOMnF1OGJ1bGVtSEpWSXhybW1VckZ3aFlsMmhLT3E0UGVNSG5fV0g4X3g2Z9IBlwFBVV95cUxPYlFaRC1iX2lsckpvTmFFYjZEeGlOUllhbUJGbjBpMGdHWWYtakxlZmpkMERhRjVRRG0ySXdUV2Y0MXVBNktORWJfenFoWDFtendHV0Q3RzVqS3J2LUgtT202LTB4SHpOZ0pKZTRRMEdiQ2JTV1J6T250Uno2Qm1lTG44MWt0V2YwdHg2V2pIdXpVQXU3Rm5j?oc=5",
+      "date": "2026-12-04T05:42:00+00:00"
     },
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "OSEN",
+      "publisher": "머니투데이",
       "kind": "언론 보도 모음",
-      "title": "야구팬들 설렌다! KBO 벌써 2027시즌 운영 계획+사업 논의…2026 윈터미팅 성황리 종료 - OSEN",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DckdJcllMMG8zck1ZYkQ4eXB0NkpXd2JnSTBVVk8xYU52LUUwc2g3aDl3LThjajFFVlZER3JraXN2eDc1Tjg5cG9jaGVSQ3pwcnpjOA?oc=5",
+      "title": "야구팬들 설렌다! KBO 벌써 2027시즌 운영 계획 사업 논의…2026 윈터미팅 성황리 종료 - 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10ZkZUZDB3NDFzX29zWGowelY0S1d2czlYcFlwNl95WWo4SFZFam9VRHgyQkYxdnhWOTBCVmZZNVNMSmFZeVhlTmFGai1KUEMzd084MkFoTkFoZ3o1YWN2S3dJWS1EV3dLRGfSAW9BVV95cUxOaHBqM09DX1NRc29Pck42R2tzZ1llYWlNdGVVal8yOWk4TWNQaGdJVkdESnZFdkVxLXN5Ry1yNHZzbHdXUl85TFNaNi1rdUxLcjhjYmtVajFkeElkR2NSY0JBSGtkNW9Da0E0VlRYbUk?oc=5",
       "date": "2026-12-04T05:40:00+00:00"
     },
     {
@@ -558,15 +567,6 @@
       "title": "제43회 KBO 야구인 골프대회, KIA 이범호 감독 우승 - 한방통신사",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BV1p6YnBXamw0dlJJVDVRQUhaLVZ4UzliVE1ZTTMwWTVoNHlKUHl6WmloYjV1ZUJUTmZQbzdLcHQ0SHNzTDRzdHF3cnE1MDNJcVkwQVo2UHpFcWc?oc=5",
       "date": "2026-12-01T06:11:23+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "조선일보",
-      "kind": "언론 보도 모음",
-      "title": "'좀비 담배' 파문에 'KBO 희롱' 거짓말까지 친 건가...KIA-KT-롯데에 물었다 \"영입 가능성 0%\" - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSlZYRDJ2N0VVeEZuTVBHa2ptZkhRSWNYZ1duaHJjcUZxQloyRXl1R2lHd3JUbjlpWXZzNU9KTmN1dHl0OU1hZDFpMmZUT0hxOThENDg0WDR2Y1pxRlRTc2x2dTZTN2NPcHI3aEVQUno1cWVObHIzVDRiNFlpQnQ5NnRuYw?oc=5",
-      "date": "2026-12-01T05:18:00+00:00"
     },
     {
       "league": "KBO",
