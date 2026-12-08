@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-08T01:41:49.115005+00:00",
+  "updated": "2026-12-08T03:21:48.622118+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "The Blue Jays Still Have A Major Need",
+      "url": "https://www.mlbtraderumors.com/2026/12/the-blue-jays-still-have-a-major-need.html",
+      "date": "2026-12-08T03:03:45+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Warriors coach Kerr shouts out Baker, Bochy for HOF nods",
+      "url": "https://www.mlb.com/news/steve-kerr-congratulates-dusty-baker-bruce-bochy-on-hall-of-fame-selection",
+      "date": "2026-12-08T02:26:28+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Hall call renders Baker, Bochy speechless — and grateful",
+      "url": "https://www.mlb.com/news/dusty-baker-and-bruce-bochy-reflect-on-hall-of-fame-election",
+      "date": "2026-12-08T02:24:03+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -164,15 +191,6 @@
       "date": "2026-12-07T15:02:09+00:00"
     },
     {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "일간스포츠",
-      "kind": "언론 보도 모음",
-      "title": "한국 프로야구 비디오 판독 운영 개선을 건의합니다 [IS 서포터즈] - 일간스포츠",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FM1hNRnFmNjI5c3Zib25ueEN1RG1RVDBqaWQtT3I2LTBBWHFNcTRPNDBhUkhma0JtbGN2UlV5M1Q0cUVPN2tDVDhocTlaeV9WRDh1UWRlNjc1ckk?oc=5",
-      "date": "2026-12-07T15:01:00+00:00"
-    },
-    {
       "league": "MLB",
       "source": "MLB Trade Rumors",
       "publisher": "MLB Trade Rumors",
@@ -180,6 +198,15 @@
       "title": "Twins Sign Steven Okert",
       "url": "https://www.mlbtraderumors.com/2026/12/twins-steven-okert-nearing-deal.html",
       "date": "2026-12-07T14:43:23+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "뉴스핌",
+      "kind": "언론 보도 모음",
+      "title": "[프로야구] 삼성, 원태인 잡고 '아쿼' 오러클린까지 복귀…2027시즌 외국인선수 구성 첫 발 - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9lRm9hM0ZSck5RZTRMU1lkaFF4ME85S2QyN0s0VWJfOHlKV0pvb3VEMk83cE9tWmFtNmZ3TU91dXdES0hkZEl5dlk3WW1STlUwN3ZNdjRkUWo2RHR5?oc=5",
+      "date": "2026-12-07T06:08:00+00:00"
     },
     {
       "league": "MLB",
@@ -308,15 +335,6 @@
       "date": "2026-12-07T00:39:10+00:00"
     },
     {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "MLBTR Chat Transcript",
-      "url": "https://www.mlbtraderumors.com/2026/12/mlbtr-live-chat-929.html",
-      "date": "2026-12-06T23:46:55+00:00"
-    },
-    {
       "league": "KBO",
       "source": "Google 뉴스 검색",
       "publisher": "조선일보",
@@ -371,15 +389,6 @@
       "date": "2026-12-05T21:49:00+00:00"
     },
     {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "위키트리",
-      "kind": "언론 보도 모음",
-      "title": "KBO 최다 관중 행진이 안방으로…‘기프트’ 등 야구 드라마 5편 줄줄이 출격 - 위키트리",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pY3JSMkpLZFRicWdXZDFKdVlSd2dzaFBxeGZnY01rdGpfZVJjM2JzR0dWOFY5djg5bENGajJpLTRJdFBQdjZhS0NNYjRNMTV4clJKdHlB?oc=5",
-      "date": "2026-12-05T03:31:00+00:00"
-    },
-    {
       "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
@@ -387,15 +396,6 @@
       "title": "These MiLB ballparks are spreading cheer with truly impressive holiday lights shows",
       "url": "https://www.mlb.com/news/minor-league-teams-holiday-lights-display-2026",
       "date": "2026-12-04T15:03:06+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Buehrle didn't need flash to be worthy of Hall of Fame",
-      "url": "https://www.mlb.com/news/mark-buehrle-career-hall-of-fame-worthy",
-      "date": "2026-12-04T11:15:00+00:00"
     },
     {
       "league": "KBO",
@@ -526,20 +526,20 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "연합뉴스",
-      "kind": "언론 보도 모음",
-      "title": "KBO, 윈터미팅 개최…MLB 등 전문가 초빙 강연 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oN1ZqN2FYZW1NMGI4QXRUd2NxU0ZHcXZpRkwyQXA3cVhJSkpRZFhQaXZ0MkVDYkFNbnpNOGdjZmtXZzI4Z0prYUJ5ZmdNMFJYUUxQV0ZDMDhOWlHSAWBBVV95cUxNZDZVMElNbTNUQlJwMWk2MjlwYzJPZzVWcWhnV25kRDdESTMtNnNTSzdLaTE4X3JSRDhzVEFUOWxvcEt4eEFHNWtFdVFUeHk5M0FoRXZuME1ETS1pdWk0U0U?oc=5",
-      "date": "2026-12-02T02:54:45+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "YTN",
       "kind": "언론 보도 모음",
       "title": "프로야구선수협회 \"ABS 조정 의견 내년 초 KBO에 전달\" - YTN",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBpUzZHaEtweHp2bUlfbTVVNHFNSlhFb3NHSml4UTEzUVRMdFhablVpQjVaNzBEdnU2MmN6ZTVvUXVZcXg5S1N1MEdzRkVUUk5yWGtpcjJDTGFZWDFpdGc?oc=5",
       "date": "2026-12-01T14:41:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "경향신문",
+      "kind": "언론 보도 모음",
+      "title": "‘좀비 담배’로 히로시마서 방출된 야노 마사야 “KBO서 관심…날 가장 원하는 한국팀 가고파” - 경향신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZZkVVR3pyTUdGWVBkSVNzTkpXRmpkemRsN0p3S1pieWpPejFwWUQzM3NvSERwQ25DZUlCSW16WS1qRlBvSnAwRkdRMXIxNlpUVTJJcUdFQko1QdIBX0FVX3lxTE81bEc0MnUzSzc3M3dicjJ3aEdKX3ZpOUhabWxPLTI1V2JMU05GTk5McmdWdENYZjQ3MEZtSzZaY21aLWZ5Z3lXMlBmSjZseVg1Yll0UUJtbkpZTmhuVHlN?oc=5",
+      "date": "2026-12-01T11:21:00+00:00"
     },
     {
       "league": "KBO",
@@ -571,20 +571,20 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "조선일보",
+      "kind": "언론 보도 모음",
+      "title": "'좀비 담배' 파문에 'KBO 희롱' 거짓말까지 친 건가...KIA-KT-롯데에 물었다 \"영입 가능성 0%\" - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSlZYRDJ2N0VVeEZuTVBHa2ptZkhRSWNYZ1duaHJjcUZxQloyRXl1R2lHd3JUbjlpWXZzNU9KTmN1dHl0OU1hZDFpMmZUT0hxOThENDg0WDR2Y1pxRlRTc2x2dTZTN2NPcHI3aEVQUno1cWVObHIzVDRiNFlpQnQ5NnRuYw?oc=5",
+      "date": "2026-12-01T05:18:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "금강일보",
       "kind": "언론 보도 모음",
       "title": "2027 KBO FA 일정·현황 총정리 - 금강일보",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBlU0JPb2pldDJSclotM1lTNnQwRElkdWRZVTVpSEpHcG83dGFadlZMSW9zOXlrRWhaanI4VWtscUlmbm5ld04zMzVVaGprb20tUm9LbnJRWHdTOW9NSHdYWTdiRVkyU1Iwd0E?oc=5",
       "date": "2026-12-01T04:25:56+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Reliever was traded for same HOFer -- twice",
-      "url": "https://www.mlb.com/news/rickey-henderson-eric-plunk-trades-history",
-      "date": "2024-12-05T05:00:00+00:00"
     }
   ],
   "errors": []
