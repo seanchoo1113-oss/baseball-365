@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T10:14:31.241361+00:00",
+  "updated": "2026-12-09T11:58:13.254532+00:00",
   "items": [
     {
       "league": "MLB",
@@ -76,11 +76,29 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "지디넷코리아",
+      "kind": "언론 보도 모음",
+      "title": "티빙 \"KBO 중계 이용자 2년 새 42% 증가\" - 지디넷코리아",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IZmNZNl9FUnFTSFVKMWFuZG9kdklQemU2YzFLc0puZG40RldtaDF3N2kyaVU1N0dINU11RHdHX1pnNVZucDhZZ3VsblJOX0J5VENhQVR3?oc=5",
+      "date": "2026-12-09T03:04:42+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "테크M",
       "kind": "언론 보도 모음",
       "title": "'보는 야구에서 즐기는 야구로'...티빙, KBO 중계 이용자수·시청시간 '쑥' - 테크M",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMc3dQdF9ON3FNaXVKWEx6QURoTzV0c1RwZktVM2NMYzF0YkN1QlhMSldfemhTSUxqVDFVTkVZYlVxMlJYZTYxNFZTRzVOR1BFSTBPZ21CdTZRVUdsRS15TXJnQVdEZVVGdkHSAWpBVV95cUxQTHN3UHRfTjdxTWl1SlhMekFEaE81dHNUcGZLVTNjTGMxdGJDdUJYTEpXX3poU0lMalQxVU5FWWJVcTJSWGU2MTRWU0c1TkdQRUkwT2dtQnU2UVVHbEUteU1yZ0FXRGVVRnZB?oc=5",
       "date": "2026-12-09T02:34:08+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "매일일보",
+      "kind": "언론 보도 모음",
+      "title": "동아오츠카, 유소년 야구 발전 지원…2000만원 상당 후원물품 전달 - 매일일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xWDlVVVY5cGJiZ0hwMjM2Mlh2bkNJQncyeUdUd0VKN05Mc1RNUTJybURKeVM0TTlJVlh5dnVBSnNVaE5jWUlrS2c5VTdPZ2NFM3Z2dUlra0l6VXJ2VFhPQ1BOeTA?oc=5",
+      "date": "2026-12-09T02:01:24+00:00"
     },
     {
       "league": "KBO",
@@ -117,15 +135,6 @@
       "title": "티빙 KBO 중계 3년…경기당 평균 이용자 42% 증가 - 연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yRVB6NExlN2tSdFZmYVdQekxwbmVjc2hXZjBrWFp0aEpFY0xNVC1rOWkteVBINk81Q3JIWlllQzBXbDQ3YklXVGNFelhhWHRPN2pYbUxtM2JrclpSQmtnRtIBYEFVX3lxTE1yRVB6NExlN2tSdFZmYVdQekxwbmVjc2hXZjBrWFp0aEpFY0xNVC1rOWkteVBINk81Q3JIWlllQzBXbDQ3YklXVGNFelhhWHRPN2pYbUxtM2JrclpSQmtnRg?oc=5",
       "date": "2026-12-09T00:55:52+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "대한경제",
-      "kind": "언론 보도 모음",
-      "title": "동아오츠카, 유소년 야구 꿈나무 위해 2000만원 상당 물폼 후원 - 대한경제",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE85clBUTi1zRlkwMDItWlA4d1hRajZ4cmNLV1hIT2VFU1dsMEh4Rm8ybTJBY1ZXS3lzdFktWVlCZ2tIT3JxVHAxWE42Y3RNbWxsd3poY2ZXbGZXQkdQcGFRTTA5SXBFNXVTVHNMTzBlbGhfNlk?oc=5",
-      "date": "2026-12-09T00:47:49+00:00"
     },
     {
       "league": "KBO",
@@ -270,15 +279,6 @@
       "title": "프로야구 삼성, 12년 만의 우승에도 골든글러브는 ‘빈손’ - 한겨레",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGQ0lzcEYyYnNnSlE1QnVhOENtZFZuVnVXeW9Va3EzN3JUMG9CZnBub0s4MlRwUklldm5DSUVGdWdoRDF5Y0wtVFZGYm84ZFBPbkcxbHNxZjZoLXkzVkFITW1zU005NWs?oc=5",
       "date": "2026-12-08T09:54:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "bnt뉴스",
-      "kind": "언론 보도 모음",
-      "title": "1박2일, 프로야구 KBO 특집 - bnt뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPM3VQdjY2WUY0Z2F6RGtkUFFUOGFEVFFaVUJxVkVxOXZjQkI4cGJXUVVGUzFOdENqWm1yUnNSbEJxb0UtamlKb09LMnEyOVJUMlVtazA4RHRfTExlMnBRVTMyT1o?oc=5",
-      "date": "2026-12-08T06:54:56+00:00"
     },
     {
       "league": "MLB",
@@ -445,20 +445,20 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "조선일보",
+      "kind": "언론 보도 모음",
+      "title": "김도영 삼진 잡은 대만 은행 직원, KBO행 거절했다 \"왕옌청 가라고 했지만\" - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNmd3Nk1Sd3JqLWdiT2pscUV0UXFpUnZoRmZZU04wZzFkbnpVSmx3Q0h1S2dkdVI1ODhjRW5lOU0zZjhMMmRYLW5fM3hUZkVEUFFnbkZYdmdNREFHSnppWkV6R3FRZk5Nb1hhaFlGVzRFSkRIWkVNbktiX0tmRjI2bTFQODFyWVJSdWJR?oc=5",
+      "date": "2026-12-06T17:51:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "경기신문",
       "kind": "언론 보도 모음",
       "title": "'황금장갑의 주인공은?' KBO 골든글러브 시상식 8일 개최 - 경기신문",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84c0pkaE1DelRNMEVaaDQ4c2JVOENKRmRnVGVud25ISmZCT0ZjV0pHbjFlcWR3c1B3SkZJNVJldzJVRWlTTi1EWEZRUFlxRUh3VkFPbzIxbVdFQVY1UEx5UkdR?oc=5",
       "date": "2026-12-06T05:21:23+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "위키트리",
-      "kind": "언론 보도 모음",
-      "title": "KBO 최다 관중 행진이 안방으로…‘기프트’ 등 야구 드라마 5편 줄줄이 출격 - 위키트리",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pY3JSMkpLZFRicWdXZDFKdVlSd2dzaFBxeGZnY01rdGpfZVJjM2JzR0dWOFY5djg5bENGajJpLTRJdFBQdjZhS0NNYjRNMTV4clJKdHlB?oc=5",
-      "date": "2026-12-05T03:31:00+00:00"
     },
     {
       "league": "KBO",
