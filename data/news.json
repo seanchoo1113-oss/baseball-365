@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-09T17:50:46.817529+00:00",
+  "updated": "2026-12-09T19:28:58.573011+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Listen LIVE: Minor League phase of Rule 5 Draft",
+      "url": "https://www.mlb.com/news/2026-rule-5-draft-minor-league-phase",
+      "date": "2026-12-09T19:24:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Blue Jays Sign Thomas Pannone, Jacob Amaya To Minor League Deals",
+      "url": "https://www.mlbtraderumors.com/2026/12/blue-jays-sign-thomas-pannone-jacob-amaya-to-minor-league-deals.html",
+      "date": "2026-12-09T18:52:04+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Jack Quinlan, Cubs broadcaster in '50s and '60s, named Frick Award winner",
+      "url": "https://www.mlb.com/news/jack-quinlan-named-2027-ford-c-frick-award-winner",
+      "date": "2026-12-09T18:35:00+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -45,15 +72,6 @@
       "title": "The Opener: Rule 5 Draft, Today’s Player Chat, Wheeler",
       "url": "https://www.mlbtraderumors.com/2026/12/the-opener-rule-5-draft-todays-player-chat-wheeler.html",
       "date": "2026-12-09T14:46:52+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "The Minor League phase of the Rule 5 Draft is today -- here’s what to know",
-      "url": "https://www.mlb.com/news/rule-5-draft-2026-minor-league-phase-preview",
-      "date": "2026-12-09T05:00:00+00:00"
     },
     {
       "league": "MLB",
@@ -112,20 +130,20 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "지디넷코리아",
+      "kind": "언론 보도 모음",
+      "title": "티빙 \"KBO 중계 이용자 2년 새 42% 증가\" - 지디넷코리아",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IZmNZNl9FUnFTSFVKMWFuZG9kdklQemU2YzFLc0puZG40RldtaDF3N2kyaVU1N0dINU11RHdHX1pnNVZucDhZZ3VsblJOX0J5VENhQVR3?oc=5",
+      "date": "2026-12-09T03:04:42+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "테크M",
       "kind": "언론 보도 모음",
       "title": "'보는 야구에서 즐기는 야구로'...티빙, KBO 중계 이용자수·시청시간 '쑥' - 테크M",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMc3dQdF9ON3FNaXVKWEx6QURoTzV0c1RwZktVM2NMYzF0YkN1QlhMSldfemhTSUxqVDFVTkVZYlVxMlJYZTYxNFZTRzVOR1BFSTBPZ21CdTZRVUdsRS15TXJnQVdEZVVGdkHSAWpBVV95cUxQTHN3UHRfTjdxTWl1SlhMekFEaE81dHNUcGZLVTNjTGMxdGJDdUJYTEpXX3poU0lMalQxVU5FWWJVcTJSWGU2MTRWU0c1TkdQRUkwT2dtQnU2UVVHbEUteU1yZ0FXRGVVRnZB?oc=5",
       "date": "2026-12-09T02:34:08+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "뉴스캐치",
-      "kind": "언론 보도 모음",
-      "title": "동아오츠카, KBO 골든글러브 시상식서 유소년 야구 꿈나무 지원 나서 - 뉴스캐치",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBCelpsZE11bnpnMmNhdGhMbzM4dlFmcHNMTkFyNURKXzBKY0JKWk51WS0zVEUyeklvd1VENGNVT0tOXy1fcVdvMlQzVGtld2lpXzVPT0NtZDAwTWNfWTlndHR4eGpyNk11cThrblIyQQ?oc=5",
-      "date": "2026-12-09T02:15:56+00:00"
     },
     {
       "league": "KBO",
@@ -317,15 +335,6 @@
       "date": "2026-12-08T09:54:00+00:00"
     },
     {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "bnt뉴스",
-      "kind": "언론 보도 모음",
-      "title": "1박2일, 프로야구 KBO 특집 - bnt뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPM3VQdjY2WUY0Z2F6RGtkUFFUOGFEVFFaVUJxVkVxOXZjQkI4cGJXUVVGUzFOdENqWm1yUnNSbEJxb0UtamlKb09LMnEyOVJUMlVtazA4RHRfTExlMnBRVTMyT1o?oc=5",
-      "date": "2026-12-08T06:54:56+00:00"
-    },
-    {
       "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
@@ -372,15 +381,6 @@
     },
     {
       "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Braves, Tyler Zuber Agree To Minor League Deal",
-      "url": "https://www.mlbtraderumors.com/2026/12/braves-tyler-zuber-agree-to-minor-league-deal.html",
-      "date": "2026-12-08T01:14:00+00:00"
-    },
-    {
-      "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
@@ -396,15 +396,6 @@
       "title": "Watch all-access MLBx: Mumbai, MLB's first live event in India",
       "url": "https://www.mlb.com/news/watch-mlb-head-to-india-for-first-time-in-mlbx-mumbai",
       "date": "2026-12-07T22:44:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Inside the Rockies' history drafting ... quarterbacks?",
-      "url": "https://www.mlb.com/news/quarterbacks-drafted-by-rockies",
-      "date": "2026-12-07T19:43:47+00:00"
     },
     {
       "league": "MLB",
@@ -445,6 +436,15 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "조선일보",
+      "kind": "언론 보도 모음",
+      "title": "김도영 삼진 잡은 대만 은행 직원, KBO행 거절했다 \"왕옌청 가라고 했지만\" - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNmd3Nk1Sd3JqLWdiT2pscUV0UXFpUnZoRmZZU04wZzFkbnpVSmx3Q0h1S2dkdVI1ODhjRW5lOU0zZjhMMmRYLW5fM3hUZkVEUFFnbkZYdmdNREFHSnppWkV6R3FRZk5Nb1hhaFlGVzRFSkRIWkVNbktiX0tmRjI2bTFQODFyWVJSdWJR?oc=5",
+      "date": "2026-12-06T17:51:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "경기신문",
       "kind": "언론 보도 모음",
       "title": "'황금장갑의 주인공은?' KBO 골든글러브 시상식 8일 개최 - 경기신문",
@@ -454,11 +454,11 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "위키트리",
+      "publisher": "뉴시스",
       "kind": "언론 보도 모음",
-      "title": "KBO 최다 관중 행진이 안방으로…‘기프트’ 등 야구 드라마 5편 줄줄이 출격 - 위키트리",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pY3JSMkpLZFRicWdXZDFKdVlSd2dzaFBxeGZnY01rdGpfZVJjM2JzR0dWOFY5djg5bENGajJpLTRJdFBQdjZhS0NNYjRNMTV4clJKdHlB?oc=5",
-      "date": "2026-12-05T03:31:00+00:00"
+      "title": "유신고 야구, 내년 KBO 신인 드래프트 7명 배출…전국 1위 - 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwS1hfX25Pdm5YRHhSYzVUN2txU3VhTlZTUHZaOTU4SUtqcGE0UUpOUzZxaFZEN3R5S0JwOXV0R0N3b2VFNHhEUGdnSEhfM25DbDZYMFpQd25vT2Zsb0QzbtIBeEFVX3lxTFBPQk9VNGdSZzlVaEE4UmJaRTRQaVRxZG9Xc1FWMmx3RUJ3MDdueWdIbHAtekM1R2M4Q21LX2Q3TDc0LVdRRVJ1eXB6UkFIVzQwX2VmVUFPdEotbkNVYzI4bXQzZXVUaGE2endBZW9aMDR0alFNaGhVMQ?oc=5",
+      "date": "2026-12-06T03:26:00+00:00"
     },
     {
       "league": "KBO",
