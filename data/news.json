@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T11:58:13.254532+00:00",
+  "updated": "2026-12-09T14:06:55.830233+00:00",
   "items": [
     {
       "league": "MLB",
@@ -88,8 +88,8 @@
       "publisher": "테크M",
       "kind": "언론 보도 모음",
       "title": "'보는 야구에서 즐기는 야구로'...티빙, KBO 중계 이용자수·시청시간 '쑥' - 테크M",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMc3dQdF9ON3FNaXVKWEx6QURoTzV0c1RwZktVM2NMYzF0YkN1QlhMSldfemhTSUxqVDFVTkVZYlVxMlJYZTYxNFZTRzVOR1BFSTBPZ21CdTZRVUdsRS15TXJnQVdEZVVGdkHSAWpBVV95cUxQTHN3UHRfTjdxTWl1SlhMekFEaE81dHNUcGZLVTNjTGMxdGJDdUJYTEpXX3poU0lMalQxVU5FWWJVcTJSWGU2MTRWU0c1TkdQRUkwT2dtQnU2UVVHbEUteU1yZ0FXRGVVRnZB?oc=5",
-      "date": "2026-12-09T02:34:08+00:00"
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50R19iVWI2Mmg5VDZpY25mMGRpZmVIUTA2VjBaXzRTbGdDWVNWSnBZOUFjNjBYQkx6UzBkZmRoNTduYmpxc0lWZVNSSy01eExuM21yejl5ZWEzYU5KQmxEbDY2Vy1GZ9IBakFVX3lxTFBMc3dQdF9ON3FNaXVKWEx6QURoTzV0c1RwZktVM2NMYzF0YkN1QlhMSldfemhTSUxqVDFVTkVZYlVxMlJYZTYxNFZTRzVOR1BFSTBPZ21CdTZRVUdsRS15TXJnQVdEZVVGdkE?oc=5",
+      "date": "2026-12-09T02:11:56+00:00"
     },
     {
       "league": "KBO",
@@ -133,8 +133,17 @@
       "publisher": "연합뉴스",
       "kind": "언론 보도 모음",
       "title": "티빙 KBO 중계 3년…경기당 평균 이용자 42% 증가 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yRVB6NExlN2tSdFZmYVdQekxwbmVjc2hXZjBrWFp0aEpFY0xNVC1rOWkteVBINk81Q3JIWlllQzBXbDQ3YklXVGNFelhhWHRPN2pYbUxtM2JrclpSQmtnRtIBYEFVX3lxTE1yRVB6NExlN2tSdFZmYVdQekxwbmVjc2hXZjBrWFp0aEpFY0xNVC1rOWkteVBINk81Q3JIWlllQzBXbDQ3YklXVGNFelhhWHRPN2pYbUxtM2JrclpSQmtnRg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwQlZZSTFLMWZOeUFsSUM4djBueXA0YWh3U3AzWUE2d1FKbHJiRUVLdnJGME16S2Z3V1NYbUZ4RGExMm55LUJkTndnSHhtT005XzlJX1pjYUJ4MzjSAWBBVV95cUxNckVQejRMZTdrUnRWZmFXUHpMcG5lY3NoV2Ywa1hadGhKRWNMTVQtazlpLXlQSDZPNUNySFpZZUMwV2w0N2JJV1RjRXpYYVh0TzdqWG1MbTNia3JaUkJrZ0Y?oc=5",
       "date": "2026-12-09T00:55:52+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "대한경제",
+      "kind": "언론 보도 모음",
+      "title": "동아오츠카, 유소년 야구 꿈나무 위해 2000만원 상당 물폼 후원 - 대한경제",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE85clBUTi1zRlkwMDItWlA4d1hRajZ4cmNLV1hIT2VFU1dsMEh4Rm8ybTJBY1ZXS3lzdFktWVlCZ2tIT3JxVHAxWE42Y3RNbWxsd3poY2ZXbGZXQkdQcGFRTTA5SXBFNXVTVHNMTzBlbGhfNlk?oc=5",
+      "date": "2026-12-09T00:47:49+00:00"
     },
     {
       "league": "KBO",
@@ -445,11 +454,11 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "조선일보",
+      "publisher": "뉴스핌",
       "kind": "언론 보도 모음",
-      "title": "김도영 삼진 잡은 대만 은행 직원, KBO행 거절했다 \"왕옌청 가라고 했지만\" - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNmd3Nk1Sd3JqLWdiT2pscUV0UXFpUnZoRmZZU04wZzFkbnpVSmx3Q0h1S2dkdVI1ODhjRW5lOU0zZjhMMmRYLW5fM3hUZkVEUFFnbkZYdmdNREFHSnppWkV6R3FRZk5Nb1hhaFlGVzRFSkRIWkVNbktiX0tmRjI2bTFQODFyWVJSdWJR?oc=5",
-      "date": "2026-12-06T17:51:00+00:00"
+      "title": "[프로야구] 2026 일구대상 김도영 수상, 최고 투타상에 각각 곽빈·구자욱 - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9jSWRieUVsU0hiSGF5amtRem9mLWNiMjdXNEYtV2FHTWVXbnJ1VU4xVkdLX0FHQ1NKS0xWbHd1REpaTkRWMmdUakhHYXN1QzNRSTVHV0N0bUlNQVV2?oc=5",
+      "date": "2026-12-07T04:50:00+00:00"
     },
     {
       "league": "KBO",
@@ -558,15 +567,6 @@
       "title": "프로야구 골든글러브 시상식, 8일 서울 롯데호텔서 개최 - 기호일보",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAxQ0tjSlg4NUlCV3dsUlQzc29jU0NGN215eVRNVjJiSjlDMGVwWGNjVDlBQUNXWnA5VDFnZE1ET1pFaEItZXZ0MXJaaDdDdDhZLWo1TFJVdl9sYTJ2aGFqSDA3MkFuYkRBa1VuNVJjSQ?oc=5",
       "date": "2026-12-03T01:34:07+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "머니투데이",
-      "kind": "언론 보도 모음",
-      "title": "'MLB·日 전문가까지 총출동' KBO 윈터미팅 개최, 울산 웨일즈 포함 250명 모여 한국 야구 미래 논의한다 - 머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1fMnRXNE5udDdPWlo2elNpeEt1UjZ2aEJSd1I0c3BCOVVjQTctdzVkMlZkNk96amR1X2Ixa1VBQmRIbE91MEpDUTB4VG54NTM5RnN6ZFFzRmpnTGktc001bEw2SW5KbXZMSUHSAW9BVV95cUxPdDR5Z1BTNHhDS0N1cElaeml5c1NuR0ZXUFdFNV9hSk9ZODBYNFJHcWp4cG1iQlh6bFMwR0IzODNFSXNIb21pQVZpNmlPelZYTmVSam9Wa0xqWWc0S1o1NDJDdW15NF9laVZ1V1d0NXM?oc=5",
-      "date": "2026-12-02T13:01:00+00:00"
     },
     {
       "league": "MLB",
