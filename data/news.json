@@ -1,6 +1,60 @@
 {
-  "updated": "2026-12-09T03:41:18.941711+00:00",
+  "updated": "2026-12-09T05:57:10.376561+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "The Minor League phase of the Rule 5 Draft is today -- here’s what to know",
+      "url": "https://www.mlb.com/news/rule-5-draft-2026-minor-league-phase-preview",
+      "date": "2026-12-09T05:00:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "From 25-game winner to naval hero",
+      "url": "https://www.mlb.com/news/bob-feller-enlists-in-navy-for-world-war-ii",
+      "date": "2026-12-09T05:00:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Crime Dog part of multiple history-making trades",
+      "url": "https://www.mlb.com/news/fred-mcgriff-trade-history",
+      "date": "2026-12-09T05:00:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "MLB, MLBPA scheduled to meet on Thursday",
+      "url": "https://www.mlb.com/news/mlb-mlbpa-meeting",
+      "date": "2026-12-09T04:00:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Read The Transcript Of Our Chat With Former MLB Catcher Terry Kennedy",
+      "url": "https://www.mlbtraderumors.com/2026/12/live-chat-with-former-mlb-catcher-terry-kennedy.html",
+      "date": "2026-12-09T03:59:48+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "뉴스락",
+      "kind": "언론 보도 모음",
+      "title": "동아오츠카, 유소년 야구에 2천만원 물품 후원…KBO 통해 전달 - 뉴스락",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFT1B1SFRaSFc3ZXFpRjRTc09wZGJzajBjUzhKQW8zMHdudzk2azlWY0JZcTFyVmM1TTVib1VTRE9WMl85UnY5ejM4bXoxUnM1OFhEZWlPOHYyQ3NVUER3OXhHLTg3ZmNjc0ZSYQ?oc=5",
+      "date": "2026-12-09T03:45:46+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -25,8 +79,8 @@
       "publisher": "테크M",
       "kind": "언론 보도 모음",
       "title": "'보는 야구에서 즐기는 야구로'...티빙, KBO 중계 이용자수·시청시간 '쑥' - 테크M",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50R19iVWI2Mmg5VDZpY25mMGRpZmVIUTA2VjBaXzRTbGdDWVNWSnBZOUFjNjBYQkx6UzBkZmRoNTduYmpxc0lWZVNSSy01eExuM21yejl5ZWEzYU5KQmxEbDY2Vy1GZ9IBakFVX3lxTFBMc3dQdF9ON3FNaXVKWEx6QURoTzV0c1RwZktVM2NMYzF0YkN1QlhMSldfemhTSUxqVDFVTkVZYlVxMlJYZTYxNFZTRzVOR1BFSTBPZ21CdTZRVUdsRS15TXJnQVdEZVVGdkE?oc=5",
-      "date": "2026-12-09T02:11:56+00:00"
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMc3dQdF9ON3FNaXVKWEx6QURoTzV0c1RwZktVM2NMYzF0YkN1QlhMSldfemhTSUxqVDFVTkVZYlVxMlJYZTYxNFZTRzVOR1BFSTBPZ21CdTZRVUdsRS15TXJnQVdEZVVGdkHSAWpBVV95cUxQTHN3UHRfTjdxTWl1SlhMekFEaE81dHNUcGZLVTNjTGMxdGJDdUJYTEpXX3poU0lMalQxVU5FWWJVcTJSWGU2MTRWU0c1TkdQRUkwT2dtQnU2UVVHbEUteU1yZ0FXRGVVRnZB?oc=5",
+      "date": "2026-12-09T02:34:08+00:00"
     },
     {
       "league": "KBO",
@@ -52,7 +106,7 @@
       "publisher": "푸드투데이",
       "kind": "언론 보도 모음",
       "title": "동아오츠카, KBO 골든글러브 시상식서 '포카리스웨트 유소년 야구 발전 후원' 전달식 - 푸드투데이",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIdE9DNGdJSmlaR0RiTVgwQ2N4MGEtRDdXeTA2SWtGVFVRcUVicUhNYm14bUQ2RTNYSkszdzZCVHc1b2lMWnlVYXFxa25hbkYyT3YzZFpld0JkZHBWWllpb09WdUVTUQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9yZzlXNkhvOVpiN1o5cmcxR19XNjN2WlZWV2s5dGFMM0pVSzQwVnRWNDdrazdWOG56Vm0tZkhlamIwMFZFTWlFRlM1Q2tVU0doR0tTVVVjbEtGaTExRC1IdVpvVFo?oc=5",
       "date": "2026-12-09T01:53:17+00:00"
     },
     {
@@ -92,15 +146,6 @@
       "date": "2026-12-09T00:40:00+00:00"
     },
     {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "연합뉴스",
-      "kind": "언론 보도 모음",
-      "title": "황금장갑의 주인공은…프로야구 골든글러브 시상식 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XSGF6VHhLbjRZeW1yMFh5VXN5d1E3S2I5dU92N093UVlYZWF0S1Rvd1V4a1lXQ0hCelRHRWtqUzFaRnkydndSeTZWNWhTRHpXSGk4bkk2R3dWQWM?oc=5",
-      "date": "2026-12-09T00:03:33+00:00"
-    },
-    {
       "league": "MLB",
       "source": "MLB Trade Rumors",
       "publisher": "MLB Trade Rumors",
@@ -129,12 +174,12 @@
     },
     {
       "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Read The Transcript Of Our Chat With Former MLB Catcher Terry Kennedy",
-      "url": "https://www.mlbtraderumors.com/2026/12/live-chat-with-former-mlb-catcher-terry-kennedy.html",
-      "date": "2026-12-08T19:05:48+00:00"
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Flying bags, ump bumps, midgame naps: The Reds' wildest ejections",
+      "url": "https://www.mlb.com/news/reds-most-memorable-ejections",
+      "date": "2026-12-08T19:41:06+00:00"
     },
     {
       "league": "MLB",
@@ -147,12 +192,30 @@
     },
     {
       "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Japanese fireballer gets first look at hoped-for future home in Bronx",
+      "url": "https://www.mlb.com/news/kosei-hiroike-tours-yankee-stadium",
+      "date": "2026-12-08T18:03:00+00:00"
+    },
+    {
+      "league": "MLB",
       "source": "MLB Trade Rumors",
       "publisher": "MLB Trade Rumors",
       "kind": "이적시장 보도",
       "title": "NPB’s Yakult Swallows Sign Jared Shuster",
       "url": "https://www.mlbtraderumors.com/2026/12/jared-shuster-signs-japan-yakult-swallows.html",
       "date": "2026-12-08T16:57:15+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "The day that Johan Santana tried to save the Mets' season",
+      "url": "https://www.mlb.com/news/johan-santana-keeps-mets-alive-with-three-hit-shutout-in-2008",
+      "date": "2026-12-08T15:30:19+00:00"
     },
     {
       "league": "MLB",
@@ -180,6 +243,24 @@
       "title": "11 moments that got Moose to Cooperstown",
       "url": "https://www.mlb.com/news/mike-mussina-s-top-moments-c303002702",
       "date": "2026-12-08T13:46:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "The best baseball players born on Dec. 9",
+      "url": "https://www.mlb.com/news/baseball-birthdays-for-december-9",
+      "date": "2026-12-08T10:02:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "한겨레",
+      "kind": "언론 보도 모음",
+      "title": "프로야구 삼성, 12년 만의 우승에도 골든글러브는 ‘빈손’ - 한겨레",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGQ0lzcEYyYnNnSlE1QnVhOENtZFZuVnVXeW9Va3EzN3JUMG9CZnBub0s4MlRwUklldm5DSUVGdWdoRDF5Y0wtVFZGYm84ZFBPbkcxbHNxZjZoLXkzVkFITW1zU005NWs?oc=5",
+      "date": "2026-12-08T09:54:00+00:00"
     },
     {
       "league": "MLB",
@@ -261,15 +342,6 @@
       "title": "Rays kick off 'Week of Giving' by building playhouses for Habitat for Humanity homeowners",
       "url": "https://www.mlb.com/news/rays-habitat-for-humanity-annual-week-of-giving",
       "date": "2026-12-07T23:19:02+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Bochy becomes first Hall of Fame manager born outside the U.S.",
-      "url": "https://www.mlb.com/news/mlb-hall-of-famers-born-outside-the-united-states",
-      "date": "2026-12-07T23:11:00+00:00"
     },
     {
       "league": "MLB",
@@ -355,74 +427,11 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "뉴스핌",
-      "kind": "언론 보도 모음",
-      "title": "[프로야구] 2026 일구대상 김도영 수상, 최고 투타상에 각각 곽빈·구자욱 - 뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9jSWRieUVsU0hiSGF5amtRem9mLWNiMjdXNEYtV2FHTWVXbnJ1VU4xVkdLX0FHQ1NKS0xWbHd1REpaTkRWMmdUakhHYXN1QzNRSTVHV0N0bUlNQVV2?oc=5",
-      "date": "2026-12-07T04:50:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "How Bochy and Baker stack up among the game’s legendary managers",
-      "url": "https://www.mlb.com/news/bruce-bochy-dusty-baker-2027-hall-of-fame-did-you-know",
-      "date": "2026-12-07T04:11:22+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Baker to be enshrined in Hall of Fame following one-of-a-kind baseball career",
-      "url": "https://www.mlb.com/news/dusty-baker-elected-to-baseball-hall-of-fame-by-contemporary-baseball-era-committee",
-      "date": "2026-12-07T03:13:59+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "The L.A. Browns? How one day in '41 changed MLB",
-      "url": "https://www.mlb.com/news/the-story-of-the-los-angeles-browns-changed-baseball-forever",
-      "date": "2026-12-07T03:00:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Four-time World Series champ Bochy earns spot in Cooperstown",
-      "url": "https://www.mlb.com/news/bruce-bochy-elected-to-national-baseball-hall-of-fame",
-      "date": "2026-12-07T02:45:40+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "How many toothpicks has Dusty Baker chewed?",
-      "url": "https://www.mlb.com/news/how-many-toothpicks-has-dusty-baker-chewed",
-      "date": "2026-12-07T01:46:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Hall of Fame welcomes world-class skippers Bochy, Baker on Contemporary Era ballot",
-      "url": "https://www.mlb.com/news/hall-of-fame-contemporary-baseball-era-committee-ballot-results-2026",
-      "date": "2026-12-07T01:23:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "조선일보",
       "kind": "언론 보도 모음",
       "title": "김도영 삼진 잡은 대만 은행 직원, KBO행 거절했다 \"왕옌청 가라고 했지만\" - 조선일보",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNmd3Nk1Sd3JqLWdiT2pscUV0UXFpUnZoRmZZU04wZzFkbnpVSmx3Q0h1S2dkdVI1ODhjRW5lOU0zZjhMMmRYLW5fM3hUZkVEUFFnbkZYdmdNREFHSnppWkV6R3FRZk5Nb1hhaFlGVzRFSkRIWkVNbktiX0tmRjI2bTFQODFyWVJSdWJR?oc=5",
-      "date": "2026-12-06T17:50:00+00:00"
+      "date": "2026-12-06T17:51:00+00:00"
     },
     {
       "league": "KBO",
@@ -432,15 +441,6 @@
       "title": "'황금장갑의 주인공은?' KBO 골든글러브 시상식 8일 개최 - 경기신문",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84c0pkaE1DelRNMEVaaDQ4c2JVOENKRmRnVGVud25ISmZCT0ZjV0pHbjFlcWR3c1B3SkZJNVJldzJVRWlTTi1EWEZRUFlxRUh3VkFPbzIxbVdFQVY1UEx5UkdR?oc=5",
       "date": "2026-12-06T05:21:23+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "HOF players and managers, broken down by team",
-      "url": "https://www.mlb.com/news/hall-of-famers-broken-down-by-mlb-team-c302916132",
-      "date": "2026-12-05T21:53:00+00:00"
     },
     {
       "league": "KBO",
