@@ -1,6 +1,60 @@
 {
-  "updated": "2026-12-09T01:43:11.182329+00:00",
+  "updated": "2026-12-09T03:41:18.941711+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Orix Buffaloes Re-Sign Andrés Machado, Anderson Espinoza",
+      "url": "https://www.mlbtraderumors.com/2026/12/orix-buffaloes-resign-andres-machado-anderson-espinoza.html",
+      "date": "2026-12-09T03:08:40+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "지디넷코리아",
+      "kind": "언론 보도 모음",
+      "title": "티빙 \"KBO 중계 이용자 2년 새 42% 증가\" - 지디넷코리아",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IZmNZNl9FUnFTSFVKMWFuZG9kdklQemU2YzFLc0puZG40RldtaDF3N2kyaVU1N0dINU11RHdHX1pnNVZucDhZZ3VsblJOX0J5VENhQVR3?oc=5",
+      "date": "2026-12-09T03:04:42+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "테크M",
+      "kind": "언론 보도 모음",
+      "title": "'보는 야구에서 즐기는 야구로'...티빙, KBO 중계 이용자수·시청시간 '쑥' - 테크M",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50R19iVWI2Mmg5VDZpY25mMGRpZmVIUTA2VjBaXzRTbGdDWVNWSnBZOUFjNjBYQkx6UzBkZmRoNTduYmpxc0lWZVNSSy01eExuM21yejl5ZWEzYU5KQmxEbDY2Vy1GZ9IBakFVX3lxTFBMc3dQdF9ON3FNaXVKWEx6QURoTzV0c1RwZktVM2NMYzF0YkN1QlhMSldfemhTSUxqVDFVTkVZYlVxMlJYZTYxNFZTRzVOR1BFSTBPZ21CdTZRVUdsRS15TXJnQVdEZVVGdkE?oc=5",
+      "date": "2026-12-09T02:11:56+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "매일일보",
+      "kind": "언론 보도 모음",
+      "title": "동아오츠카, 유소년 야구 발전 지원…2000만원 상당 후원물품 전달 - 매일일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xWDlVVVY5cGJiZ0hwMjM2Mlh2bkNJQncyeUdUd0VKN05Mc1RNUTJybURKeVM0TTlJVlh5dnVBSnNVaE5jWUlrS2c5VTdPZ2NFM3Z2dUlra0l6VXJ2VFhPQ1BOeTA?oc=5",
+      "date": "2026-12-09T02:01:24+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "한스경제",
+      "kind": "언론 보도 모음",
+      "title": "야구팬 붙잡은 티빙…KBO 중계 3시즌 만에 이용시간 50%↑ - 한스경제",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBiMnhfeU15RDA4UFplbmlGaFR2ZDYyVWtONWlRdUtpRXRhTXNra0NDXzlrOVNkemxqdDEzWVU0WjhPU1NZNGJJV2hmWTNEdTNVNFdrOHhjenhUSjlnTEZVTlJKZkZnTzFySDI40gFvQVVfeXFMTnZEdjlxbmZUTzl1NmVQbW9GcnRXeFluVk12Q18zb2pZUURJeWViZG1OZ0NRTW51aWp4bkppZGd1eFVOVGFCcXZRUjhDYzdKNVVjeDdqV2Frd0E1aDRsNktSbkNVZTA3N0ZCek0zUWhj?oc=5",
+      "date": "2026-12-09T02:00:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "푸드투데이",
+      "kind": "언론 보도 모음",
+      "title": "동아오츠카, KBO 골든글러브 시상식서 '포카리스웨트 유소년 야구 발전 후원' 전달식 - 푸드투데이",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIdE9DNGdJSmlaR0RiTVgwQ2N4MGEtRDdXeTA2SWtGVFVRcUVicUhNYm14bUQ2RTNYSkszdzZCVHc1b2lMWnlVYXFxa25hbkYyT3YzZFpld0JkZHBWWllpb09WdUVTUQ?oc=5",
+      "date": "2026-12-09T01:53:17+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -16,17 +70,8 @@
       "publisher": "연합뉴스",
       "kind": "언론 보도 모음",
       "title": "티빙 KBO 중계 3년…경기당 평균 이용자 42% 증가 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwQlZZSTFLMWZOeUFsSUM4djBueXA0YWh3U3AzWUE2d1FKbHJiRUVLdnJGME16S2Z3V1NYbUZ4RGExMm55LUJkTndnSHhtT005XzlJX1pjYUJ4MzjSAWBBVV95cUxNckVQejRMZTdrUnRWZmFXUHpMcG5lY3NoV2Ywa1hadGhKRWNMTVQtazlpLXlQSDZPNUNySFpZZUMwV2w0N2JJV1RjRXpYYVh0TzdqWG1MbTNia3JaUkJrZ0Y?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yRVB6NExlN2tSdFZmYVdQekxwbmVjc2hXZjBrWFp0aEpFY0xNVC1rOWkteVBINk81Q3JIWlllQzBXbDQ3YklXVGNFelhhWHRPN2pYbUxtM2JrclpSQmtnRtIBYEFVX3lxTE1yRVB6NExlN2tSdFZmYVdQekxwbmVjc2hXZjBrWFp0aEpFY0xNVC1rOWkteVBINk81Q3JIWlllQzBXbDQ3YklXVGNFelhhWHRPN2pYbUxtM2JrclpSQmtnRg?oc=5",
       "date": "2026-12-09T00:55:52+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "대한경제",
-      "kind": "언론 보도 모음",
-      "title": "동아오츠카, 유소년 야구 꿈나무 위해 2000만원 상당 물폼 후원 - 대한경제",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE85clBUTi1zRlkwMDItWlA4d1hRajZ4cmNLV1hIT2VFU1dsMEh4Rm8ybTJBY1ZXS3lzdFktWVlCZ2tIT3JxVHAxWE42Y3RNbWxsd3poY2ZXbGZXQkdQcGFRTTA5SXBFNXVTVHNMTzBlbGhfNlk?oc=5",
-      "date": "2026-12-09T00:47:49+00:00"
     },
     {
       "league": "KBO",
@@ -45,6 +90,15 @@
       "title": "동아오츠카, KBO 골든글러브 시상식서 유소년 야구 꿈나무 지원 - Chosunbiz",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMU1ZZFZTdjkwX1BpYVhmY0F4UW1leWZqNWpJMHVXaWZZV2xZUWtDVXhpTWpackZYSER3LVFjUXd1Z09BV29xbU94Q1NRU09TM0J5R0s4NllOUDhMZWt3S29FUUdnZTl0Z1I2YXA2d3V6SGhyM18zaFplRnJwaG5lMWJwMXYzd9IBmgFBVV95cUxNXzhLdUF5TkNxSXhiVmphbVVDNm82Tl9odDIwZHl0YUYxcFBOVlk5YzJ6Z2M0TktlX1hTRXJUQkhmMFJ1aDJEYlZld2p4ZFNINFJnbjJHeXN2Y1lvSUd4QVMtWWFDSlhkYm1uN3FXWGlxUzY5YnVrSjFNRWZjRVllVVc3cGdneXhybTFuSzEwUGwwbGZSY3dnRWRn?oc=5",
       "date": "2026-12-09T00:40:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "연합뉴스",
+      "kind": "언론 보도 모음",
+      "title": "황금장갑의 주인공은…프로야구 골든글러브 시상식 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XSGF6VHhLbjRZeW1yMFh5VXN5d1E3S2I5dU92N093UVlYZWF0S1Rvd1V4a1lXQ0hCelRHRWtqUzFaRnkydndSeTZWNWhTRHpXSGk4bkk2R3dWQWM?oc=5",
+      "date": "2026-12-09T00:03:33+00:00"
     },
     {
       "league": "MLB",
@@ -126,24 +180,6 @@
       "title": "11 moments that got Moose to Cooperstown",
       "url": "https://www.mlb.com/news/mike-mussina-s-top-moments-c303002702",
       "date": "2026-12-08T13:46:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "한겨레",
-      "kind": "언론 보도 모음",
-      "title": "프로야구 삼성, 12년 만의 우승에도 골든글러브는 ‘빈손’ - 한겨레",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGQ0lzcEYyYnNnSlE1QnVhOENtZFZuVnVXeW9Va3EzN3JUMG9CZnBub0s4MlRwUklldm5DSUVGdWdoRDF5Y0wtVFZGYm84ZFBPbkcxbHNxZjZoLXkzVkFITW1zU005NWs?oc=5",
-      "date": "2026-12-08T09:54:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "bnt뉴스",
-      "kind": "언론 보도 모음",
-      "title": "1박2일, 프로야구 KBO 특집 - bnt뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPM3VQdjY2WUY0Z2F6RGtkUFFUOGFEVFFaVUJxVkVxOXZjQkI4cGJXUVVGUzFOdENqWm1yUnNSbEJxb0UtamlKb09LMnEyOVJUMlVtazA4RHRfTExlMnBRVTMyT1o?oc=5",
-      "date": "2026-12-08T06:54:56+00:00"
     },
     {
       "league": "MLB",
@@ -261,15 +297,6 @@
       "title": "Trade Rumors Front Office Subscriber Chat Transcript",
       "url": "https://www.mlbtraderumors.com/2026/12/trade-rumors-front-office-subscriber-chat-today-3pm-ct-31.html",
       "date": "2026-12-07T21:00:47+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Marlins Notes: Alcantara, Free Agency, Marsee",
-      "url": "https://www.mlbtraderumors.com/2026/12/marlins-rumors-sandy-alcantara-extension-jakob-marsee-rehab.html",
-      "date": "2026-12-07T20:54:08+00:00"
     },
     {
       "league": "MLB",
@@ -395,7 +422,7 @@
       "kind": "언론 보도 모음",
       "title": "김도영 삼진 잡은 대만 은행 직원, KBO행 거절했다 \"왕옌청 가라고 했지만\" - 조선일보",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNmd3Nk1Sd3JqLWdiT2pscUV0UXFpUnZoRmZZU04wZzFkbnpVSmx3Q0h1S2dkdVI1ODhjRW5lOU0zZjhMMmRYLW5fM3hUZkVEUFFnbkZYdmdNREFHSnppWkV6R3FRZk5Nb1hhaFlGVzRFSkRIWkVNbktiX0tmRjI2bTFQODFyWVJSdWJR?oc=5",
-      "date": "2026-12-06T17:51:00+00:00"
+      "date": "2026-12-06T17:50:00+00:00"
     },
     {
       "league": "KBO",
@@ -414,24 +441,6 @@
       "title": "HOF players and managers, broken down by team",
       "url": "https://www.mlb.com/news/hall-of-famers-broken-down-by-mlb-team-c302916132",
       "date": "2026-12-05T21:53:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "연합뉴스",
-      "kind": "언론 보도 모음",
-      "title": "구자욱 이어 페덱마저 떠난 삼성…일본프로야구 지바롯데 입단 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuNjVnQk43RnJtMjdkaWZqZDl2cFVJUXR3N3FIcFN0SUxyQXU3ZU9oMmpwOHZ3TXJ4cm5XSGxEd2dYdDUzdXZ3bDg2ME5GbV9TampZamFKU3hkYlhBSW9HYdIBYEFVX3lxTFBuNjVnQk43RnJtMjdkaWZqZDl2cFVJUXR3N3FIcFN0SUxyQXU3ZU9oMmpwOHZ3TXJ4cm5XSGxEd2dYdDUzdXZ3bDg2ME5GbV9TampZamFKU3hkYlhBSW9HYQ?oc=5",
-      "date": "2026-12-05T05:04:43+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "위키트리",
-      "kind": "언론 보도 모음",
-      "title": "KBO 최다 관중 행진이 안방으로…‘기프트’ 등 야구 드라마 5편 줄줄이 출격 - 위키트리",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pY3JSMkpLZFRicWdXZDFKdVlSd2dzaFBxeGZnY01rdGpfZVJjM2JzR0dWOFY5djg5bENGajJpLTRJdFBQdjZhS0NNYjRNMTV4clJKdHlB?oc=5",
-      "date": "2026-12-05T03:31:00+00:00"
     },
     {
       "league": "KBO",
@@ -461,15 +470,6 @@
       "date": "2026-12-04T05:40:00+00:00"
     },
     {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "연합뉴스",
-      "kind": "언론 보도 모음",
-      "title": "'308억' 구자욱 몸값은…스벅 655만잔·인천∼대전 야구공 길 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51MlZZTnhFdXN2Z1pqSnFvYzJVOUJDRHI1SzF2cjRDRmRYR2lPZHdXdnFtdFVDUkFkTGhkbzBDWGNpaGZfX2ptcndGbzU5QUFlNllrQlY5Z1BwYVHSAWBBVV95cUxPUmxlX25Kek9xc3I2ODgxTU14Mmo4Tk1lMWxEMFVWcWtCdXZSRmd3RzFvQ05BbXlzNUd4WnVLMU9kUFNvSHFobXZKcEc1MDRTY0NsRkdzTW5LeGZlNl9lcnM?oc=5",
-      "date": "2026-12-04T02:41:19+00:00"
-    },
-    {
       "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
@@ -495,6 +495,15 @@
       "title": "[프로야구] 두산 정수빈, 2026 KBO 페어플레이어상 수상자 선정 - 뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBwOEZqTTBZSzRjc0ROTEhEd1ZoX3JfQVlhYllNRVVuUnV4T3E0dXk0azY2aGVLR3lxWmY4MkhHc19WUDE2b2hSdEswRmxqazFHOWdfanBuZFY5NklS?oc=5",
       "date": "2026-12-03T07:57:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "기호일보",
+      "kind": "언론 보도 모음",
+      "title": "SSG랜더스, 구자욱 8년 308억 원에 영입… KBO리그 역대 최대 규모 - 기호일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE42MjQ5VFhHNjJSdXhNQWNvY0dGVWM4Z0V1RXRoSUdHVHctMXRSYkEwYmloLTFPTm9KMWF0aW9qQS1saV9OajhvVmUwRDg3cUhyU3lNRWdHemxGREdVSlQ5XzJZX1RxODJZYlJROUhiYw?oc=5",
+      "date": "2026-12-03T06:23:00+00:00"
     },
     {
       "league": "KBO",
@@ -567,15 +576,6 @@
       "title": "Play Daily Walkoff: Trivia about your favorite team, 7 days a week",
       "url": "https://www.mlb.com/news/daily-walkoff-trivia-about-your-favorite-team",
       "date": "2026-12-02T05:30:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "이투데이",
-      "kind": "언론 보도 모음",
-      "title": "선수 육성부터 e스포츠 마케팅까지⋯KBO 윈터미팅 3일 개최 - 이투데이",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBvUEtVak9GVjg3WjZJekFhVWs5aFZpTVlHR1FFM3JGUGFSQlFfdFVDVDREZFBQLU81M0JYR0ZwSW5ER3pVeld0SE1taE13SW01by1lWA?oc=5",
-      "date": "2026-12-02T05:13:00+00:00"
     },
     {
       "league": "MLB",
