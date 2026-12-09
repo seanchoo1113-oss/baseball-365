@@ -1,14 +1,32 @@
 {
-  "updated": "2026-12-09T19:28:58.573011+00:00",
+  "updated": "2026-12-09T21:28:04.511161+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Live Chat With MLB Infielder Ryan Kreidler",
+      "url": "https://www.mlbtraderumors.com/2026/12/live-chat-with-mlb-infielder-ryan-kreidler.html",
+      "date": "2026-12-09T20:58:26+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
-      "title": "Listen LIVE: Minor League phase of Rule 5 Draft",
+      "title": "Breaking down the results from the Minor League phase of the Rule 5 Draft",
       "url": "https://www.mlb.com/news/2026-rule-5-draft-minor-league-phase",
-      "date": "2026-12-09T19:24:00+00:00"
+      "date": "2026-12-09T20:58:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Minor League Rule 5 Draft Results",
+      "url": "https://www.mlbtraderumors.com/2026/12/minor-league-rule-5-draft-results.html",
+      "date": "2026-12-09T20:08:43+00:00"
     },
     {
       "league": "MLB",
@@ -345,24 +363,6 @@
     },
     {
       "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "KBO’s KT Wiz Sign Lewis Thorpe",
-      "url": "https://www.mlbtraderumors.com/2026/12/kbos-kt-wiz-sign-lewis-thorpe.html",
-      "date": "2026-12-08T04:01:54+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "The Blue Jays Still Have A Major Need",
-      "url": "https://www.mlbtraderumors.com/2026/12/the-blue-jays-still-have-a-major-need.html",
-      "date": "2026-12-08T03:03:45+00:00"
-    },
-    {
-      "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
@@ -436,6 +436,15 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "뉴스핌",
+      "kind": "언론 보도 모음",
+      "title": "[프로야구] 2026 일구대상 김도영 수상, 최고 투타상에 각각 곽빈·구자욱 - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9jSWRieUVsU0hiSGF5amtRem9mLWNiMjdXNEYtV2FHTWVXbnJ1VU4xVkdLX0FHQ1NKS0xWbHd1REpaTkRWMmdUakhHYXN1QzNRSTVHV0N0bUlNQVV2?oc=5",
+      "date": "2026-12-07T04:50:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "조선일보",
       "kind": "언론 보도 모음",
       "title": "김도영 삼진 잡은 대만 은행 직원, KBO행 거절했다 \"왕옌청 가라고 했지만\" - 조선일보",
@@ -450,15 +459,6 @@
       "title": "'황금장갑의 주인공은?' KBO 골든글러브 시상식 8일 개최 - 경기신문",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84c0pkaE1DelRNMEVaaDQ4c2JVOENKRmRnVGVud25ISmZCT0ZjV0pHbjFlcWR3c1B3SkZJNVJldzJVRWlTTi1EWEZRUFlxRUh3VkFPbzIxbVdFQVY1UEx5UkdR?oc=5",
       "date": "2026-12-06T05:21:23+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "뉴시스",
-      "kind": "언론 보도 모음",
-      "title": "유신고 야구, 내년 KBO 신인 드래프트 7명 배출…전국 1위 - 뉴시스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwS1hfX25Pdm5YRHhSYzVUN2txU3VhTlZTUHZaOTU4SUtqcGE0UUpOUzZxaFZEN3R5S0JwOXV0R0N3b2VFNHhEUGdnSEhfM25DbDZYMFpQd25vT2Zsb0QzbtIBeEFVX3lxTFBPQk9VNGdSZzlVaEE4UmJaRTRQaVRxZG9Xc1FWMmx3RUJ3MDdueWdIbHAtekM1R2M4Q21LX2Q3TDc0LVdRRVJ1eXB6UkFIVzQwX2VmVUFPdEotbkNVYzI4bXQzZXVUaGE2endBZW9aMDR0alFNaGhVMQ?oc=5",
-      "date": "2026-12-06T03:26:00+00:00"
     },
     {
       "league": "KBO",
