@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-10T04:00:36.145811+00:00",
+  "updated": "2026-12-10T06:03:07.617929+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Read The Transcript Of Our Chat With MLB Infielder Ryan Kreidler",
+      "url": "https://www.mlbtraderumors.com/2026/12/live-chat-with-mlb-infielder-ryan-kreidler.html",
+      "date": "2026-12-10T04:01:26+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "KBO’s Samsung Lions Re-Sign Jack O’Loughlin",
+      "url": "https://www.mlbtraderumors.com/2026/12/kbos-samsung-lions-re-sign-jack-oloughlin.html",
+      "date": "2026-12-10T04:00:27+00:00"
+    },
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
@@ -111,21 +129,30 @@
     },
     {
       "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Read The Transcript Of Our Chat With MLB Infielder Ryan Kreidler",
-      "url": "https://www.mlbtraderumors.com/2026/12/live-chat-with-mlb-infielder-ryan-kreidler.html",
-      "date": "2026-12-09T20:58:26+00:00"
-    },
-    {
-      "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
       "title": "Breaking down the results from the Minor League phase of the Rule 5 Draft",
       "url": "https://www.mlb.com/news/2026-rule-5-draft-minor-league-phase",
       "date": "2026-12-09T20:58:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Rowand laid it all on the line for 'The Catch' -- and captured Philly hearts",
+      "url": "https://www.mlb.com/news/aaron-rowand-crashes-into-fence-to-make-catch-in-2006",
+      "date": "2026-12-09T20:42:09+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Looking back on Reds' trade that landed Tom Seaver from Mets",
+      "url": "https://www.mlb.com/news/reds-trade-for-tom-seaver-from-mets-in-1977",
+      "date": "2026-12-09T20:26:21+00:00"
     },
     {
       "league": "MLB",
@@ -156,6 +183,15 @@
     },
     {
       "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Remembering Soriano's historic 40-40 season with the Nats",
+      "url": "https://www.mlb.com/news/alfonso-soriano-nationals-40-40-season-2006",
+      "date": "2026-12-09T18:05:46+00:00"
+    },
+    {
+      "league": "MLB",
       "source": "MLB Trade Rumors",
       "publisher": "MLB Trade Rumors",
       "kind": "이적시장 보도",
@@ -171,6 +207,15 @@
       "title": "Joe Espada returns to Yanks as senior director of baseball development",
       "url": "https://www.mlb.com/news/joe-espada-joins-yankees-senior-director-of-baseball-development",
       "date": "2026-12-09T16:28:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Gooden flourishes in All-Star Game -- at 19 years old",
+      "url": "https://www.mlb.com/news/dwight-gooden-strikes-out-the-side-at-1984-all-star-game",
+      "date": "2026-12-09T16:02:59+00:00"
     },
     {
       "league": "MLB",
@@ -198,6 +243,15 @@
       "title": "The Opener: Rule 5 Draft, Today’s Player Chat, Wheeler",
       "url": "https://www.mlbtraderumors.com/2026/12/the-opener-rule-5-draft-todays-player-chat-wheeler.html",
       "date": "2026-12-09T14:46:52+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Crawford's greatest feat of speed: A mind-boggling 6 steals in 1 game",
+      "url": "https://www.mlb.com/news/carl-crawford-steals-six-bases-in-one-game",
+      "date": "2026-12-09T13:51:59+00:00"
     },
     {
       "league": "MLB",
@@ -363,15 +417,6 @@
     },
     {
       "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "MLB, MLBPA Will Reportedly Resume Negotiations Thursday",
-      "url": "https://www.mlbtraderumors.com/2026/12/mlb-mlbpa-will-reportedly-resume-negotiations-thursday.html",
-      "date": "2026-12-08T22:18:28+00:00"
-    },
-    {
-      "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
@@ -411,72 +456,18 @@
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
-      "title": "The best baseball players born on Dec. 9",
-      "url": "https://www.mlb.com/news/baseball-birthdays-for-december-9",
-      "date": "2026-12-08T10:02:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Warriors coach Kerr shouts out Baker, Bochy for HOF nods",
-      "url": "https://www.mlb.com/news/steve-kerr-congratulates-dusty-baker-bruce-bochy-on-hall-of-fame-selection",
-      "date": "2026-12-08T02:26:28+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Hall call renders Baker, Bochy speechless — and grateful",
-      "url": "https://www.mlb.com/news/dusty-baker-and-bruce-bochy-reflect-on-hall-of-fame-election",
-      "date": "2026-12-08T02:24:03+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Cooperstown is getting a whole lot cooler thanks to Dusty, toothpicks and all",
-      "url": "https://www.mlb.com/news/dusty-baker-lasting-impact-on-baseball",
-      "date": "2026-12-08T00:21:25+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Watch all-access MLBx: Mumbai, MLB's first live event in India",
-      "url": "https://www.mlb.com/news/watch-mlb-head-to-india-for-first-time-in-mlbx-mumbai",
-      "date": "2026-12-07T22:44:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "World champ Brewers again named Baseball America's Organization of the Year",
-      "url": "https://www.mlb.com/news/brewers-named-organization-of-the-year-by-baseball-america",
-      "date": "2026-12-07T17:18:08+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Legendary track record has Bochy set for just due in Cooperstown",
-      "url": "https://www.mlb.com/news/bruce-bochy-earns-hall-of-fame-spot-with-elite-managing-career",
-      "date": "2026-12-07T15:05:16+00:00"
+      "title": "The best baseball players born on Dec. 10",
+      "url": "https://www.mlb.com/news/baseball-birthdays-for-december-10",
+      "date": "2026-12-08T13:21:00+00:00"
     },
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "조선일보",
+      "publisher": "bnt뉴스",
       "kind": "언론 보도 모음",
-      "title": "김도영 삼진 잡은 대만 은행 직원, KBO행 거절했다 \"왕옌청 가라고 했지만\" - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNmd3Nk1Sd3JqLWdiT2pscUV0UXFpUnZoRmZZU04wZzFkbnpVSmx3Q0h1S2dkdVI1ODhjRW5lOU0zZjhMMmRYLW5fM3hUZkVEUFFnbkZYdmdNREFHSnppWkV6R3FRZk5Nb1hhaFlGVzRFSkRIWkVNbktiX0tmRjI2bTFQODFyWVJSdWJR?oc=5",
-      "date": "2026-12-06T17:51:00+00:00"
+      "title": "1박2일, 프로야구 KBO 특집 - bnt뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPM3VQdjY2WUY0Z2F6RGtkUFFUOGFEVFFaVUJxVkVxOXZjQkI4cGJXUVVGUzFOdENqWm1yUnNSbEJxb0UtamlKb09LMnEyOVJUMlVtazA4RHRfTExlMnBRVTMyT1o?oc=5",
+      "date": "2026-12-08T06:54:56+00:00"
     },
     {
       "league": "KBO",
@@ -486,6 +477,15 @@
       "title": "'황금장갑의 주인공은?' KBO 골든글러브 시상식 8일 개최 - 경기신문",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84c0pkaE1DelRNMEVaaDQ4c2JVOENKRmRnVGVud25ISmZCT0ZjV0pHbjFlcWR3c1B3SkZJNVJldzJVRWlTTi1EWEZRUFlxRUh3VkFPbzIxbVdFQVY1UEx5UkdR?oc=5",
       "date": "2026-12-06T05:21:23+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "위키트리",
+      "kind": "언론 보도 모음",
+      "title": "KBO 최다 관중 행진이 안방으로…‘기프트’ 등 야구 드라마 5편 줄줄이 출격 - 위키트리",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pY3JSMkpLZFRicWdXZDFKdVlSd2dzaFBxeGZnY01rdGpfZVJjM2JzR0dWOFY5djg5bENGajJpLTRJdFBQdjZhS0NNYjRNMTV4clJKdHlB?oc=5",
+      "date": "2026-12-05T03:31:00+00:00"
     },
     {
       "league": "KBO",
@@ -526,6 +526,15 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "굿모닝투데이",
+      "kind": "언론 보도 모음",
+      "title": "두산 정수빈, KBO 페어플레이상 수상 - 굿모닝투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zQTZqcEdJTkFwUm85REhUdWhJdGxVNUpHUjg2RWlYZFUxZjY3UGVZdkg3aXJISE04MWpTMm01ZmdYM2MzWHpaLVhQOFZfZTQ1WnhxVDlNbi1CcjlLM2VVVGVPeWJzcG5vY3c?oc=5",
+      "date": "2026-12-04T04:55:16+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "천지일보",
       "kind": "언론 보도 모음",
       "title": "[야구] 구자욱, SSG와 8년 총액 308억원 FA 계약… KBO 역대 최고액 - 천지일보",
@@ -560,22 +569,13 @@
       "date": "2026-12-03T06:15:56+00:00"
     },
     {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "KBS 뉴스",
-      "kind": "언론 보도 모음",
-      "title": "구자욱, SSG와 8년 총액 308억원 FA 계약…KBO 역대 최고액 - KBS 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBDbkJ5MDByNnB2dkoxTndPUy1CVDZoNGxjSHp0UmhOUTF4R0dKV01sSnBqbmUxX3JnOGpzZWVyYjl5VDh1YmpqOTFRT0luRTM1Y3hIRlh6SDNOSUZ4ZWYzbWZScmFQZw?oc=5",
-      "date": "2026-12-03T05:43:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "연합뉴스",
-      "kind": "언론 보도 모음",
-      "title": "구자욱, SSG와 8년 총액 308억원 FA 계약…KBO 역대 최고액 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoVUdJSnVEUHVCZXNfTmhDLXVySm03NEYzQkt4Y0N5bnFHMW1hdXJYSDRzb2ExeFlaTEFwWS1tUDJYQTg3a25MZTBkN2l3RnFfLUZJdzJFVEw4V1nSAWBBVV95cUxQT0s3NFlrZkNMUUs3YUY1NXBLc3RBZElMQVJ3Sm1zcGx0N29USzNfdkR2c1JOUE9qUE1QR0ctZ0lxbVRzQVc0MjJQTW14MHdkQjNSNzdEWmpXaHVMd2k5WVM?oc=5",
-      "date": "2026-12-03T05:36:26+00:00"
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Australian Baseball League now available on MLB.TV",
+      "url": "https://www.mlb.com/news/australian-baseball-league-on-mlb-tv-for-2026-27-season",
+      "date": "2026-12-02T05:30:00+00:00"
     },
     {
       "league": "MLB",
