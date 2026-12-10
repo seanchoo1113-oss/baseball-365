@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-10T08:29:17.174768+00:00",
+  "updated": "2026-12-10T11:58:34.790225+00:00",
   "items": [
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "뉴스핌",
+      "kind": "언론 보도 모음",
+      "title": "[프로야구] KBO, 박근찬 사무총장 연임 의결…2029년까지 임기 수행 - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96R3Zqa3BJRHVVNzFYQWpXNmRWenRhdjN0eFctYkJ2QmNjR0dNVkxoZTMwNk5IQnVJeWZ0TjNxTnJzaWpnSWZ4eHFGN290REdqelc1LTgwaDAzMEo2?oc=5",
+      "date": "2026-12-10T09:38:00+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -26,7 +35,7 @@
       "kind": "언론 보도 모음",
       "title": "'연봉 3배 껑충'→KBO 1위 우뚝…왕옌청 성공기에 대만 열광, \"또 다른 해외 진출 길 열었다\" - 조선일보",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTk1QRzJ5cGhMaHlZdXBRQlhKaGtobm51VDU5VDE2Qy1lcFk4bDQ3T1IyYVJ6YTMyYXNoM1JpUGpabXhQU3FteVkwZ3NvYlJBTE52cFdVOC14WEotMEg5dGcwTU1xaHRnRUllTzRwZGRYYXMxbU9yd3NvYkY1dWE2bS01bw?oc=5",
-      "date": "2026-12-10T03:19:00+00:00"
+      "date": "2026-12-10T03:26:31+00:00"
     },
     {
       "league": "MLB",
@@ -492,15 +501,6 @@
       "source": "Google 뉴스 검색",
       "publisher": "뉴스핌",
       "kind": "언론 보도 모음",
-      "title": "[프로야구] KIA, '불펜 핵심' 전상현과 4년 56억원 비 FA 다년 계약 - 뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9DQ1dmSjY0WE1VcjA5S1JlTVFoLTRRR3gtMTFmUXExRWMydHFab2VtZE1rNW1hTHo0TWFQNW9DSUE0VWFYcGFDS2RqY0JPblJiNFlpVG9FWmFIVEl5?oc=5",
-      "date": "2026-12-07T06:07:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "뉴스핌",
-      "kind": "언론 보도 모음",
       "title": "[프로야구] 2026 일구대상 김도영 수상, 최고 투타상에 각각 곽빈·구자욱 - 뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9jSWRieUVsU0hiSGF5amtRem9mLWNiMjdXNEYtV2FHTWVXbnJ1VU4xVkdLX0FHQ1NKS0xWbHd1REpaTkRWMmdUakhHYXN1QzNRSTVHV0N0bUlNQVV2?oc=5",
       "date": "2026-12-07T04:50:00+00:00"
@@ -513,15 +513,6 @@
       "title": "김도영 삼진 잡은 대만 은행 직원, KBO행 거절했다 \"왕옌청 가라고 했지만\" - 조선일보",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNmd3Nk1Sd3JqLWdiT2pscUV0UXFpUnZoRmZZU04wZzFkbnpVSmx3Q0h1S2dkdVI1ODhjRW5lOU0zZjhMMmRYLW5fM3hUZkVEUFFnbkZYdmdNREFHSnppWkV6R3FRZk5Nb1hhaFlGVzRFSkRIWkVNbktiX0tmRjI2bTFQODFyWVJSdWJR?oc=5",
       "date": "2026-12-06T17:51:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "경기신문",
-      "kind": "언론 보도 모음",
-      "title": "'황금장갑의 주인공은?' KBO 골든글러브 시상식 8일 개최 - 경기신문",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84c0pkaE1DelRNMEVaaDQ4c2JVOENKRmRnVGVud25ISmZCT0ZjV0pHbjFlcWR3c1B3SkZJNVJldzJVRWlTTi1EWEZRUFlxRUh3VkFPbzIxbVdFQVY1UEx5UkdR?oc=5",
-      "date": "2026-12-06T05:21:23+00:00"
     },
     {
       "league": "KBO",
@@ -567,6 +558,15 @@
       "title": "야구팬들 설렌다! KBO 벌써 2027시즌 운영 계획 사업 논의…2026 윈터미팅 성황리 종료 - 머니투데이",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10ZkZUZDB3NDFzX29zWGowelY0S1d2czlYcFlwNl95WWo4SFZFam9VRHgyQkYxdnhWOTBCVmZZNVNMSmFZeVhlTmFGai1KUEMzd084MkFoTkFoZ3o1YWN2S3dJWS1EV3dLRGfSAW9BVV95cUxOaHBqM09DX1NRc29Pck42R2tzZ1llYWlNdGVVal8yOWk4TWNQaGdJVkdESnZFdkVxLXN5Ry1yNHZzbHdXUl85TFNaNi1rdUxLcjhjYmtVajFkeElkR2NSY0JBSGtkNW9Da0E0VlRYbUk?oc=5",
       "date": "2026-12-04T05:40:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "굿모닝투데이",
+      "kind": "언론 보도 모음",
+      "title": "두산 정수빈, KBO 페어플레이상 수상 - 굿모닝투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zQTZqcEdJTkFwUm85REhUdWhJdGxVNUpHUjg2RWlYZFUxZjY3UGVZdkg3aXJISE04MWpTMm01ZmdYM2MzWHpaLVhQOFZfZTQ1WnhxVDlNbi1CcjlLM2VVVGVPeWJzcG5vY3c?oc=5",
+      "date": "2026-12-04T04:55:16+00:00"
     },
     {
       "league": "MLB",
