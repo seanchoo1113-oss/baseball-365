@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T06:03:07.617929+00:00",
+  "updated": "2026-12-10T08:29:17.174768+00:00",
   "items": [
     {
       "league": "MLB",
@@ -416,6 +416,15 @@
       "date": "2026-12-08T23:44:10+00:00"
     },
     {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "매일일보",
+      "kind": "언론 보도 모음",
+      "title": "프로야구 골든글러브… '97%' 김도영·눈물의 구자욱으로 빛났다 - 매일일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ocE5JdDA5SGh5NVJvaGRNR2RMN1NjZVo3T1RNcGp3QWc0VHg0M2RxZHhNYnB4QkhQZXc3S25iWU1heVdjc3ltMkctM2o2bmRQXzNhTXIyOEllYTZoU3owZmxMalQ?oc=5",
+      "date": "2026-12-08T23:19:06+00:00"
+    },
+    {
       "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
@@ -463,11 +472,47 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "bnt뉴스",
+      "publisher": "한겨레",
       "kind": "언론 보도 모음",
-      "title": "1박2일, 프로야구 KBO 특집 - bnt뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPM3VQdjY2WUY0Z2F6RGtkUFFUOGFEVFFaVUJxVkVxOXZjQkI4cGJXUVVGUzFOdENqWm1yUnNSbEJxb0UtamlKb09LMnEyOVJUMlVtazA4RHRfTExlMnBRVTMyT1o?oc=5",
-      "date": "2026-12-08T06:54:56+00:00"
+      "title": "프로야구 삼성, 12년 만의 우승에도 골든글러브는 ‘빈손’ - 한겨레",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGQ0lzcEYyYnNnSlE1QnVhOENtZFZuVnVXeW9Va3EzN3JUMG9CZnBub0s4MlRwUklldm5DSUVGdWdoRDF5Y0wtVFZGYm84ZFBPbkcxbHNxZjZoLXkzVkFITW1zU005NWs?oc=5",
+      "date": "2026-12-08T09:54:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "뉴스핌",
+      "kind": "언론 보도 모음",
+      "title": "[프로야구] 삼성, 원태인 잡고 '아쿼' 오러클린까지 복귀…2027시즌 외국인선수 구성 첫 발 - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9lRm9hM0ZSck5RZTRMU1lkaFF4ME85S2QyN0s0VWJfOHlKV0pvb3VEMk83cE9tWmFtNmZ3TU91dXdES0hkZEl5dlk3WW1STlUwN3ZNdjRkUWo2RHR5?oc=5",
+      "date": "2026-12-07T06:08:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "뉴스핌",
+      "kind": "언론 보도 모음",
+      "title": "[프로야구] KIA, '불펜 핵심' 전상현과 4년 56억원 비 FA 다년 계약 - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9DQ1dmSjY0WE1VcjA5S1JlTVFoLTRRR3gtMTFmUXExRWMydHFab2VtZE1rNW1hTHo0TWFQNW9DSUE0VWFYcGFDS2RqY0JPblJiNFlpVG9FWmFIVEl5?oc=5",
+      "date": "2026-12-07T06:07:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "뉴스핌",
+      "kind": "언론 보도 모음",
+      "title": "[프로야구] 2026 일구대상 김도영 수상, 최고 투타상에 각각 곽빈·구자욱 - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9jSWRieUVsU0hiSGF5amtRem9mLWNiMjdXNEYtV2FHTWVXbnJ1VU4xVkdLX0FHQ1NKS0xWbHd1REpaTkRWMmdUakhHYXN1QzNRSTVHV0N0bUlNQVV2?oc=5",
+      "date": "2026-12-07T04:50:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "조선일보",
+      "kind": "언론 보도 모음",
+      "title": "김도영 삼진 잡은 대만 은행 직원, KBO행 거절했다 \"왕옌청 가라고 했지만\" - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNmd3Nk1Sd3JqLWdiT2pscUV0UXFpUnZoRmZZU04wZzFkbnpVSmx3Q0h1S2dkdVI1ODhjRW5lOU0zZjhMMmRYLW5fM3hUZkVEUFFnbkZYdmdNREFHSnppWkV6R3FRZk5Nb1hhaFlGVzRFSkRIWkVNbktiX0tmRjI2bTFQODFyWVJSdWJR?oc=5",
+      "date": "2026-12-06T17:51:00+00:00"
     },
     {
       "league": "KBO",
@@ -481,11 +526,11 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "위키트리",
+      "publisher": "뉴시스",
       "kind": "언론 보도 모음",
-      "title": "KBO 최다 관중 행진이 안방으로…‘기프트’ 등 야구 드라마 5편 줄줄이 출격 - 위키트리",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pY3JSMkpLZFRicWdXZDFKdVlSd2dzaFBxeGZnY01rdGpfZVJjM2JzR0dWOFY5djg5bENGajJpLTRJdFBQdjZhS0NNYjRNMTV4clJKdHlB?oc=5",
-      "date": "2026-12-05T03:31:00+00:00"
+      "title": "유신고 야구, 내년 KBO 신인 드래프트 7명 배출…전국 1위 - 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwS1hfX25Pdm5YRHhSYzVUN2txU3VhTlZTUHZaOTU4SUtqcGE0UUpOUzZxaFZEN3R5S0JwOXV0R0N3b2VFNHhEUGdnSEhfM25DbDZYMFpQd25vT2Zsb0QzbtIBeEFVX3lxTFBPQk9VNGdSZzlVaEE4UmJaRTRQaVRxZG9Xc1FWMmx3RUJ3MDdueWdIbHAtekM1R2M4Q21LX2Q3TDc0LVdRRVJ1eXB6UkFIVzQwX2VmVUFPdEotbkNVYzI4bXQzZXVUaGE2endBZW9aMDR0alFNaGhVMQ?oc=5",
+      "date": "2026-12-06T03:26:00+00:00"
     },
     {
       "league": "KBO",
@@ -522,51 +567,6 @@
       "title": "야구팬들 설렌다! KBO 벌써 2027시즌 운영 계획 사업 논의…2026 윈터미팅 성황리 종료 - 머니투데이",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10ZkZUZDB3NDFzX29zWGowelY0S1d2czlYcFlwNl95WWo4SFZFam9VRHgyQkYxdnhWOTBCVmZZNVNMSmFZeVhlTmFGai1KUEMzd084MkFoTkFoZ3o1YWN2S3dJWS1EV3dLRGfSAW9BVV95cUxOaHBqM09DX1NRc29Pck42R2tzZ1llYWlNdGVVal8yOWk4TWNQaGdJVkdESnZFdkVxLXN5Ry1yNHZzbHdXUl85TFNaNi1rdUxLcjhjYmtVajFkeElkR2NSY0JBSGtkNW9Da0E0VlRYbUk?oc=5",
       "date": "2026-12-04T05:40:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "굿모닝투데이",
-      "kind": "언론 보도 모음",
-      "title": "두산 정수빈, KBO 페어플레이상 수상 - 굿모닝투데이",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zQTZqcEdJTkFwUm85REhUdWhJdGxVNUpHUjg2RWlYZFUxZjY3UGVZdkg3aXJISE04MWpTMm01ZmdYM2MzWHpaLVhQOFZfZTQ1WnhxVDlNbi1CcjlLM2VVVGVPeWJzcG5vY3c?oc=5",
-      "date": "2026-12-04T04:55:16+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "천지일보",
-      "kind": "언론 보도 모음",
-      "title": "[야구] 구자욱, SSG와 8년 총액 308억원 FA 계약… KBO 역대 최고액 - 천지일보",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9qSGZBY2lBWDhNWlZpOFhzel9FWFpGY3UtV3hVcEVST3RZRC00ZzlJTzVKWlFjQThZbVF5d0F2QW4wa0tZTTVNNmFMNzBUVHloWDZ1ZzJ1cHoxVHNaeUd1bTFQOXFJcVFYVUE?oc=5",
-      "date": "2026-12-04T01:01:42+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "조선일보",
-      "kind": "언론 보도 모음",
-      "title": "네이버와 경쟁하는 ‘구글’... 1000만 야구팬 잡으려고 KBO와 손잡았어요 - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ3V0YVRHWFBVR19LSDBoOWxMMmp5UVk2aW5OMVpCVWNOeFI3X0xTLTZaWVhsdVpOOF9fREYxdERVd2RfTWtWNm1hYU5PQm9JVjgyZnZQY3NzY1J6V3hBcmxnMDVxbzhkYnZIRVVpTVA3cmxrMnQxalRaa1NmcmtuS3ZUb3J1TWo3UVBDcjVncnU3azBt?oc=5",
-      "date": "2026-12-03T08:04:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "뉴스핌",
-      "kind": "언론 보도 모음",
-      "title": "[프로야구] 두산 정수빈, 2026 KBO 페어플레이어상 수상자 선정 - 뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBwOEZqTTBZSzRjc0ROTEhEd1ZoX3JfQVlhYllNRVVuUnV4T3E0dXk0azY2aGVLR3lxWmY4MkhHc19WUDE2b2hSdEswRmxqazFHOWdfanBuZFY5NklS?oc=5",
-      "date": "2026-12-03T07:57:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "연합뉴스",
-      "kind": "언론 보도 모음",
-      "title": "프로야구 두산 정수빈, 골든글러브 시상식서 페어플레이상 수상 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0S0ZtMTFqV3RwVzlJM3dGdnZFbGtCeUh1SFpFMEVJLVRQT1hzd3BlTnhua05NOUxLVUY2QThfa2NzX1UzSEFHTUNPSGY0SXJtVWFPcDkzb1RLdzTSAWBBVV95cUxQMmdxRTFtS0ZFeHRJc1V2WjEzeWYtNEtkWFpsNkV0V3hFeFJISTlUVmpRVnBJQVFBTjVJa1RMUlZLbnhwVlhiVXpnVUdRZUt1NGRfRmtjUlE5Y1dqTElJT3Q?oc=5",
-      "date": "2026-12-03T06:15:56+00:00"
     },
     {
       "league": "MLB",
