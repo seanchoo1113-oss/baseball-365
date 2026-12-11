@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-11T14:00:54.564980+00:00",
+  "updated": "2026-12-11T15:52:18.566936+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "The Opener: Arenado, Rays Stadium, Cactus League",
+      "url": "https://www.mlbtraderumors.com/2026/12/the-opener-arenado-rays-stadium-cactus-league.html",
+      "date": "2026-12-11T15:37:19+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "There’s No Offseason: Get A Free $650 Starter Pack With Rapsodo PRO 2.0 Or PRO 3.0 (Sponsored)",
+      "url": "https://www.mlbtraderumors.com/2026/12/theres-no-offseason-get-a-free-650-starter-pack-with-rapsodo-pro-2-0-or-pro-3-0-sponsored.html",
+      "date": "2026-12-11T14:49:15+00:00"
+    },
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
@@ -22,19 +40,10 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "코리아방송",
-      "kind": "언론 보도 모음",
-      "title": "KBO 허구연 총재, 故 장훈 추도식 참석 및 NPB 사카키바라 커미셔너와 회동 - 코리아방송",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPZkJUTU9SMjBhbVFXclh3bjZRRUVDUUg0NXcwRkUtRkpiOTc0WXROeTJkLThIeGMySmo4RUlXV1VmeXlJNWRWTFBjeVdUeDhWYjg1SzJ3b3E3b2FQd1hucjFJSDhJS3M?oc=5",
-      "date": "2026-12-11T07:03:45+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "연합뉴스",
       "kind": "언론 보도 모음",
       "title": "허구연 KBO 총재, 재일동포 야구인 장훈씨 추도식 참석 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85eVl0RjFwMlZ3dEpxMHZzYXhCMGRvdnlVcmZ4UkpReGxqcXphR2tLczVoS2IwR1pTaThTa0JLcGFMWkZvSzlwLVMyR3Q5YVNxM2ZLZVFaWm5BelXSAWBBVV95cUxPS2UtR204ZnJNNk1pOXdnSDdXM1lma1pXY3cxVGhhRU5CSzBBSlZ4VEZ0Z3VuOXV6bExoTFZVem85RDVGMUozUUVycWNxcjJWZ2t0Sk0wV05JWVNPVGxJai0?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9LZS1HbThmck02TWk5d2dIN1czWWZrWldjdzFUaGFFTkJLMEFKVnhURnRndW45dXpsTGhMVlV6bzlENUYxSjNRRXJxY3FyMlZna3RKTTBXTklZU09UbElqLdIBYEFVX3lxTE9LZS1HbThmck02TWk5d2dIN1czWWZrWldjdzFUaGFFTkJLMEFKVnhURnRndW45dXpsTGhMVlV6bzlENUYxSjNRRXJxY3FyMlZna3RKTTBXTklZU09UbElqLQ?oc=5",
       "date": "2026-12-11T06:25:07+00:00"
     },
     {
@@ -326,6 +335,15 @@
       "date": "2026-12-10T01:08:31+00:00"
     },
     {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "스포츠조선",
+      "kind": "언론 보도 모음",
+      "title": "美매체, 한미일 각기 다른 야구문화 조명…KBO리그 'K팝식 응원+ABS' 문화 현상→'투수 질적 공백 너무 커' 지적 - 스포츠조선",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB5MW1iclNSN1h3RUlCclp0TFBGbVdtaHZyUHRoYmhpM2Q1OUVTQm1hUXQ0bmJLU1VpVnlUbzFUampKZXdrcmlFNVBfblhxb2RHRW5uSzBDdXp5MEhqbXI4cWNPLVNiMEhNTFRmSmRUQ25xaW5SYXJibmc5OTRmZw?oc=5",
+      "date": "2026-12-10T00:38:52+00:00"
+    },
+    {
       "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
@@ -333,15 +351,6 @@
       "title": "Guardians trade for Minor Leaguer Knorr, select 3 in Minors phase of Rule 5 Draft",
       "url": "https://www.mlb.com/news/guardians-trade-for-michael-knorr-from-astros-select-3-in-minor-league-rule-5-draft",
       "date": "2026-12-10T00:09:37+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Astros Acquire International Bonus Money From Guardians",
-      "url": "https://www.mlbtraderumors.com/2026/12/astros-acquire-international-bonus-money-from-guardians.html",
-      "date": "2026-12-09T23:52:36+00:00"
     },
     {
       "league": "MLB",
@@ -360,15 +369,6 @@
       "title": "A banner year for giving: Brewers raise record $7.3 million",
       "url": "https://www.mlb.com/news/brewers-community-foundation-record-fundraising-2026",
       "date": "2026-12-09T23:27:32+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Mets, Red Sox, White Sox Were In On Michael King",
-      "url": "https://www.mlbtraderumors.com/2026/12/mets-red-sox-white-sox-were-in-on-michael-king.html",
-      "date": "2026-12-09T22:07:59+00:00"
     },
     {
       "league": "MLB",
@@ -508,6 +508,15 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "연합뉴스",
+      "kind": "언론 보도 모음",
+      "title": "티빙 KBO 중계 3년…경기당 평균 이용자 42% 증가 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yRVB6NExlN2tSdFZmYVdQekxwbmVjc2hXZjBrWFp0aEpFY0xNVC1rOWkteVBINk81Q3JIWlllQzBXbDQ3YklXVGNFelhhWHRPN2pYbUxtM2JrclpSQmtnRtIBYEFVX3lxTE1yRVB6NExlN2tSdFZmYVdQekxwbmVjc2hXZjBrWFp0aEpFY0xNVC1rOWkteVBINk81Q3JIWlllQzBXbDQ3YklXVGNFelhhWHRPN2pYbUxtM2JrclpSQmtnRg?oc=5",
+      "date": "2026-12-09T00:55:52+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "레디앙",
       "kind": "언론 보도 모음",
       "title": "동아오츠카, KBO 골든글러브 시상식서 유소년 야구 지원...2000만원 상당 물품 후원 - 레디앙",
@@ -549,15 +558,6 @@
       "title": "유신고 야구, 내년 KBO 신인 드래프트 7명 배출…전국 1위 - 뉴시스",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBPQk9VNGdSZzlVaEE4UmJaRTRQaVRxZG9Xc1FWMmx3RUJ3MDdueWdIbHAtekM1R2M4Q21LX2Q3TDc0LVdRRVJ1eXB6UkFIVzQwX2VmVUFPdEotbkNVYzI4bXQzZXVUaGE2endBZW9aMDR0alFNaGhVMdIBeEFVX3lxTFBPQk9VNGdSZzlVaEE4UmJaRTRQaVRxZG9Xc1FWMmx3RUJ3MDdueWdIbHAtekM1R2M4Q21LX2Q3TDc0LVdRRVJ1eXB6UkFIVzQwX2VmVUFPdEotbkNVYzI4bXQzZXVUaGE2endBZW9aMDR0alFNaGhVMQ?oc=5",
       "date": "2026-12-06T03:26:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "위키트리",
-      "kind": "언론 보도 모음",
-      "title": "KBO 최다 관중 행진이 안방으로…‘기프트’ 등 야구 드라마 5편 줄줄이 출격 - 위키트리",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pY3JSMkpLZFRicWdXZDFKdVlSd2dzaFBxeGZnY01rdGpfZVJjM2JzR0dWOFY5djg5bENGajJpLTRJdFBQdjZhS0NNYjRNMTV4clJKdHlB?oc=5",
-      "date": "2026-12-05T03:31:00+00:00"
     },
     {
       "league": "MLB",
