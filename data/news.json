@@ -1,6 +1,42 @@
 {
-  "updated": "2026-12-11T17:52:18.336412+00:00",
+  "updated": "2026-12-11T19:47:31.432670+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Raisel Iglesias Is A Model Of Consistency",
+      "url": "https://www.mlbtraderumors.com/2026/12/raisel-iglesias-is-a-model-of-consistency.html",
+      "date": "2026-12-11T19:07:22+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Big Mo prefaced Papi when he capped monster rally with walk-off slam",
+      "url": "https://www.mlb.com/news/mo-vaughn-hits-walk-off-grand-slam-in-red-sox-1998-home-opener",
+      "date": "2026-12-11T18:33:35+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Leo Cardenas, 5-time All-Star and Reds Hall of Famer, dies at 87",
+      "url": "https://www.mlb.com/news/leo-cardenas-reds-hall-of-famer-dies",
+      "date": "2026-12-11T18:17:23+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Exploring the ripple effects of blockbuster that brought Miggy to Detroit",
+      "url": "https://www.mlb.com/news/miguel-cabrera-trade-lasting-impact-tigers-mlb",
+      "date": "2026-12-11T18:15:48+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -27,6 +63,15 @@
       "title": "The Opener: Arenado, Rays Stadium, Cactus League",
       "url": "https://www.mlbtraderumors.com/2026/12/the-opener-arenado-rays-stadium-cactus-league.html",
       "date": "2026-12-11T15:37:19+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Were these the 9 greatest Minor League promos of the 2026 season?",
+      "url": "https://www.mlb.com/news/top-9-best-minor-league-baseball-promos-of-2026",
+      "date": "2026-12-11T15:33:12+00:00"
     },
     {
       "league": "MLB",
@@ -308,15 +353,6 @@
       "date": "2026-12-10T04:01:26+00:00"
     },
     {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "KBO’s Samsung Lions Re-Sign Jack O’Loughlin",
-      "url": "https://www.mlbtraderumors.com/2026/12/kbos-samsung-lions-re-sign-jack-oloughlin.html",
-      "date": "2026-12-10T04:00:27+00:00"
-    },
-    {
       "league": "KBO",
       "source": "Google 뉴스 검색",
       "publisher": "조선일보",
@@ -348,15 +384,6 @@
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
-      "title": "Guardians trade for Minor Leaguer Knorr, select 3 in Minors phase of Rule 5 Draft",
-      "url": "https://www.mlb.com/news/guardians-trade-for-michael-knorr-from-astros-select-3-in-minor-league-rule-5-draft",
-      "date": "2026-12-10T00:09:37+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
       "title": "Rockies take RHP Messinger from Yankees, 3 others in Minors phase of Rule 5 Draft",
       "url": "https://www.mlb.com/news/rockies-select-zach-messinger-in-minor-league-rule-5-draft",
       "date": "2026-12-09T23:39:34+00:00"
@@ -366,27 +393,9 @@
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
-      "title": "A banner year for giving: Brewers raise record $7.3 million",
-      "url": "https://www.mlb.com/news/brewers-community-foundation-record-fundraising-2026",
-      "date": "2026-12-09T23:27:32+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
       "title": "Complete results of the 2026 Rule 5 Draft",
       "url": "https://www.mlb.com/news/2026-rule-5-draft-minor-league-phase",
       "date": "2026-12-09T20:58:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Rowand laid it all on the line for 'The Catch' -- and captured Philly hearts",
-      "url": "https://www.mlb.com/news/aaron-rowand-crashes-into-fence-to-make-catch-in-2006",
-      "date": "2026-12-09T20:42:09+00:00"
     },
     {
       "league": "MLB",
@@ -405,15 +414,6 @@
       "title": "Jack Quinlan, Cubs broadcaster in '50s and '60s, named Frick Award winner",
       "url": "https://www.mlb.com/news/jack-quinlan-named-2027-ford-c-frick-award-winner",
       "date": "2026-12-09T18:35:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Remembering Soriano's historic 40-40 season with the Nats",
-      "url": "https://www.mlb.com/news/alfonso-soriano-nationals-40-40-season-2006",
-      "date": "2026-12-09T18:05:46+00:00"
     },
     {
       "league": "MLB",
