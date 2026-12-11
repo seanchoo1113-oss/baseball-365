@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-11T19:47:31.432670+00:00",
+  "updated": "2026-12-11T21:29:09.398345+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "How The MLB Minimum Salary Has Changed With Each New CBA",
+      "url": "https://www.mlbtraderumors.com/2026/12/how-the-mlb-minimum-salary-has-changed-with-each-new-cba-2.html",
+      "date": "2026-12-11T20:45:07+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -45,6 +54,15 @@
       "title": "Red Sox Acquire Danny Serretti As PTBNL In Johan Oviedo Trade",
       "url": "https://www.mlbtraderumors.com/2026/12/red-sox-acquire-danny-serretti-as-ptbnl-in-johan-oviedo-trade.html",
       "date": "2026-12-11T17:40:55+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "라디오코리아",
+      "kind": "언론 보도 모음",
+      "title": "허구연 KBO 총재, 재일동포 야구인 장훈씨 추도식 참석 - 라디오코리아",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9USEJXaGNQaEtDcGNiU09PQWdJYnE2di1tOXpSSVVaWFNjMXRQaGRPRG1PZzVadmZSeUxYbFhCZ2tVNS1aeW04TmM4dHJqSXNzOWZoeUF2TXRYTFNuM2FPbUZMQWk?oc=5",
+      "date": "2026-12-11T17:26:37+00:00"
     },
     {
       "league": "MLB",
@@ -344,15 +362,6 @@
       "date": "2026-12-10T09:38:00+00:00"
     },
     {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Read The Transcript Of Our Chat With MLB Infielder Ryan Kreidler",
-      "url": "https://www.mlbtraderumors.com/2026/12/live-chat-with-mlb-infielder-ryan-kreidler.html",
-      "date": "2026-12-10T04:01:26+00:00"
-    },
-    {
       "league": "KBO",
       "source": "Google 뉴스 검색",
       "publisher": "조선일보",
@@ -445,15 +454,6 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "뉴스락",
-      "kind": "언론 보도 모음",
-      "title": "동아오츠카, 유소년 야구에 2천만원 물품 후원…KBO 통해 전달 - 뉴스락",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFT1B1SFRaSFc3ZXFpRjRTc09wZGJzajBjUzhKQW8zMHdudzk2azlWY0JZcTFyVmM1TTVib1VTRE9WMl85UnY5ejM4bXoxUnM1OFhEZWlPOHYyQ3NVUER3OXhHLTg3ZmNjc0ZSYQ?oc=5",
-      "date": "2026-12-09T03:45:46+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "지디넷코리아",
       "kind": "언론 보도 모음",
       "title": "티빙 \"KBO 중계 이용자 2년 새 42% 증가\" - 지디넷코리아",
@@ -517,15 +517,6 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "레디앙",
-      "kind": "언론 보도 모음",
-      "title": "동아오츠카, KBO 골든글러브 시상식서 유소년 야구 지원...2000만원 상당 물품 후원 - 레디앙",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9yaXVvUWMxSmpEMnJNR1FYY2JwUWJEbXdDTXE2MHdHeHIzdkFMN2RRVWxwSTkzNk5QZElUTklIRnJWc1FpX2FSSWZjd2xXNW55TFUwVmpoZFE3V0xESk44ZWNCYnpFR2o3?oc=5",
-      "date": "2026-12-09T00:42:07+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "Chosunbiz",
       "kind": "언론 보도 모음",
       "title": "동아오츠카, KBO 골든글러브 시상식서 유소년 야구 꿈나무 지원 - Chosunbiz",
@@ -542,6 +533,15 @@
       "date": "2026-12-09T00:03:33+00:00"
     },
     {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "한겨레",
+      "kind": "언론 보도 모음",
+      "title": "프로야구 삼성, 12년 만의 우승에도 골든글러브는 ‘빈손’ - 한겨레",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGQ0lzcEYyYnNnSlE1QnVhOENtZFZuVnVXeW9Va3EzN3JUMG9CZnBub0s4MlRwUklldm5DSUVGdWdoRDF5Y0wtVFZGYm84ZFBPbkcxbHNxZjZoLXkzVkFITW1zU005NWs?oc=5",
+      "date": "2026-12-08T09:54:00+00:00"
+    },
+    {
       "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
@@ -556,7 +556,7 @@
       "publisher": "뉴시스",
       "kind": "언론 보도 모음",
       "title": "유신고 야구, 내년 KBO 신인 드래프트 7명 배출…전국 1위 - 뉴시스",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBPQk9VNGdSZzlVaEE4UmJaRTRQaVRxZG9Xc1FWMmx3RUJ3MDdueWdIbHAtekM1R2M4Q21LX2Q3TDc0LVdRRVJ1eXB6UkFIVzQwX2VmVUFPdEotbkNVYzI4bXQzZXVUaGE2endBZW9aMDR0alFNaGhVMdIBeEFVX3lxTFBPQk9VNGdSZzlVaEE4UmJaRTRQaVRxZG9Xc1FWMmx3RUJ3MDdueWdIbHAtekM1R2M4Q21LX2Q3TDc0LVdRRVJ1eXB6UkFIVzQwX2VmVUFPdEotbkNVYzI4bXQzZXVUaGE2endBZW9aMDR0alFNaGhVMQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwS1hfX25Pdm5YRHhSYzVUN2txU3VhTlZTUHZaOTU4SUtqcGE0UUpOUzZxaFZEN3R5S0JwOXV0R0N3b2VFNHhEUGdnSEhfM25DbDZYMFpQd25vT2Zsb0QzbtIBeEFVX3lxTFBPQk9VNGdSZzlVaEE4UmJaRTRQaVRxZG9Xc1FWMmx3RUJ3MDdueWdIbHAtekM1R2M4Q21LX2Q3TDc0LVdRRVJ1eXB6UkFIVzQwX2VmVUFPdEotbkNVYzI4bXQzZXVUaGE2endBZW9aMDR0alFNaGhVMQ?oc=5",
       "date": "2026-12-06T03:26:00+00:00"
     },
     {
