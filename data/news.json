@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-11T15:52:18.566936+00:00",
+  "updated": "2026-12-11T17:52:18.336412+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Red Sox Acquire Danny Serretti As PTBNL In Johan Oviedo Trade",
+      "url": "https://www.mlbtraderumors.com/2026/12/red-sox-acquire-danny-serretti-as-ptbnl-in-johan-oviedo-trade.html",
+      "date": "2026-12-11T17:40:55+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Luis García Jr. Could Play Third Base In Winter Ball",
+      "url": "https://www.mlbtraderumors.com/2026/12/luis-garcia-jr-could-play-third-base-in-winter-ball.html",
+      "date": "2026-12-11T16:40:39+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -309,30 +327,12 @@
     },
     {
       "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Phillies Re-Sign Kirby Snead To Minor League Deal",
-      "url": "https://www.mlbtraderumors.com/2026/12/phillies-re-sign-kirby-snead-to-minor-league-deal.html",
-      "date": "2026-12-10T02:54:08+00:00"
-    },
-    {
-      "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
       "title": "Red Sox pitcher who nearly no-hit Yankees in MLB debut dies at 81",
       "url": "https://www.mlb.com/news/billy-rohr-red-sox-dies",
       "date": "2026-12-10T01:19:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "This Date In Transactions History: The Shelby Miller/Dansby Swanson Trade",
-      "url": "https://www.mlbtraderumors.com/2026/12/this-date-in-transactions-history-the-shelby-miller-dansby-swanson-trade.html",
-      "date": "2026-12-10T01:08:31+00:00"
     },
     {
       "league": "KBO",
