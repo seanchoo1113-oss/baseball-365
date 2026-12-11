@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-11T02:02:41.253405+00:00",
+  "updated": "2026-12-11T03:57:30.084179+00:00",
   "items": [
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "머니투데이",
+      "kind": "언론 보도 모음",
+      "title": "'야구심판 전문성 높인다' KBO, KBSA·명지전문대와 함께 2027년 첫 보수교육 과정 신설 - 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00c3RhdElTb2dRdDVlZmx6djI2UDRoR2c0N19GamZPV3VMekxndk1qd3l6bjVuS0hWM1hrb2lLLXl0UldXemR4cFY1OWhGNmhyX1luYzNRMWVDR2Q3T3VkS3dVeUUzMll1SHfSAW9BVV95cUxQbFE3SnhQZUtqTFl6ZVpxSFcyZGNNcUd5V3R5SzlLZDJzZlFoenBaaVpXX01RdlVncl9fWHBaSHpybFNPZWpCSkdYWFVpcE9zSEVLdkNsUS1SMUNBVWtPNURwTzRFRlREaG1uamVXVHM?oc=5",
+      "date": "2026-12-11T02:31:05+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Red Sox Sign Nash Walters To Minor League Deal",
+      "url": "https://www.mlbtraderumors.com/2026/12/red-sox-sign-nash-walters-to-minor-league-deal.html",
+      "date": "2026-12-11T02:21:31+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "머니투데이",
+      "kind": "언론 보도 모음",
+      "title": "'1200만 관중 시대' KBO 야구게임 사업권 주인은? KBO, 2027~2029년 게임 라이선스 사업 대행사 공개 모집 - 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BNkFKS3d2bUJONC1iZGV5aVh0WDA5UW12SUd0LVpnSTB1Mk51a0lwblBWbmtFOWFJQ2NBb3RzUzdfdmJBN19OeEhCanRaWm1MbWtfSHd5NTloX0U5TzAwX1ZfaUlaNHFUNnfSAW9BVV95cUxOUGY4TU5oamtwU0FLdEIyWmpFMDVVNWViOFNJMGdOZ0Y1MTBNRlJKcFVmWkRXeDZEMlRlZmZfb0tic1BtckdpLVpobjRkUXB1bmw5X1owNHlJcXBkWldDclRqeUE5SWZLeGVmVXlfUk0?oc=5",
+      "date": "2026-12-11T02:20:43+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB.com",
@@ -135,15 +162,6 @@
       "title": "[프로야구] KBO, 박근찬 사무총장 연임 의결…2029년까지 임기 수행 - 뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96R3Zqa3BJRHVVNzFYQWpXNmRWenRhdjN0eFctYkJ2QmNjR0dNVkxoZTMwNk5IQnVJeWZ0TjNxTnJzaWpnSWZ4eHFGN290REdqelc1LTgwaDAzMEo2?oc=5",
       "date": "2026-12-10T09:38:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "연합뉴스",
-      "kind": "언론 보도 모음",
-      "title": "KBO 이사회, 박근찬 사무총장 연임 의결 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9KQ3NqR195S2F4ck5pMENKRTh0b21TbHJfdWtPZ3BENXBOUjBXWEVLNmU2Rzg2ZUhwSE42RVUyeV9YWFhNU0xsajNYcmM5cno5YmlhOTRtaWJvaUFQZ2RyadIBYEFVX3lxTE9KQ3NqR195S2F4ck5pMENKRTh0b21TbHJfdWtPZ3BENXBOUjBXWEVLNmU2Rzg2ZUhwSE42RVUyeV9YWFhNU0xsajNYcmM5cno5YmlhOTRtaWJvaUFQZ2RyaQ?oc=5",
-      "date": "2026-12-10T06:06:24+00:00"
     },
     {
       "league": "MLB",
@@ -300,15 +318,6 @@
     },
     {
       "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Blue Jays Sign Thomas Pannone, Jacob Amaya To Minor League Deals",
-      "url": "https://www.mlbtraderumors.com/2026/12/blue-jays-sign-thomas-pannone-jacob-amaya-to-minor-league-deals.html",
-      "date": "2026-12-09T18:52:04+00:00"
-    },
-    {
-      "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
@@ -324,15 +333,6 @@
       "title": "Remembering Soriano's historic 40-40 season with the Nats",
       "url": "https://www.mlb.com/news/alfonso-soriano-nationals-40-40-season-2006",
       "date": "2026-12-09T18:05:46+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Joe Espada returns to Yanks as senior director of baseball development",
-      "url": "https://www.mlb.com/news/joe-espada-joins-yankees-senior-director-of-baseball-development",
-      "date": "2026-12-09T16:28:00+00:00"
     },
     {
       "league": "MLB",
@@ -382,6 +382,15 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "오늘경제",
+      "kind": "언론 보도 모음",
+      "title": "동아오츠카, KBO 골든글러브 시상식서 유소년 야구 꿈나무 지원 나서 - 오늘경제",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB0M1ZGRWIwdHZiSHJ3bmVIUjJuTjZOY2RpNi1lOXVTQWk3Um9sazFmaWJBcjVnWVNUZE5oamtBdWZyQndEbDZKby1mZk5aWlAyS09jX1BTTXRuUHY4WUEySlRMcDJZNkNJcXZXVGpOQVRoOWc?oc=5",
+      "date": "2026-12-09T03:42:01+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "지디넷코리아",
       "kind": "언론 보도 모음",
       "title": "티빙 \"KBO 중계 이용자 2년 새 42% 증가\" - 지디넷코리아",
@@ -396,15 +405,6 @@
       "title": "'보는 야구에서 즐기는 야구로'...티빙, KBO 중계 이용자수·시청시간 '쑥' - 테크M",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMc3dQdF9ON3FNaXVKWEx6QURoTzV0c1RwZktVM2NMYzF0YkN1QlhMSldfemhTSUxqVDFVTkVZYlVxMlJYZTYxNFZTRzVOR1BFSTBPZ21CdTZRVUdsRS15TXJnQVdEZVVGdkHSAWpBVV95cUxQTHN3UHRfTjdxTWl1SlhMekFEaE81dHNUcGZLVTNjTGMxdGJDdUJYTEpXX3poU0lMalQxVU5FWWJVcTJSWGU2MTRWU0c1TkdQRUkwT2dtQnU2UVVHbEUteU1yZ0FXRGVVRnZB?oc=5",
       "date": "2026-12-09T02:34:08+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "뉴스캐치",
-      "kind": "언론 보도 모음",
-      "title": "동아오츠카, KBO 골든글러브 시상식서 유소년 야구 꿈나무 지원 나서 - 뉴스캐치",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBCelpsZE11bnpnMmNhdGhMbzM4dlFmcHNMTkFyNURKXzBKY0JKWk51WS0zVEUyeklvd1VENGNVT0tOXy1fcVdvMlQzVGtld2lpXzVPT0NtZDAwTWNfWTlndHR4eGpyNk11cThrblIyQQ?oc=5",
-      "date": "2026-12-09T02:15:56+00:00"
     },
     {
       "league": "KBO",
@@ -441,6 +441,15 @@
       "title": "티빙 KBO 중계 3년…경기당 평균 이용자 42% 증가 - 연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yRVB6NExlN2tSdFZmYVdQekxwbmVjc2hXZjBrWFp0aEpFY0xNVC1rOWkteVBINk81Q3JIWlllQzBXbDQ3YklXVGNFelhhWHRPN2pYbUxtM2JrclpSQmtnRtIBYEFVX3lxTE1yRVB6NExlN2tSdFZmYVdQekxwbmVjc2hXZjBrWFp0aEpFY0xNVC1rOWkteVBINk81Q3JIWlllQzBXbDQ3YklXVGNFelhhWHRPN2pYbUxtM2JrclpSQmtnRg?oc=5",
       "date": "2026-12-09T00:55:52+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "Chosunbiz",
+      "kind": "언론 보도 모음",
+      "title": "동아오츠카, KBO 골든글러브 시상식서 유소년 야구 꿈나무 지원 - Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMU1ZZFZTdjkwX1BpYVhmY0F4UW1leWZqNWpJMHVXaWZZV2xZUWtDVXhpTWpackZYSER3LVFjUXd1Z09BV29xbU94Q1NRU09TM0J5R0s4NllOUDhMZWt3S29FUUdnZTl0Z1I2YXA2d3V6SGhyM18zaFplRnJwaG5lMWJwMXYzd9IBmgFBVV95cUxNXzhLdUF5TkNxSXhiVmphbVVDNm82Tl9odDIwZHl0YUYxcFBOVlk5YzJ6Z2M0TktlX1hTRXJUQkhmMFJ1aDJEYlZld2p4ZFNINFJnbjJHeXN2Y1lvSUd4QVMtWWFDSlhkYm1uN3FXWGlxUzY5YnVrSjFNRWZjRVllVVc3cGdneXhybTFuSzEwUGwwbGZSY3dnRWRn?oc=5",
+      "date": "2026-12-09T00:40:00+00:00"
     },
     {
       "league": "KBO",
@@ -497,13 +506,13 @@
       "date": "2026-12-08T06:54:56+00:00"
     },
     {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "뉴스핌",
-      "kind": "언론 보도 모음",
-      "title": "[프로야구] 2026 일구대상 김도영 수상, 최고 투타상에 각각 곽빈·구자욱 - 뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9jSWRieUVsU0hiSGF5amtRem9mLWNiMjdXNEYtV2FHTWVXbnJ1VU4xVkdLX0FHQ1NKS0xWbHd1REpaTkRWMmdUakhHYXN1QzNRSTVHV0N0bUlNQVV2?oc=5",
-      "date": "2026-12-07T04:50:00+00:00"
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Picking each '27 HOF ballot newcomer's best season",
+      "url": "https://www.mlb.com/news/hall-of-fame-2027-ballot-newcomers-best-seasons",
+      "date": "2026-12-07T23:19:00+00:00"
     },
     {
       "league": "KBO",
@@ -558,15 +567,6 @@
       "title": "야구팬들 설렌다! KBO 벌써 2027시즌 운영 계획 사업 논의…2026 윈터미팅 성황리 종료 - 머니투데이",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10ZkZUZDB3NDFzX29zWGowelY0S1d2czlYcFlwNl95WWo4SFZFam9VRHgyQkYxdnhWOTBCVmZZNVNMSmFZeVhlTmFGai1KUEMzd084MkFoTkFoZ3o1YWN2S3dJWS1EV3dLRGfSAW9BVV95cUxOaHBqM09DX1NRc29Pck42R2tzZ1llYWlNdGVVal8yOWk4TWNQaGdJVkdESnZFdkVxLXN5Ry1yNHZzbHdXUl85TFNaNi1rdUxLcjhjYmtVajFkeElkR2NSY0JBSGtkNW9Da0E0VlRYbUk?oc=5",
       "date": "2026-12-04T05:40:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "굿모닝투데이",
-      "kind": "언론 보도 모음",
-      "title": "두산 정수빈, KBO 페어플레이상 수상 - 굿모닝투데이",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zQTZqcEdJTkFwUm85REhUdWhJdGxVNUpHUjg2RWlYZFUxZjY3UGVZdkg3aXJISE04MWpTMm01ZmdYM2MzWHpaLVhQOFZfZTQ1WnhxVDlNbi1CcjlLM2VVVGVPeWJzcG5vY3c?oc=5",
-      "date": "2026-12-04T04:55:16+00:00"
     },
     {
       "league": "MLB",
