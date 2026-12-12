@@ -1,6 +1,42 @@
 {
-  "updated": "2026-12-11T23:27:00.614330+00:00",
+  "updated": "2026-12-12T02:00:02.503471+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "KBO League’s Kia Tigers Re-Sign James Naile, Adam Oller, Harold Castro",
+      "url": "https://www.mlbtraderumors.com/2026/12/kbo-leagues-kia-tigers-re-sign-james-naile-adam-oller-harold-castro.html",
+      "date": "2026-12-12T01:57:54+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Pirates Acquire Zac Leigh From Cubs For Javier Rivas",
+      "url": "https://www.mlbtraderumors.com/2026/12/pirates-acquire-zac-leigh-from-cubs-for-javier-rivas.html",
+      "date": "2026-12-12T01:01:48+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Brewers Sign Simeon Woods Richardson, Sem Robberse To Minors Deals",
+      "url": "https://www.mlbtraderumors.com/2026/12/brewers-sign-simeon-woods-richardson-sem-robberse-to-minors-deals.html",
+      "date": "2026-12-12T00:30:59+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Leo Cardenas Passes Away",
+      "url": "https://www.mlbtraderumors.com/2026/12/leo-cardenas-passes-away.html",
+      "date": "2026-12-11T23:48:16+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -166,28 +202,10 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "데일리안",
-      "kind": "언론 보도 모음",
-      "title": "허구연 KBO 총재, 일본 도쿄 방문해 재일동포 야구 영웅 고 장훈 추모 - 데일리안",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPWk5PdUstSjVHZlVUTmJpVTMxUF9DYWhIZGY3dF9aNkxrR0taSlFfZDM4czFVWEhLQVM3YmtveVlnTVZtX3lkMkJNaWZMUldpMm9qNzM4dkFPVVVLV2lWR01VckdqR3NxYjVxMnh4RGh2c3Jkc1dGVWFFVHdrajNNa3hnbUNyZ2FQQktzZ1ZKbVA0enhnTEV0WGtSc1QzMEpwb3VjRFRUZzBIQ3IybmdqeDFkOTdUSEwtUWwyVGlyTVBIbWpSdi1wZTdsVTBjUnN4NWFVTTBqOE9rWkdRQ3hwb01fS0daRFd4czNaVHhoS2N1YmFNeWlHUQ?oc=5",
-      "date": "2026-12-11T07:25:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "m.news.sbs.co.kr",
-      "kind": "언론 보도 모음",
-      "title": "허구연 KBO 총재, 재일동포 야구인 장훈 씨 추도식 참석 - m.news.sbs.co.kr",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBwVmxTVnNGSXBjaEY4ZjZ1c2hFNVAxUVJqb0J1WDdQYzBCQnJkd1NVQkgwY0ZlQjRDUFlxZ29ES2dEU0hrSmhFSVp5djZiZ2xCc0s1NlhVMWIzUDVjaTBrRHdzTkFaX2VVWmFB?oc=5",
-      "date": "2026-12-11T07:04:50+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "연합뉴스",
       "kind": "언론 보도 모음",
       "title": "허구연 KBO 총재, 재일동포 야구인 장훈씨 추도식 참석 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85eVl0RjFwMlZ3dEpxMHZzYXhCMGRvdnlVcmZ4UkpReGxqcXphR2tLczVoS2IwR1pTaThTa0JLcGFMWkZvSzlwLVMyR3Q5YVNxM2ZLZVFaWm5BelXSAWBBVV95cUxPS2UtR204ZnJNNk1pOXdnSDdXM1lma1pXY3cxVGhhRU5CSzBBSlZ4VEZ0Z3VuOXV6bExoTFZVem85RDVGMUozUUVycWNxcjJWZ2t0Sk0wV05JWVNPVGxJai0?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9LZS1HbThmck02TWk5d2dIN1czWWZrWldjdzFUaGFFTkJLMEFKVnhURnRndW45dXpsTGhMVlV6bzlENUYxSjNRRXJxY3FyMlZna3RKTTBXTklZU09UbElqLdIBYEFVX3lxTE9LZS1HbThmck02TWk5d2dIN1czWWZrWldjdzFUaGFFTkJLMEFKVnhURnRndW45dXpsTGhMVlV6bzlENUYxSjNRRXJxY3FyMlZna3RKTTBXTklZU09UbElqLQ?oc=5",
       "date": "2026-12-11T06:25:07+00:00"
     },
     {
@@ -290,15 +308,6 @@
       "date": "2026-12-11T00:35:00+00:00"
     },
     {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Astros Notes: Coaching, Abreu, Okert, Trades",
-      "url": "https://www.mlbtraderumors.com/2026/12/astros-notes-coaching-abreu-okert-trades.html",
-      "date": "2026-12-11T00:34:58+00:00"
-    },
-    {
       "league": "KBO",
       "source": "Google 뉴스 검색",
       "publisher": "조선일보",
@@ -315,15 +324,6 @@
       "title": "Ethan Wilson honored with Fishel Award for PR excellence",
       "url": "https://www.mlb.com/news/ethan-wilson-receives-fishel-award",
       "date": "2026-12-10T22:51:08+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Angels’ Samy Natera Undergoes Tommy John Surgery",
-      "url": "https://www.mlbtraderumors.com/2026/12/angels-samy-natera-undergoes-tommy-john-surgery.html",
-      "date": "2026-12-10T22:42:35+00:00"
     },
     {
       "league": "MLB",
@@ -351,24 +351,6 @@
       "title": "To make up for a mistake earlier that day, he hit 4 homers",
       "url": "https://www.mlb.com/news/mark-whiten-four-homer-game",
       "date": "2026-12-10T19:57:44+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Rockies To Sign Cade Marlowe To Minor League Deal",
-      "url": "https://www.mlbtraderumors.com/2026/12/rockies-to-sign-cade-marlowe-to-minor-league-deal.html",
-      "date": "2026-12-10T18:50:07+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Read The Transcript Of Our Chat With Former Big Leaguer Danny Sheaffer",
-      "url": "https://www.mlbtraderumors.com/2026/12/live-chat-with-former-big-leaguer-danny-sheaffer.html",
-      "date": "2026-12-10T16:55:55+00:00"
     },
     {
       "league": "KBO",
@@ -425,6 +407,15 @@
       "date": "2026-12-10T01:19:00+00:00"
     },
     {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "스포츠조선",
+      "kind": "언론 보도 모음",
+      "title": "美매체, 한미일 각기 다른 야구문화 조명…KBO리그 'K팝식 응원+ABS' 문화 현상→'투수 질적 공백 너무 커' 지적 - 스포츠조선",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB5MW1iclNSN1h3RUlCclp0TFBGbVdtaHZyUHRoYmhpM2Q1OUVTQm1hUXQ0bmJLU1VpVnlUbzFUampKZXdrcmlFNVBfblhxb2RHRW5uSzBDdXp5MEhqbXI4cWNPLVNiMEhNTFRmSmRUQ25xaW5SYXJibmc5OTRmZw?oc=5",
+      "date": "2026-12-10T00:38:52+00:00"
+    },
+    {
       "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
@@ -450,6 +441,15 @@
       "title": "Where will 2026's Top 10 Draft picks start next season? Experts weigh in",
       "url": "https://www.mlb.com/news/potential-opening-day-assignments-2026-draft-picks",
       "date": "2026-12-09T15:37:34+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "뉴스락",
+      "kind": "언론 보도 모음",
+      "title": "동아오츠카, 유소년 야구에 2천만원 물품 후원…KBO 통해 전달 - 뉴스락",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFT1B1SFRaSFc3ZXFpRjRTc09wZGJzajBjUzhKQW8zMHdudzk2azlWY0JZcTFyVmM1TTVib1VTRE9WMl85UnY5ejM4bXoxUnM1OFhEZWlPOHYyQ3NVUER3OXhHLTg3ZmNjc0ZSYQ?oc=5",
+      "date": "2026-12-09T03:45:46+00:00"
     },
     {
       "league": "KBO",
@@ -502,17 +502,17 @@
       "publisher": "푸드투데이",
       "kind": "언론 보도 모음",
       "title": "동아오츠카, KBO 골든글러브 시상식서 '포카리스웨트 유소년 야구 발전 후원' 전달식 - 푸드투데이",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9yZzlXNkhvOVpiN1o5cmcxR19XNjN2WlZWV2s5dGFMM0pVSzQwVnRWNDdrazdWOG56Vm0tZkhlamIwMFZFTWlFRlM1Q2tVU0doR0tTVVVjbEtGaTExRC1IdVpvVFo?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIdE9DNGdJSmlaR0RiTVgwQ2N4MGEtRDdXeTA2SWtGVFVRcUVicUhNYm14bUQ2RTNYSkszdzZCVHc1b2lMWnlVYXFxa25hbkYyT3YzZFpld0JkZHBWWllpb09WdUVTUQ?oc=5",
       "date": "2026-12-09T01:53:17+00:00"
     },
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "연합뉴스",
+      "publisher": "레디앙",
       "kind": "언론 보도 모음",
-      "title": "티빙 KBO 중계 3년…경기당 평균 이용자 42% 증가 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yRVB6NExlN2tSdFZmYVdQekxwbmVjc2hXZjBrWFp0aEpFY0xNVC1rOWkteVBINk81Q3JIWlllQzBXbDQ3YklXVGNFelhhWHRPN2pYbUxtM2JrclpSQmtnRtIBYEFVX3lxTE1yRVB6NExlN2tSdFZmYVdQekxwbmVjc2hXZjBrWFp0aEpFY0xNVC1rOWkteVBINk81Q3JIWlllQzBXbDQ3YklXVGNFelhhWHRPN2pYbUxtM2JrclpSQmtnRg?oc=5",
-      "date": "2026-12-09T00:55:52+00:00"
+      "title": "동아오츠카, KBO 골든글러브 시상식서 유소년 야구 지원...2000만원 상당 물품 후원 - 레디앙",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9yaXVvUWMxSmpEMnJNR1FYY2JwUWJEbXdDTXE2MHdHeHIzdkFMN2RRVWxwSTkzNk5QZElUTklIRnJWc1FpX2FSSWZjd2xXNW55TFUwVmpoZFE3V0xESk44ZWNCYnpFR2o3?oc=5",
+      "date": "2026-12-09T00:42:07+00:00"
     },
     {
       "league": "KBO",
@@ -544,20 +544,20 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "뉴시스",
+      "publisher": "뉴스핌",
       "kind": "언론 보도 모음",
-      "title": "유신고 야구, 내년 KBO 신인 드래프트 7명 배출…전국 1위 - 뉴시스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwS1hfX25Pdm5YRHhSYzVUN2txU3VhTlZTUHZaOTU4SUtqcGE0UUpOUzZxaFZEN3R5S0JwOXV0R0N3b2VFNHhEUGdnSEhfM25DbDZYMFpQd25vT2Zsb0QzbtIBeEFVX3lxTFBPQk9VNGdSZzlVaEE4UmJaRTRQaVRxZG9Xc1FWMmx3RUJ3MDdueWdIbHAtekM1R2M4Q21LX2Q3TDc0LVdRRVJ1eXB6UkFIVzQwX2VmVUFPdEotbkNVYzI4bXQzZXVUaGE2endBZW9aMDR0alFNaGhVMQ?oc=5",
-      "date": "2026-12-06T03:26:00+00:00"
+      "title": "[프로야구] 2026 일구대상 김도영 수상, 최고 투타상에 각각 곽빈·구자욱 - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9jSWRieUVsU0hiSGF5amtRem9mLWNiMjdXNEYtV2FHTWVXbnJ1VU4xVkdLX0FHQ1NKS0xWbHd1REpaTkRWMmdUakhHYXN1QzNRSTVHV0N0bUlNQVV2?oc=5",
+      "date": "2026-12-07T04:50:00+00:00"
     },
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "위키트리",
+      "publisher": "뉴시스",
       "kind": "언론 보도 모음",
-      "title": "KBO 최다 관중 행진이 안방으로…‘기프트’ 등 야구 드라마 5편 줄줄이 출격 - 위키트리",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pY3JSMkpLZFRicWdXZDFKdVlSd2dzaFBxeGZnY01rdGpfZVJjM2JzR0dWOFY5djg5bENGajJpLTRJdFBQdjZhS0NNYjRNMTV4clJKdHlB?oc=5",
-      "date": "2026-12-05T03:31:00+00:00"
+      "title": "유신고 야구, 내년 KBO 신인 드래프트 7명 배출…전국 1위 - 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBPQk9VNGdSZzlVaEE4UmJaRTRQaVRxZG9Xc1FWMmx3RUJ3MDdueWdIbHAtekM1R2M4Q21LX2Q3TDc0LVdRRVJ1eXB6UkFIVzQwX2VmVUFPdEotbkNVYzI4bXQzZXVUaGE2endBZW9aMDR0alFNaGhVMdIBeEFVX3lxTFBPQk9VNGdSZzlVaEE4UmJaRTRQaVRxZG9Xc1FWMmx3RUJ3MDdueWdIbHAtekM1R2M4Q21LX2Q3TDc0LVdRRVJ1eXB6UkFIVzQwX2VmVUFPdEotbkNVYzI4bXQzZXVUaGE2endBZW9aMDR0alFNaGhVMQ?oc=5",
+      "date": "2026-12-06T03:26:00+00:00"
     },
     {
       "league": "MLB",
