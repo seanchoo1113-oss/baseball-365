@@ -1,14 +1,23 @@
 {
-  "updated": "2026-12-12T13:43:30.484020+00:00",
+  "updated": "2026-12-12T15:25:48.603369+00:00",
   "items": [
     {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "조선일보",
-      "kind": "언론 보도 모음",
-      "title": "'몸값 3배 대박' 왕옌청, 아시아쿼터 1위로는 만족 없다…대만 언론, \"최정상급 외인→美 도전 꿈도 있다\" - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSXdBcDctNERpaFVFakJHazdtTE9SR0lrU18tTXhPb0ZDSzNVd1V5RUxkMW9HUjQ1UWlUWjVnOVY1eUs2Z3NHN1VhYTYzOWZPTHc3am0yZE9RNUl5T2tueEo5eUtPeW1MNEZ2cGFWa1hmUnotUTY3OE9aOHZEc1dNeXIwWQ?oc=5",
-      "date": "2026-12-12T11:20:00+00:00"
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Tigers Agree To Minor League Deals With Dylan Moore, Joey Estes",
+      "url": "https://www.mlbtraderumors.com/2026/12/tigers-agree-to-minor-league-deals-with-dylan-moore-joey-estes.html",
+      "date": "2026-12-12T15:19:29+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "The Opener: Angels, Refsnyder, Winter Festivities",
+      "url": "https://www.mlbtraderumors.com/2026/12/the-opener-angels-refsnyder-winter-festivities.html",
+      "date": "2026-12-12T14:04:00+00:00"
     },
     {
       "league": "MLB",
@@ -191,6 +200,15 @@
       "date": "2026-12-11T17:40:55+00:00"
     },
     {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "라디오코리아",
+      "kind": "언론 보도 모음",
+      "title": "허구연 KBO 총재, 재일동포 야구인 장훈씨 추도식 참석 - 라디오코리아",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9USEJXaGNQaEtDcGNiU09PQWdJYnE2di1tOXpSSVVaWFNjMXRQaGRPRG1PZzVadmZSeUxYbFhCZ2tVNS1aeW04TmM4dHJqSXNzOWZoeUF2TXRYTFNuM2FPbUZMQWk?oc=5",
+      "date": "2026-12-11T17:26:37+00:00"
+    },
+    {
       "league": "MLB",
       "source": "MLB Trade Rumors",
       "publisher": "MLB Trade Rumors",
@@ -265,6 +283,15 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "m.news.sbs.co.kr",
+      "kind": "언론 보도 모음",
+      "title": "허구연 KBO 총재, 재일동포 야구인 장훈 씨 추도식 참석 - m.news.sbs.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBwVmxTVnNGSXBjaEY4ZjZ1c2hFNVAxUVJqb0J1WDdQYzBCQnJkd1NVQkgwY0ZlQjRDUFlxZ29ES2dEU0hrSmhFSVp5djZiZ2xCc0s1NlhVMWIzUDVjaTBrRHdzTkFaX2VVWmFB?oc=5",
+      "date": "2026-12-11T07:04:50+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "연합뉴스",
       "kind": "언론 보도 모음",
       "title": "허구연 KBO 총재, 재일동포 야구인 장훈씨 추도식 참석 - 연합뉴스",
@@ -290,24 +317,6 @@
       "date": "2026-12-11T05:08:00+00:00"
     },
     {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "MLBPA Rejects MLB Proposal For Shorter Season, Expanded Playoffs",
-      "url": "https://www.mlbtraderumors.com/2026/12/mlbpa-rejects-mlb-proposal-for-shorter-season-expanded-playoffs.html",
-      "date": "2026-12-11T03:59:02+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Hanshin Tigers Sign Bradley Blalock",
-      "url": "https://www.mlbtraderumors.com/2026/12/hanshin-tigers-sign-bradley-blalock.html",
-      "date": "2026-12-11T03:57:08+00:00"
-    },
-    {
       "league": "KBO",
       "source": "Google 뉴스 검색",
       "publisher": "조선일보",
@@ -315,6 +324,15 @@
       "title": "KBO, KBSA-명지전문대학과 함께 심판 양성과정 보수교육 과정 모집 - 조선일보",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTHlGSkZkQUQxZGdsUE05eHJrSWhHVS1uaFpsWE1TZjlOSzJmUk90UVB6STVsRzJhYUVMMmNORXJYcXVrYjlpRElrMGVJeFNvMk5UR3ZFUFdia3k4aFdDZFF3Q01pSjVHbVdZbXlISzdsdkhNWXFhRzFvNUJzN3FhWmdVUQ?oc=5",
       "date": "2026-12-11T02:45:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "Chosunbiz",
+      "kind": "언론 보도 모음",
+      "title": "KBO, KBSA-명지전문대학과 함께 심판 양성과정 보수교육 과정 모집 - Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNT19kdTZaX0RuRGYyOTlRblFibzltbFBzSnN3dUQtWTdFdHhubGxiY19YS3ZET2hmWkx1Tm5TaEhKOGl6WHBlZzlaV0JoZjFaVmRHZjFRWGljME1mYnM5dkswNmtUN3YybUZKVG94eVYxQ1ExdFo3azRySWxQZFhCVFRYRVZ6bUxrS3ZQWkZwMzNSOTROQmpr0gGXAUFVX3lxTE1PX2R1NlpfRG5EZjI5OVFuUWJvOW1sUHNKc3d1RC1ZN0V0eG5sbGJjX1hLdkRPaGZaTHVOblNoSEo4aXpYcGVnOVpXQmhmMVpWZEdmMVFYaWMwTWZiczl2SzA2a1Q3djJtRkpUb3h5VjFDUTF0WjdrNHJJbFBkWEJUVFhFVnptTGtLdlBaRnAzM1I5NE5Cams?oc=5",
+      "date": "2026-12-11T02:43:00+00:00"
     },
     {
       "league": "KBO",
@@ -436,38 +454,11 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "스포츠조선",
-      "kind": "언론 보도 모음",
-      "title": "美매체, 한미일 각기 다른 야구문화 조명…KBO리그 'K팝식 응원+ABS' 문화 현상→'투수 질적 공백 너무 커' 지적 - 스포츠조선",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB5MW1iclNSN1h3RUlCclp0TFBGbVdtaHZyUHRoYmhpM2Q1OUVTQm1hUXQ0bmJLU1VpVnlUbzFUampKZXdrcmlFNVBfblhxb2RHRW5uSzBDdXp5MEhqbXI4cWNPLVNiMEhNTFRmSmRUQ25xaW5SYXJibmc5OTRmZw?oc=5",
-      "date": "2026-12-10T00:38:52+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "뉴스락",
       "kind": "언론 보도 모음",
       "title": "동아오츠카, 유소년 야구에 2천만원 물품 후원…KBO 통해 전달 - 뉴스락",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFT1B1SFRaSFc3ZXFpRjRTc09wZGJzajBjUzhKQW8zMHdudzk2azlWY0JZcTFyVmM1TTVib1VTRE9WMl85UnY5ejM4bXoxUnM1OFhEZWlPOHYyQ3NVUER3OXhHLTg3ZmNjc0ZSYQ?oc=5",
       "date": "2026-12-09T03:45:46+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "오늘경제",
-      "kind": "언론 보도 모음",
-      "title": "동아오츠카, KBO 골든글러브 시상식서 유소년 야구 꿈나무 지원 나서 - 오늘경제",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB0M1ZGRWIwdHZiSHJ3bmVIUjJuTjZOY2RpNi1lOXVTQWk3Um9sazFmaWJBcjVnWVNUZE5oamtBdWZyQndEbDZKby1mZk5aWlAyS09jX1BTTXRuUHY4WUEySlRMcDJZNkNJcXZXVGpOQVRoOWc?oc=5",
-      "date": "2026-12-09T03:42:01+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "지디넷코리아",
-      "kind": "언론 보도 모음",
-      "title": "티빙 \"KBO 중계 이용자 2년 새 42% 증가\" - 지디넷코리아",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IZmNZNl9FUnFTSFVKMWFuZG9kdklQemU2YzFLc0puZG40RldtaDF3N2kyaVU1N0dINU11RHdHX1pnNVZucDhZZ3VsblJOX0J5VENhQVR3?oc=5",
-      "date": "2026-12-09T03:04:42+00:00"
     },
     {
       "league": "KBO",
@@ -526,11 +517,11 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "연합뉴스",
+      "publisher": "조선일보",
       "kind": "언론 보도 모음",
-      "title": "황금장갑의 주인공은…프로야구 골든글러브 시상식 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XSGF6VHhLbjRZeW1yMFh5VXN5d1E3S2I5dU92N093UVlYZWF0S1Rvd1V4a1lXQ0hCelRHRWtqUzFaRnkydndSeTZWNWhTRHpXSGk4bkk2R3dWQWM?oc=5",
-      "date": "2026-12-09T00:03:33+00:00"
+      "title": "KBO 10개 구단이 외면한 잠수함 투수, 토론토는 왜 주목했나…150만 달러 문서준 이어 韓 투수 2명 영입 - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOS0E0UzBqNzZoS3h1RFM2YWNtZUF5RlpRM1JfV0pVQmxUVVZXVTlLT29VUm12TFlGUTdQWjhGLWViYWtmdkxId25RUEVSR24tMGtUX3RmUldXSFR0MExHWGRoR0Nab3pQSUZlUVJVWDRxYmZ1RnNFcnNaeGprVFlQMVVNRjVBVjFlMkM0?oc=5",
+      "date": "2026-12-08T22:41:00+00:00"
     },
     {
       "league": "MLB",
@@ -549,6 +540,15 @@
       "title": "[프로야구] 2026 일구대상 김도영 수상, 최고 투타상에 각각 곽빈·구자욱 - 뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9jSWRieUVsU0hiSGF5amtRem9mLWNiMjdXNEYtV2FHTWVXbnJ1VU4xVkdLX0FHQ1NKS0xWbHd1REpaTkRWMmdUakhHYXN1QzNRSTVHV0N0bUlNQVV2?oc=5",
       "date": "2026-12-07T04:50:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "조선일보",
+      "kind": "언론 보도 모음",
+      "title": "김도영 삼진 잡은 대만 은행 직원, KBO행 거절했다 \"왕옌청 가라고 했지만\" - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNmd3Nk1Sd3JqLWdiT2pscUV0UXFpUnZoRmZZU04wZzFkbnpVSmx3Q0h1S2dkdVI1ODhjRW5lOU0zZjhMMmRYLW5fM3hUZkVEUFFnbkZYdmdNREFHSnppWkV6R3FRZk5Nb1hhaFlGVzRFSkRIWkVNbktiX0tmRjI2bTFQODFyWVJSdWJR?oc=5",
+      "date": "2026-12-06T17:51:00+00:00"
     },
     {
       "league": "KBO",
