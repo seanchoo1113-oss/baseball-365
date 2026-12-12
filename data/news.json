@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T05:52:06.899068+00:00",
+  "updated": "2026-12-12T07:59:24.641984+00:00",
   "items": [
     {
       "league": "MLB",
@@ -182,15 +182,6 @@
       "date": "2026-12-11T17:40:55+00:00"
     },
     {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "라디오코리아",
-      "kind": "언론 보도 모음",
-      "title": "허구연 KBO 총재, 재일동포 야구인 장훈씨 추도식 참석 - 라디오코리아",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9USEJXaGNQaEtDcGNiU09PQWdJYnE2di1tOXpSSVVaWFNjMXRQaGRPRG1PZzVadmZSeUxYbFhCZ2tVNS1aeW04TmM4dHJqSXNzOWZoeUF2TXRYTFNuM2FPbUZMQWk?oc=5",
-      "date": "2026-12-11T17:26:37+00:00"
-    },
-    {
       "league": "MLB",
       "source": "MLB Trade Rumors",
       "publisher": "MLB Trade Rumors",
@@ -261,15 +252,6 @@
       "title": "[프로야구] KBO 허구연 총재, 故 장훈 추도식 후 NPB 커미셔너와 만나 양국 야구발전 논의 - 뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBieDZTZzRaekdraXpFdkQ5Y1NuRjlSUVl5SHlkWEVueEQ1eXFXdG9GOVEtU3ZIRkR1WHVsMnBRNDNkZkRrTjVyajZ2ZTJWVEM0elNPaDJiUlFteXM0?oc=5",
       "date": "2026-12-11T07:34:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "SBS 뉴스",
-      "kind": "언론 보도 모음",
-      "title": "허구연 KBO 총재, 재일동포 야구인 장훈 씨 추도식 참석 - SBS 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pdGVwelFSY2o1dGs4RXpMa0Via3B0Z0hfRVF5VHpUU2gwZnBmbVI2aXZRMWZ4elFGOTV6MnJiTm5kNEtaMi15WXIwenJtUUI2N1l4VlE5Q1R6TmFpc0phbDBRSThlRDhkc3c?oc=5",
-      "date": "2026-12-11T07:04:50+00:00"
     },
     {
       "league": "KBO",
@@ -463,20 +445,29 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "오늘경제",
+      "kind": "언론 보도 모음",
+      "title": "동아오츠카, KBO 골든글러브 시상식서 유소년 야구 꿈나무 지원 나서 - 오늘경제",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB0M1ZGRWIwdHZiSHJ3bmVIUjJuTjZOY2RpNi1lOXVTQWk3Um9sazFmaWJBcjVnWVNUZE5oamtBdWZyQndEbDZKby1mZk5aWlAyS09jX1BTTXRuUHY4WUEySlRMcDJZNkNJcXZXVGpOQVRoOWc?oc=5",
+      "date": "2026-12-09T03:42:01+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "지디넷코리아",
+      "kind": "언론 보도 모음",
+      "title": "티빙 \"KBO 중계 이용자 2년 새 42% 증가\" - 지디넷코리아",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IZmNZNl9FUnFTSFVKMWFuZG9kdklQemU2YzFLc0puZG40RldtaDF3N2kyaVU1N0dINU11RHdHX1pnNVZucDhZZ3VsblJOX0J5VENhQVR3?oc=5",
+      "date": "2026-12-09T03:04:42+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "테크M",
       "kind": "언론 보도 모음",
       "title": "'보는 야구에서 즐기는 야구로'...티빙, KBO 중계 이용자수·시청시간 '쑥' - 테크M",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMc3dQdF9ON3FNaXVKWEx6QURoTzV0c1RwZktVM2NMYzF0YkN1QlhMSldfemhTSUxqVDFVTkVZYlVxMlJYZTYxNFZTRzVOR1BFSTBPZ21CdTZRVUdsRS15TXJnQVdEZVVGdkHSAWpBVV95cUxQTHN3UHRfTjdxTWl1SlhMekFEaE81dHNUcGZLVTNjTGMxdGJDdUJYTEpXX3poU0lMalQxVU5FWWJVcTJSWGU2MTRWU0c1TkdQRUkwT2dtQnU2UVVHbEUteU1yZ0FXRGVVRnZB?oc=5",
       "date": "2026-12-09T02:34:08+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "뉴스캐치",
-      "kind": "언론 보도 모음",
-      "title": "동아오츠카, KBO 골든글러브 시상식서 유소년 야구 꿈나무 지원 나서 - 뉴스캐치",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBCelpsZE11bnpnMmNhdGhMbzM4dlFmcHNMTkFyNURKXzBKY0JKWk51WS0zVEUyeklvd1VENGNVT0tOXy1fcVdvMlQzVGtld2lpXzVPT0NtZDAwTWNfWTlndHR4eGpyNk11cThrblIyQQ?oc=5",
-      "date": "2026-12-09T02:15:56+00:00"
     },
     {
       "league": "KBO",
@@ -504,15 +495,6 @@
       "title": "동아오츠카, KBO 골든글러브 시상식서 '포카리스웨트 유소년 야구 발전 후원' 전달식 - 푸드투데이",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIdE9DNGdJSmlaR0RiTVgwQ2N4MGEtRDdXeTA2SWtGVFVRcUVicUhNYm14bUQ2RTNYSkszdzZCVHc1b2lMWnlVYXFxa25hbkYyT3YzZFpld0JkZHBWWllpb09WdUVTUQ?oc=5",
       "date": "2026-12-09T01:53:17+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "연합뉴스",
-      "kind": "언론 보도 모음",
-      "title": "티빙 KBO 중계 3년…경기당 평균 이용자 42% 증가 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwQlZZSTFLMWZOeUFsSUM4djBueXA0YWh3U3AzWUE2d1FKbHJiRUVLdnJGME16S2Z3V1NYbUZ4RGExMm55LUJkTndnSHhtT005XzlJX1pjYUJ4MzjSAWBBVV95cUxNckVQejRMZTdrUnRWZmFXUHpMcG5lY3NoV2Ywa1hadGhKRWNMTVQtazlpLXlQSDZPNUNySFpZZUMwV2w0N2JJV1RjRXpYYVh0TzdqWG1MbTNia3JaUkJrZ0Y?oc=5",
-      "date": "2026-12-09T00:55:52+00:00"
     },
     {
       "league": "KBO",
@@ -558,6 +540,24 @@
       "title": "Picking each '27 HOF ballot newcomer's best season",
       "url": "https://www.mlb.com/news/hall-of-fame-2027-ballot-newcomers-best-seasons",
       "date": "2026-12-07T23:19:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "뉴스핌",
+      "kind": "언론 보도 모음",
+      "title": "[프로야구] 2026 일구대상 김도영 수상, 최고 투타상에 각각 곽빈·구자욱 - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9jSWRieUVsU0hiSGF5amtRem9mLWNiMjdXNEYtV2FHTWVXbnJ1VU4xVkdLX0FHQ1NKS0xWbHd1REpaTkRWMmdUakhHYXN1QzNRSTVHV0N0bUlNQVV2?oc=5",
+      "date": "2026-12-07T04:50:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "뉴시스",
+      "kind": "언론 보도 모음",
+      "title": "유신고 야구, 내년 KBO 신인 드래프트 7명 배출…전국 1위 - 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBPQk9VNGdSZzlVaEE4UmJaRTRQaVRxZG9Xc1FWMmx3RUJ3MDdueWdIbHAtekM1R2M4Q21LX2Q3TDc0LVdRRVJ1eXB6UkFIVzQwX2VmVUFPdEotbkNVYzI4bXQzZXVUaGE2endBZW9aMDR0alFNaGhVMdIBeEFVX3lxTFBPQk9VNGdSZzlVaEE4UmJaRTRQaVRxZG9Xc1FWMmx3RUJ3MDdueWdIbHAtekM1R2M4Q21LX2Q3TDc0LVdRRVJ1eXB6UkFIVzQwX2VmVUFPdEotbkNVYzI4bXQzZXVUaGE2endBZW9aMDR0alFNaGhVMQ?oc=5",
+      "date": "2026-12-06T03:26:00+00:00"
     },
     {
       "league": "MLB",
