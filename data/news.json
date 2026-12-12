@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-12T11:26:55.317371+00:00",
+  "updated": "2026-12-12T13:43:30.484020+00:00",
   "items": [
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "조선일보",
+      "kind": "언론 보도 모음",
+      "title": "'몸값 3배 대박' 왕옌청, 아시아쿼터 1위로는 만족 없다…대만 언론, \"최정상급 외인→美 도전 꿈도 있다\" - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSXdBcDctNERpaFVFakJHazdtTE9SR0lrU18tTXhPb0ZDSzNVd1V5RUxkMW9HUjQ1UWlUWjVnOVY1eUs2Z3NHN1VhYTYzOWZPTHc3am0yZE9RNUl5T2tueEo5eUtPeW1MNEZ2cGFWa1hmUnotUTY3OE9aOHZEc1dNeXIwWQ?oc=5",
+      "date": "2026-12-12T11:20:00+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB.com",
@@ -180,15 +189,6 @@
       "title": "Red Sox Acquire Danny Serretti As PTBNL In Johan Oviedo Trade",
       "url": "https://www.mlbtraderumors.com/2026/12/red-sox-acquire-danny-serretti-as-ptbnl-in-johan-oviedo-trade.html",
       "date": "2026-12-11T17:40:55+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "라디오코리아",
-      "kind": "언론 보도 모음",
-      "title": "허구연 KBO 총재, 재일동포 야구인 장훈씨 추도식 참석 - 라디오코리아",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9USEJXaGNQaEtDcGNiU09PQWdJYnE2di1tOXpSSVVaWFNjMXRQaGRPRG1PZzVadmZSeUxYbFhCZ2tVNS1aeW04TmM4dHJqSXNzOWZoeUF2TXRYTFNuM2FPbUZMQWk?oc=5",
-      "date": "2026-12-11T17:26:37+00:00"
     },
     {
       "league": "MLB",
