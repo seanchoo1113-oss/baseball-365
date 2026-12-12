@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-12T15:25:48.603369+00:00",
+  "updated": "2026-12-12T17:27:01.804891+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "This Date In Transactions History: The 2015 Ken Giles Trade",
+      "url": "https://www.mlbtraderumors.com/2026/12/this-date-in-transactions-history-the-2015-ken-giles-trade.html",
+      "date": "2026-12-12T17:22:23+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "How The MLB Minimum Salary Has Changed With Each New CBA",
+      "url": "https://www.mlbtraderumors.com/2026/12/how-the-mlb-minimum-salary-has-changed-with-each-new-cba-2.html",
+      "date": "2026-12-12T16:09:07+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -117,15 +135,6 @@
       "title": "Inbox: Which prospects could climb onto the Top 100 list?",
       "url": "https://www.mlb.com/news/pipeline-inbox-prospects-nearing-the-top-100-best-milb-rule-5-picks",
       "date": "2026-12-11T21:02:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "How The MLB Minimum Salary Has Changed With Each New CBA",
-      "url": "https://www.mlbtraderumors.com/2026/12/how-the-mlb-minimum-salary-has-changed-with-each-new-cba-2.html",
-      "date": "2026-12-11T20:45:07+00:00"
     },
     {
       "league": "MLB",
@@ -263,15 +272,6 @@
       "date": "2026-12-11T15:33:12+00:00"
     },
     {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "There’s No Offseason: Get A Free $650 Starter Pack With Rapsodo PRO 2.0 Or PRO 3.0 (Sponsored)",
-      "url": "https://www.mlbtraderumors.com/2026/12/theres-no-offseason-get-a-free-650-starter-pack-with-rapsodo-pro-2-0-or-pro-3-0-sponsored.html",
-      "date": "2026-12-11T14:49:15+00:00"
-    },
-    {
       "league": "KBO",
       "source": "Google 뉴스 검색",
       "publisher": "뉴스핌",
@@ -279,15 +279,6 @@
       "title": "[프로야구] KBO 허구연 총재, 故 장훈 추도식 후 NPB 커미셔너와 만나 양국 야구발전 논의 - 뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBieDZTZzRaekdraXpFdkQ5Y1NuRjlSUVl5SHlkWEVueEQ1eXFXdG9GOVEtU3ZIRkR1WHVsMnBRNDNkZkRrTjVyajZ2ZTJWVEM0elNPaDJiUlFteXM0?oc=5",
       "date": "2026-12-11T07:34:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "m.news.sbs.co.kr",
-      "kind": "언론 보도 모음",
-      "title": "허구연 KBO 총재, 재일동포 야구인 장훈 씨 추도식 참석 - m.news.sbs.co.kr",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBwVmxTVnNGSXBjaEY4ZjZ1c2hFNVAxUVJqb0J1WDdQYzBCQnJkd1NVQkgwY0ZlQjRDUFlxZ29ES2dEU0hrSmhFSVp5djZiZ2xCc0s1NlhVMWIzUDVjaTBrRHdzTkFaX2VVWmFB?oc=5",
-      "date": "2026-12-11T07:04:50+00:00"
     },
     {
       "league": "KBO",
@@ -324,15 +315,6 @@
       "title": "KBO, KBSA-명지전문대학과 함께 심판 양성과정 보수교육 과정 모집 - 조선일보",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTHlGSkZkQUQxZGdsUE05eHJrSWhHVS1uaFpsWE1TZjlOSzJmUk90UVB6STVsRzJhYUVMMmNORXJYcXVrYjlpRElrMGVJeFNvMk5UR3ZFUFdia3k4aFdDZFF3Q01pSjVHbVdZbXlISzdsdkhNWXFhRzFvNUJzN3FhWmdVUQ?oc=5",
       "date": "2026-12-11T02:45:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "Chosunbiz",
-      "kind": "언론 보도 모음",
-      "title": "KBO, KBSA-명지전문대학과 함께 심판 양성과정 보수교육 과정 모집 - Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNT19kdTZaX0RuRGYyOTlRblFibzltbFBzSnN3dUQtWTdFdHhubGxiY19YS3ZET2hmWkx1Tm5TaEhKOGl6WHBlZzlaV0JoZjFaVmRHZjFRWGljME1mYnM5dkswNmtUN3YybUZKVG94eVYxQ1ExdFo3azRySWxQZFhCVFRYRVZ6bUxrS3ZQWkZwMzNSOTROQmpr0gGXAUFVX3lxTE1PX2R1NlpfRG5EZjI5OVFuUWJvOW1sUHNKc3d1RC1ZN0V0eG5sbGJjX1hLdkRPaGZaTHVOblNoSEo4aXpYcGVnOVpXQmhmMVpWZEdmMVFYaWMwTWZiczl2SzA2a1Q3djJtRkpUb3h5VjFDUTF0WjdrNHJJbFBkWEJUVFhFVnptTGtLdlBaRnAzM1I5NE5Cams?oc=5",
-      "date": "2026-12-11T02:43:00+00:00"
     },
     {
       "league": "KBO",
@@ -454,6 +436,15 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "스포츠조선",
+      "kind": "언론 보도 모음",
+      "title": "美매체, 한미일 각기 다른 야구문화 조명…KBO리그 'K팝식 응원+ABS' 문화 현상→'투수 질적 공백 너무 커' 지적 - 스포츠조선",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB5MW1iclNSN1h3RUlCclp0TFBGbVdtaHZyUHRoYmhpM2Q1OUVTQm1hUXQ0bmJLU1VpVnlUbzFUampKZXdrcmlFNVBfblhxb2RHRW5uSzBDdXp5MEhqbXI4cWNPLVNiMEhNTFRmSmRUQ25xaW5SYXJibmc5OTRmZw?oc=5",
+      "date": "2026-12-10T00:38:52+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "뉴스락",
       "kind": "언론 보도 모음",
       "title": "동아오츠카, 유소년 야구에 2천만원 물품 후원…KBO 통해 전달 - 뉴스락",
@@ -463,20 +454,20 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "오늘경제",
+      "kind": "언론 보도 모음",
+      "title": "동아오츠카, KBO 골든글러브 시상식서 유소년 야구 꿈나무 지원 나서 - 오늘경제",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB0M1ZGRWIwdHZiSHJ3bmVIUjJuTjZOY2RpNi1lOXVTQWk3Um9sazFmaWJBcjVnWVNUZE5oamtBdWZyQndEbDZKby1mZk5aWlAyS09jX1BTTXRuUHY4WUEySlRMcDJZNkNJcXZXVGpOQVRoOWc?oc=5",
+      "date": "2026-12-09T03:42:01+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "테크M",
       "kind": "언론 보도 모음",
       "title": "'보는 야구에서 즐기는 야구로'...티빙, KBO 중계 이용자수·시청시간 '쑥' - 테크M",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMc3dQdF9ON3FNaXVKWEx6QURoTzV0c1RwZktVM2NMYzF0YkN1QlhMSldfemhTSUxqVDFVTkVZYlVxMlJYZTYxNFZTRzVOR1BFSTBPZ21CdTZRVUdsRS15TXJnQVdEZVVGdkHSAWpBVV95cUxQTHN3UHRfTjdxTWl1SlhMekFEaE81dHNUcGZLVTNjTGMxdGJDdUJYTEpXX3poU0lMalQxVU5FWWJVcTJSWGU2MTRWU0c1TkdQRUkwT2dtQnU2UVVHbEUteU1yZ0FXRGVVRnZB?oc=5",
       "date": "2026-12-09T02:34:08+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "매일일보",
-      "kind": "언론 보도 모음",
-      "title": "동아오츠카, 유소년 야구 발전 지원…2000만원 상당 후원물품 전달 - 매일일보",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xWDlVVVY5cGJiZ0hwMjM2Mlh2bkNJQncyeUdUd0VKN05Mc1RNUTJybURKeVM0TTlJVlh5dnVBSnNVaE5jWUlrS2c5VTdPZ2NFM3Z2dUlra0l6VXJ2VFhPQ1BOeTA?oc=5",
-      "date": "2026-12-09T02:01:24+00:00"
     },
     {
       "league": "KBO",
@@ -499,6 +490,24 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "연합뉴스",
+      "kind": "언론 보도 모음",
+      "title": "티빙 KBO 중계 3년…경기당 평균 이용자 42% 증가 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwQlZZSTFLMWZOeUFsSUM4djBueXA0YWh3U3AzWUE2d1FKbHJiRUVLdnJGME16S2Z3V1NYbUZ4RGExMm55LUJkTndnSHhtT005XzlJX1pjYUJ4MzjSAWBBVV95cUxNckVQejRMZTdrUnRWZmFXUHpMcG5lY3NoV2Ywa1hadGhKRWNMTVQtazlpLXlQSDZPNUNySFpZZUMwV2w0N2JJV1RjRXpYYVh0TzdqWG1MbTNia3JaUkJrZ0Y?oc=5",
+      "date": "2026-12-09T00:55:52+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "대한경제",
+      "kind": "언론 보도 모음",
+      "title": "동아오츠카, 유소년 야구 꿈나무 위해 2000만원 상당 물폼 후원 - 대한경제",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE85clBUTi1zRlkwMDItWlA4d1hRajZ4cmNLV1hIT2VFU1dsMEh4Rm8ybTJBY1ZXS3lzdFktWVlCZ2tIT3JxVHAxWE42Y3RNbWxsd3poY2ZXbGZXQkdQcGFRTTA5SXBFNXVTVHNMTzBlbGhfNlk?oc=5",
+      "date": "2026-12-09T00:47:49+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "레디앙",
       "kind": "언론 보도 모음",
       "title": "동아오츠카, KBO 골든글러브 시상식서 유소년 야구 지원...2000만원 상당 물품 후원 - 레디앙",
@@ -517,11 +526,20 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "조선일보",
+      "publisher": "연합뉴스",
       "kind": "언론 보도 모음",
-      "title": "KBO 10개 구단이 외면한 잠수함 투수, 토론토는 왜 주목했나…150만 달러 문서준 이어 韓 투수 2명 영입 - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOS0E0UzBqNzZoS3h1RFM2YWNtZUF5RlpRM1JfV0pVQmxUVVZXVTlLT29VUm12TFlGUTdQWjhGLWViYWtmdkxId25RUEVSR24tMGtUX3RmUldXSFR0MExHWGRoR0Nab3pQSUZlUVJVWDRxYmZ1RnNFcnNaeGprVFlQMVVNRjVBVjFlMkM0?oc=5",
-      "date": "2026-12-08T22:41:00+00:00"
+      "title": "황금장갑의 주인공은…프로야구 골든글러브 시상식 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XSGF6VHhLbjRZeW1yMFh5VXN5d1E3S2I5dU92N093UVlYZWF0S1Rvd1V4a1lXQ0hCelRHRWtqUzFaRnkydndSeTZWNWhTRHpXSGk4bkk2R3dWQWM?oc=5",
+      "date": "2026-12-09T00:03:33+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "bnt뉴스",
+      "kind": "언론 보도 모음",
+      "title": "1박2일, 프로야구 KBO 특집 - bnt뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPM3VQdjY2WUY0Z2F6RGtkUFFUOGFEVFFaVUJxVkVxOXZjQkI4cGJXUVVGUzFOdENqWm1yUnNSbEJxb0UtamlKb09LMnEyOVJUMlVtazA4RHRfTExlMnBRVTMyT1o?oc=5",
+      "date": "2026-12-08T06:54:56+00:00"
     },
     {
       "league": "MLB",
@@ -531,24 +549,6 @@
       "title": "Picking each '27 HOF ballot newcomer's best season",
       "url": "https://www.mlb.com/news/hall-of-fame-2027-ballot-newcomers-best-seasons",
       "date": "2026-12-07T23:19:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "뉴스핌",
-      "kind": "언론 보도 모음",
-      "title": "[프로야구] 2026 일구대상 김도영 수상, 최고 투타상에 각각 곽빈·구자욱 - 뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9jSWRieUVsU0hiSGF5amtRem9mLWNiMjdXNEYtV2FHTWVXbnJ1VU4xVkdLX0FHQ1NKS0xWbHd1REpaTkRWMmdUakhHYXN1QzNRSTVHV0N0bUlNQVV2?oc=5",
-      "date": "2026-12-07T04:50:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "조선일보",
-      "kind": "언론 보도 모음",
-      "title": "김도영 삼진 잡은 대만 은행 직원, KBO행 거절했다 \"왕옌청 가라고 했지만\" - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNmd3Nk1Sd3JqLWdiT2pscUV0UXFpUnZoRmZZU04wZzFkbnpVSmx3Q0h1S2dkdVI1ODhjRW5lOU0zZjhMMmRYLW5fM3hUZkVEUFFnbkZYdmdNREFHSnppWkV6R3FRZk5Nb1hhaFlGVzRFSkRIWkVNbktiX0tmRjI2bTFQODFyWVJSdWJR?oc=5",
-      "date": "2026-12-06T17:51:00+00:00"
     },
     {
       "league": "KBO",
