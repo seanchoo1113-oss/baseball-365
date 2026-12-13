@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T11:40:06.963787+00:00",
+  "updated": "2026-12-13T13:48:07.305159+00:00",
   "items": [
     {
       "league": "KBO",
@@ -54,6 +54,15 @@
       "title": "Athletics Hire Matt Talarico For Front Office Role",
       "url": "https://www.mlbtraderumors.com/2026/12/athletics-hire-matt-talarico-for-front-office-role.html",
       "date": "2026-12-13T02:46:44+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "유스연합",
+      "kind": "언론 보도 모음",
+      "title": "KBO, 야구심판 5년마다 보수교육…내년부터 재교육 의무화 - 유스연합",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yU1pzN1UyVm5mMWFQQ0t0cU56VllGRVI0ZDRSWGNfN1JPUF9kVUIzQXgwUGpVN3p4RzROV01qNjhIbWNfbFY4aTV0NjhESHdlWTY4?oc=5",
+      "date": "2026-12-13T01:50:50+00:00"
     },
     {
       "league": "MLB",
@@ -337,15 +346,6 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "데일리안",
-      "kind": "언론 보도 모음",
-      "title": "허구연 KBO 총재, 일본 도쿄 방문해 재일동포 야구 영웅 고 장훈 추모 - 데일리안",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPWk5PdUstSjVHZlVUTmJpVTMxUF9DYWhIZGY3dF9aNkxrR0taSlFfZDM4czFVWEhLQVM3YmtveVlnTVZtX3lkMkJNaWZMUldpMm9qNzM4dkFPVVVLV2lWR01VckdqR3NxYjVxMnh4RGh2c3Jkc1dGVWFFVHdrajNNa3hnbUNyZ2FQQktzZ1ZKbVA0enhnTEV0WGtSc1QzMEpwb3VjRFRUZzBIQ3IybmdqeDFkOTdUSEwtUWwyVGlyTVBIbWpSdi1wZTdsVTBjUnN4NWFVTTBqOE9rWkdRQ3hwb01fS0daRFd4czNaVHhoS2N1YmFNeWlHUQ?oc=5",
-      "date": "2026-12-11T07:25:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "SBS 뉴스",
       "kind": "언론 보도 모음",
       "title": "허구연 KBO 총재, 재일동포 야구인 장훈 씨 추도식 참석 - SBS 뉴스",
@@ -463,15 +463,6 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "연합뉴스",
-      "kind": "언론 보도 모음",
-      "title": "KBO 이사회, 박근찬 사무총장 연임 의결 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BbDRDWm1vOWNkYUFoaHBWNVdzVTRyNk40dDVTVlRjSUZzUGtnb2xRdncwdXQ2SDYzbDZmVVZEOVdab1FoMTJwZ0x6Y2lMNTZEVVl6NjVTU2ZpWGPSAWBBVV95cUxPSkNzakdfeUtheHJOaTBDSkU4dG9tU2xyX3VrT2dwRDVwTlIwV1hFSzZlNkc4NmVIcEhONkVVMnlfWFhYTVNMbGozWHJjOXJ6OWJpYTk0bWlib2lBUGdkcmk?oc=5",
-      "date": "2026-12-10T06:06:24+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "조선일보",
       "kind": "언론 보도 모음",
       "title": "'연봉 3배 껑충'→KBO 1위 우뚝…왕옌청 성공기에 대만 열광, \"또 다른 해외 진출 길 열었다\" - 조선일보",
@@ -558,6 +549,15 @@
       "title": "황금장갑의 주인공은…프로야구 골든글러브 시상식 - 연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XSGF6VHhLbjRZeW1yMFh5VXN5d1E3S2I5dU92N093UVlYZWF0S1Rvd1V4a1lXQ0hCelRHRWtqUzFaRnkydndSeTZWNWhTRHpXSGk4bkk2R3dWQWM?oc=5",
       "date": "2026-12-09T00:03:33+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "한겨레",
+      "kind": "언론 보도 모음",
+      "title": "프로야구 삼성, 12년 만의 우승에도 골든글러브는 ‘빈손’ - 한겨레",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGQ0lzcEYyYnNnSlE1QnVhOENtZFZuVnVXeW9Va3EzN3JUMG9CZnBub0s4MlRwUklldm5DSUVGdWdoRDF5Y0wtVFZGYm84ZFBPbkcxbHNxZjZoLXkzVkFITW1zU005NWs?oc=5",
+      "date": "2026-12-08T09:54:00+00:00"
     },
     {
       "league": "MLB",
