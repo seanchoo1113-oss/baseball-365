@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T06:25:15.703952+00:00",
+  "updated": "2026-12-13T09:57:42.277810+00:00",
   "items": [
     {
       "league": "KBO",
@@ -337,6 +337,15 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "데일리안",
+      "kind": "언론 보도 모음",
+      "title": "허구연 KBO 총재, 일본 도쿄 방문해 재일동포 야구 영웅 고 장훈 추모 - 데일리안",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPWk5PdUstSjVHZlVUTmJpVTMxUF9DYWhIZGY3dF9aNkxrR0taSlFfZDM4czFVWEhLQVM3YmtveVlnTVZtX3lkMkJNaWZMUldpMm9qNzM4dkFPVVVLV2lWR01VckdqR3NxYjVxMnh4RGh2c3Jkc1dGVWFFVHdrajNNa3hnbUNyZ2FQQktzZ1ZKbVA0enhnTEV0WGtSc1QzMEpwb3VjRFRUZzBIQ3IybmdqeDFkOTdUSEwtUWwyVGlyTVBIbWpSdi1wZTdsVTBjUnN4NWFVTTBqOE9rWkdRQ3hwb01fS0daRFd4czNaVHhoS2N1YmFNeWlHUQ?oc=5",
+      "date": "2026-12-11T07:25:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "SBS 뉴스",
       "kind": "언론 보도 모음",
       "title": "허구연 KBO 총재, 재일동포 야구인 장훈 씨 추도식 참석 - SBS 뉴스",
@@ -504,15 +513,6 @@
       "title": "동아오츠카, 유소년 야구 발전 지원…2000만원 상당 후원물품 전달 - 매일일보",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xWDlVVVY5cGJiZ0hwMjM2Mlh2bkNJQncyeUdUd0VKN05Mc1RNUTJybURKeVM0TTlJVlh5dnVBSnNVaE5jWUlrS2c5VTdPZ2NFM3Z2dUlra0l6VXJ2VFhPQ1BOeTA?oc=5",
       "date": "2026-12-09T02:01:24+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "푸드투데이",
-      "kind": "언론 보도 모음",
-      "title": "동아오츠카, KBO 골든글러브 시상식서 '포카리스웨트 유소년 야구 발전 후원' 전달식 - 푸드투데이",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIdE9DNGdJSmlaR0RiTVgwQ2N4MGEtRDdXeTA2SWtGVFVRcUVicUhNYm14bUQ2RTNYSkszdzZCVHc1b2lMWnlVYXFxa25hbkYyT3YzZFpld0JkZHBWWllpb09WdUVTUQ?oc=5",
-      "date": "2026-12-09T01:53:17+00:00"
     },
     {
       "league": "KBO",
