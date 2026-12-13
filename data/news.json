@@ -1,6 +1,51 @@
 {
-  "updated": "2026-12-13T04:00:32.430833+00:00",
+  "updated": "2026-12-13T06:25:15.703952+00:00",
   "items": [
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "뉴스핌",
+      "kind": "언론 보도 모음",
+      "title": "[프로야구] 김도영, 연봉 8억원 도장…이정후 넘어 KBO 6년차 최고액 - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5XMnFBdGVWdzNLQjNhTUFzWU1iM3ppdWFuanBQVHhaN1FETnNqS0o2Yjg4MElRdUhhYXd1RTc2MEN5aWE3QjQtYXpnQjliTzljN2phRGRwall5RTV1?oc=5",
+      "date": "2026-12-13T05:55:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "The best baseball players born on Dec. 13",
+      "url": "https://www.mlb.com/news/baseball-birthdays-for-december-13",
+      "date": "2026-12-13T05:05:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Hall of Famer Fergie Jenkins' top 10 moments",
+      "url": "https://www.mlb.com/news/fergie-jenkins-best-moments",
+      "date": "2026-12-13T05:00:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Nine Teams Combine For Record $502.9MM In Luxury Tax Bills",
+      "url": "https://www.mlbtraderumors.com/2026/12/nine-teams-combine-for-record-502-9mm-in-luxury-tax-bills.html",
+      "date": "2026-12-13T04:59:57+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Rays To Sign Ryan Borucki To Minors Deal",
+      "url": "https://www.mlbtraderumors.com/2026/12/rays-to-sign-ryan-borucki-to-minors-deal.html",
+      "date": "2026-12-13T04:30:46+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -12,21 +57,21 @@
     },
     {
       "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Angels Sign Ryan Burr To Minor League Contract",
-      "url": "https://www.mlbtraderumors.com/2026/12/angels-sign-ryan-burr-to-minor-league-contract.html",
-      "date": "2026-12-13T00:54:57+00:00"
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "In a David vs. Goliath matchup, they turned to the greatest trick play ever executed",
+      "url": "https://www.mlb.com/news/the-greatest-trick-play-in-baseball-history",
+      "date": "2026-12-13T01:30:00+00:00"
     },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
       "publisher": "MLB Trade Rumors",
       "kind": "이적시장 보도",
-      "title": "Nine Teams Combine For Record $502.9MM In Luxury Tax Bills",
-      "url": "https://www.mlbtraderumors.com/2026/12/nine-teams-combine-for-record-502-9mm-in-luxury-tax-bills.html",
-      "date": "2026-12-12T23:27:57+00:00"
+      "title": "Angels Sign Ryan Burr To Minor League Contract",
+      "url": "https://www.mlbtraderumors.com/2026/12/angels-sign-ryan-burr-to-minor-league-contract.html",
+      "date": "2026-12-13T00:54:57+00:00"
     },
     {
       "league": "MLB",
@@ -45,6 +90,33 @@
       "title": "Mets Sign Rafael Montero To Minor League Contract",
       "url": "https://www.mlbtraderumors.com/2026/12/mets-sign-rafael-montero-to-minor-league-contract.html",
       "date": "2026-12-12T22:46:25+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "A lineup of the most underrated HOFers",
+      "url": "https://www.mlb.com/news/most-underrated-hall-of-famers",
+      "date": "2026-12-12T21:40:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "These players hit multiple home runs in three straight games",
+      "url": "https://www.mlb.com/news/players-to-hit-multiple-home-runs-in-three-straight-mlb-games",
+      "date": "2026-12-12T21:39:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "This amazing Phillies pitching performance remains one of a kind",
+      "url": "https://www.mlb.com/news/chris-short-pitches-15-scoreless-innings-strikes-out-18-for-phillies",
+      "date": "2026-12-12T21:39:00+00:00"
     },
     {
       "league": "MLB",
@@ -120,15 +192,6 @@
     },
     {
       "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "The best baseball players born on Dec. 12",
-      "url": "https://www.mlb.com/news/baseball-birthdays-for-december-12",
-      "date": "2026-12-12T05:00:00+00:00"
-    },
-    {
-      "league": "MLB",
       "source": "MLB Trade Rumors",
       "publisher": "MLB Trade Rumors",
       "kind": "이적시장 보도",
@@ -153,15 +216,6 @@
       "title": "Pirates Acquire Zac Leigh From Cubs For Javier Rivas",
       "url": "https://www.mlbtraderumors.com/2026/12/pirates-acquire-zac-leigh-from-cubs-for-javier-rivas.html",
       "date": "2026-12-12T01:01:48+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Brewers Sign Simeon Woods Richardson, Sem Robberse To Minors Deals",
-      "url": "https://www.mlbtraderumors.com/2026/12/brewers-sign-simeon-woods-richardson-sem-robberse-to-minors-deals.html",
-      "date": "2026-12-12T00:30:59+00:00"
     },
     {
       "league": "MLB",
@@ -308,15 +362,6 @@
       "date": "2026-12-11T05:44:11+00:00"
     },
     {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "60 wins in a season? Old Hoss one of a kind",
-      "url": "https://www.mlb.com/news/old-hoss-radbourn-unbreakable-baseball-records",
-      "date": "2026-12-11T05:08:00+00:00"
-    },
-    {
       "league": "KBO",
       "source": "Google 뉴스 검색",
       "publisher": "조선일보",
@@ -355,29 +400,11 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "스타뉴스",
-      "kind": "언론 보도 모음",
-      "title": "'야구심판 전문성 높인다' KBO, KBSA·명지전문대와 함께 2027년 첫 보수교육 과정 신설 - 스타뉴스",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QWHJUcGVyQzhpLXVUOTVXRzhBRlNLR0FUQ2hDWG1XUlliSE54TGUxVXJwUGlXbWJvdEFBSkJRdk1tbURkT3lnRm5SWnZpOC1iejN0RHpnWTZxeEc2WTlMODZwRHh1dW9lSDlpa1pWdTgzRm1OWFE?oc=5",
-      "date": "2026-12-11T02:31:05+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "머니투데이",
       "kind": "언론 보도 모음",
       "title": "'1200만 관중 시대' KBO 야구게임 사업권 주인은? KBO, 2027~2029년 게임 라이선스 사업 대행사 공개 모집 - 머니투데이",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BNkFKS3d2bUJONC1iZGV5aVh0WDA5UW12SUd0LVpnSTB1Mk51a0lwblBWbmtFOWFJQ2NBb3RzUzdfdmJBN19OeEhCanRaWm1MbWtfSHd5NTloX0U5TzAwX1ZfaUlaNHFUNnfSAW9BVV95cUxOUGY4TU5oamtwU0FLdEIyWmpFMDVVNWViOFNJMGdOZ0Y1MTBNRlJKcFVmWkRXeDZEMlRlZmZfb0tic1BtckdpLVpobjRkUXB1bmw5X1owNHlJcXBkWldDclRqeUE5SWZLeGVmVXlfUk0?oc=5",
       "date": "2026-12-11T02:20:43+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Astros finalize 2027 coaching staff",
-      "url": "https://www.mlb.com/news/astros-2027-major-league-coaching-staff",
-      "date": "2026-12-11T00:35:00+00:00"
     },
     {
       "league": "KBO",
@@ -393,27 +420,9 @@
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
-      "title": "Ethan Wilson honored with Fishel Award for PR excellence",
-      "url": "https://www.mlb.com/news/ethan-wilson-receives-fishel-award",
-      "date": "2026-12-10T22:51:08+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
       "title": "MLB, MLBPA hold first post-lockout bargaining session",
       "url": "https://www.mlb.com/news/mlb-mlbpa-meet-for-bargaining-session-dec-10-2026",
       "date": "2026-12-10T21:35:46+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "To make up for a mistake earlier that day, he hit 4 homers",
-      "url": "https://www.mlb.com/news/mark-whiten-four-homer-game",
-      "date": "2026-12-10T19:57:44+00:00"
     },
     {
       "league": "KBO",
@@ -463,15 +472,6 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "CEO스코어데일리",
-      "kind": "언론 보도 모음",
-      "title": "‘야구 본방’ 자리 잡은 티빙…KBO 평균 이용자 2년 새 42% 늘었다 - CEO스코어데일리",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Dc0l2cTNsVDg5WVhBU3pBWmwwTGwteHEwU2hNTEFSbXpjSTVna25wa1pxSms4RWFqQTQ4LVEtaW5BcTdYY1dQUUxrZ29pTGlRRTQ2S2M1cTgyWldWLWtNMEdrUTlNTGto?oc=5",
-      "date": "2026-12-09T05:56:43+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "오늘경제",
       "kind": "언론 보도 모음",
       "title": "동아오츠카, KBO 골든글러브 시상식서 유소년 야구 꿈나무 지원 나서 - 오늘경제",
@@ -486,6 +486,15 @@
       "title": "티빙 \"KBO 중계 이용자 2년 새 42% 증가\" - 지디넷코리아",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IZmNZNl9FUnFTSFVKMWFuZG9kdklQemU2YzFLc0puZG40RldtaDF3N2kyaVU1N0dINU11RHdHX1pnNVZucDhZZ3VsblJOX0J5VENhQVR3?oc=5",
       "date": "2026-12-09T03:04:42+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "테크M",
+      "kind": "언론 보도 모음",
+      "title": "'보는 야구에서 즐기는 야구로'...티빙, KBO 중계 이용자수·시청시간 '쑥' - 테크M",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMc3dQdF9ON3FNaXVKWEx6QURoTzV0c1RwZktVM2NMYzF0YkN1QlhMSldfemhTSUxqVDFVTkVZYlVxMlJYZTYxNFZTRzVOR1BFSTBPZ21CdTZRVUdsRS15TXJnQVdEZVVGdkHSAWpBVV95cUxQTHN3UHRfTjdxTWl1SlhMekFEaE81dHNUcGZLVTNjTGMxdGJDdUJYTEpXX3poU0lMalQxVU5FWWJVcTJSWGU2MTRWU0c1TkdQRUkwT2dtQnU2UVVHbEUteU1yZ0FXRGVVRnZB?oc=5",
+      "date": "2026-12-09T02:34:08+00:00"
     },
     {
       "league": "KBO",
@@ -513,6 +522,15 @@
       "title": "티빙 KBO 중계 3년…경기당 평균 이용자 42% 증가 - 연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwQlZZSTFLMWZOeUFsSUM4djBueXA0YWh3U3AzWUE2d1FKbHJiRUVLdnJGME16S2Z3V1NYbUZ4RGExMm55LUJkTndnSHhtT005XzlJX1pjYUJ4MzjSAWBBVV95cUxNckVQejRMZTdrUnRWZmFXUHpMcG5lY3NoV2Ywa1hadGhKRWNMTVQtazlpLXlQSDZPNUNySFpZZUMwV2w0N2JJV1RjRXpYYVh0TzdqWG1MbTNia3JaUkJrZ0Y?oc=5",
       "date": "2026-12-09T00:55:52+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "연합뉴스",
+      "kind": "언론 보도 모음",
+      "title": "'제구 꼬리표' 뗀 곽빈 \"안우진 보고 야구…내년 건강한 경쟁\" - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TbElXU002WEVtdnJwVnNlalIyOXQ5aGMyTnpEa0htS1VNa0VmUDdpcnJrSWN1VU1RcTRPZEx6TlNDbDZoUmR3SnQ1blZPTXQweGtGZHJGMEh3OEXSAWBBVV95cUxNa1Y2SDVCNVVGbGdkRVFCaW55YlVLYlJwWjRQaWoyNFhHYXZHNFI0V2ZSX1dPNmx1VHBTR2Fwakppb3RhSEUtYndvWXMwSTV0T3B1NkJkWDFsVEZBLWV5SUc?oc=5",
+      "date": "2026-12-09T00:53:07+00:00"
     },
     {
       "league": "KBO",
@@ -546,18 +564,9 @@
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
-      "title": "Picking each '27 HOF ballot newcomer's best season",
-      "url": "https://www.mlb.com/news/hall-of-fame-2027-ballot-newcomers-best-seasons",
-      "date": "2026-12-07T23:19:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "뉴스핌",
-      "kind": "언론 보도 모음",
-      "title": "[프로야구] KIA, '불펜 핵심' 전상현과 4년 56억원 비 FA 다년 계약 - 뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9DQ1dmSjY0WE1VcjA5S1JlTVFoLTRRR3gtMTFmUXExRWMydHFab2VtZE1rNW1hTHo0TWFQNW9DSUE0VWFYcGFDS2RqY0JPblJiNFlpVG9FWmFIVEl5?oc=5",
-      "date": "2026-12-07T06:07:00+00:00"
+      "title": "Australian Baseball League now available on MLB.TV",
+      "url": "https://www.mlb.com/news/australian-baseball-league-on-mlb-tv-for-2026-27-season",
+      "date": "2026-12-02T05:30:00+00:00"
     },
     {
       "league": "MLB",
@@ -566,15 +575,6 @@
       "kind": "공식 매체",
       "title": "Play Daily Walkoff: Trivia about your favorite team, 7 days a week",
       "url": "https://www.mlb.com/news/daily-walkoff-trivia-about-your-favorite-team",
-      "date": "2026-12-02T05:30:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Australian Baseball League now available on MLB.TV",
-      "url": "https://www.mlb.com/news/australian-baseball-league-on-mlb-tv-for-2026-27-season",
       "date": "2026-12-02T05:30:00+00:00"
     },
     {
