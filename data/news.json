@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-12T23:19:35.218774+00:00",
+  "updated": "2026-12-13T02:05:07.395420+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Angels Sign Ryan Burr To Minor League Contract",
+      "url": "https://www.mlbtraderumors.com/2026/12/angels-sign-ryan-burr-to-minor-league-contract.html",
+      "date": "2026-12-13T00:54:57+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Nine Teams Combine For Record $502.9MM In Luxury Tax Bills",
+      "url": "https://www.mlbtraderumors.com/2026/12/nine-teams-combine-for-record-502-9mm-in-luxury-tax-bills.html",
+      "date": "2026-12-12T23:27:57+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Tigers Agree To Minor League Deals With Dylan Moore, Joey Estes",
+      "url": "https://www.mlbtraderumors.com/2026/12/tigers-agree-to-minor-league-deals-with-dylan-moore-joey-estes.html",
+      "date": "2026-12-12T23:26:29+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -63,15 +90,6 @@
       "title": "Best moment of Bell's career? A life-changing $1 million grand slam",
       "url": "https://www.mlb.com/news/jay-bell-grand-slam-helps-fan-win-contest-promotion",
       "date": "2026-12-12T15:47:30+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Tigers Agree To Minor League Deals With Dylan Moore, Joey Estes",
-      "url": "https://www.mlbtraderumors.com/2026/12/tigers-agree-to-minor-league-deals-with-dylan-moore-joey-estes.html",
-      "date": "2026-12-12T15:19:29+00:00"
     },
     {
       "league": "MLB",
@@ -147,30 +165,12 @@
     },
     {
       "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "John Mozeliak Concludes Stint As Angels’ Interim GM",
-      "url": "https://www.mlbtraderumors.com/2026/12/john-mozeliak-concludes-stint-as-angels-interim-gm.html",
-      "date": "2026-12-11T22:46:58+00:00"
-    },
-    {
-      "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
       "title": "Why Maroth's 21-loss season might never be matched",
       "url": "https://www.mlb.com/news/mike-maroth-baseball-last-20-game-loser",
       "date": "2026-12-11T22:40:52+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Rob Refsnyder Retires, Joins Cardinals In Baseball Ops Role",
-      "url": "https://www.mlbtraderumors.com/2026/12/rob-refsnyder-retires-joins-cardinals-in-baseball-ops-role.html",
-      "date": "2026-12-11T21:28:52+00:00"
     },
     {
       "league": "MLB",
@@ -283,10 +283,10 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "m.news.sbs.co.kr",
+      "publisher": "SBS 뉴스",
       "kind": "언론 보도 모음",
-      "title": "허구연 KBO 총재, 재일동포 야구인 장훈 씨 추도식 참석 - m.news.sbs.co.kr",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBwVmxTVnNGSXBjaEY4ZjZ1c2hFNVAxUVJqb0J1WDdQYzBCQnJkd1NVQkgwY0ZlQjRDUFlxZ29ES2dEU0hrSmhFSVp5djZiZ2xCc0s1NlhVMWIzUDVjaTBrRHdzTkFaX2VVWmFB?oc=5",
+      "title": "허구연 KBO 총재, 재일동포 야구인 장훈 씨 추도식 참석 - SBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pdGVwelFSY2o1dGs4RXpMa0Via3B0Z0hfRVF5VHpUU2gwZnBmbVI2aXZRMWZ4elFGOTV6MnJiTm5kNEtaMi15WXIwenJtUUI2N1l4VlE5Q1R6TmFpc0phbDBRSThlRDhkc3c?oc=5",
       "date": "2026-12-11T07:04:50+00:00"
     },
     {
@@ -508,6 +508,15 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "연합뉴스",
+      "kind": "언론 보도 모음",
+      "title": "'제구 꼬리표' 뗀 곽빈 \"안우진 보고 야구…내년 건강한 경쟁\" - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TbElXU002WEVtdnJwVnNlalIyOXQ5aGMyTnpEa0htS1VNa0VmUDdpcnJrSWN1VU1RcTRPZEx6TlNDbDZoUmR3SnQ1blZPTXQweGtGZHJGMEh3OEXSAWBBVV95cUxNa1Y2SDVCNVVGbGdkRVFCaW55YlVLYlJwWjRQaWoyNFhHYXZHNFI0V2ZSX1dPNmx1VHBTR2Fwakppb3RhSEUtYndvWXMwSTV0T3B1NkJkWDFsVEZBLWV5SUc?oc=5",
+      "date": "2026-12-09T00:53:07+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "Chosunbiz",
       "kind": "언론 보도 모음",
       "title": "동아오츠카, KBO 골든글러브 시상식서 유소년 야구 꿈나무 지원 - Chosunbiz",
@@ -540,15 +549,6 @@
       "title": "Picking each '27 HOF ballot newcomer's best season",
       "url": "https://www.mlb.com/news/hall-of-fame-2027-ballot-newcomers-best-seasons",
       "date": "2026-12-07T23:19:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "뉴스핌",
-      "kind": "언론 보도 모음",
-      "title": "[프로야구] 2026 일구대상 김도영 수상, 최고 투타상에 각각 곽빈·구자욱 - 뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9jSWRieUVsU0hiSGF5amtRem9mLWNiMjdXNEYtV2FHTWVXbnJ1VU4xVkdLX0FHQ1NKS0xWbHd1REpaTkRWMmdUakhHYXN1QzNRSTVHV0N0bUlNQVV2?oc=5",
-      "date": "2026-12-07T04:50:00+00:00"
     },
     {
       "league": "KBO",
