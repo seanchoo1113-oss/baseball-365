@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-13T19:35:02.301527+00:00",
+  "updated": "2026-12-13T21:21:58.512727+00:00",
   "items": [
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
       "publisher": "MLB Trade Rumors",
       "kind": "이적시장 보도",
-      "title": "MLBTR Live Chat",
+      "title": "MLBTR Chat Transcript",
       "url": "https://www.mlbtraderumors.com/2026/12/mlbtr-live-chat-930.html",
-      "date": "2026-12-13T18:30:34+00:00"
+      "date": "2026-12-13T20:39:34+00:00"
     },
     {
       "league": "MLB",
@@ -130,10 +130,10 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "유스연합",
+      "publisher": "얼리어답터뉴스",
       "kind": "언론 보도 모음",
-      "title": "KBO, 야구심판 5년마다 보수교육…내년부터 재교육 의무화 - 유스연합",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yU1pzN1UyVm5mMWFQQ0t0cU56VllGRVI0ZDRSWGNfN1JPUF9kVUIzQXgwUGpVN3p4RzROV01qNjhIbWNfbFY4aTV0NjhESHdlWTY4?oc=5",
+      "title": "KBO, 야구심판 5년마다 보수교육…내년부터 재교육 의무화 - 얼리어답터뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA0X3RzbkxjdDRHYzNkbjZzQm5BZUg5aS1hQW1TbFFrNGhnZXpsX3VpRkdLRVNTdFk3SXpDc1RkUlZReTVyelZueExn?oc=5",
       "date": "2026-12-13T01:50:50+00:00"
     },
     {
@@ -499,6 +499,15 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "머니투데이",
+      "kind": "언론 보도 모음",
+      "title": "'1277만 관중' 역대급 KBO 인기, 중계사도 대박 났다! 티빙 경기당 이용자 42%↑·시청시간 50% 폭증 - 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tSFI0NWlqNk1yeFQyZ1lqZXJRS2dMZDdneE9LOGt6S2hYSjRLQUFSSU1qdnA4Y1VRVWNPdmo4eHdHXzVJV3ozN1QwRWx3c0NZSV9GT0pDb2VrZHNScmVIWnRBOWNPZXRjNVHSAW9BVV95cUxOTlNnQlRLMnJsUjlydUpoRHdaWkwwcjllUU9tUmQ0Y3diUS02LTRWTHkyUXhTdjhBOU5PVzZSRW9oaHpBdHVWTG9jWjNTRXlSNVg5SnRZNHZZNnY3YUNwVndjSk1ia1B2dzFNZ3RQRzA?oc=5",
+      "date": "2026-12-09T08:01:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "지디넷코리아",
       "kind": "언론 보도 모음",
       "title": "티빙 \"KBO 중계 이용자 2년 새 42% 증가\" - 지디넷코리아",
@@ -526,15 +535,6 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "연합뉴스",
-      "kind": "언론 보도 모음",
-      "title": "'제구 꼬리표' 뗀 곽빈 \"안우진 보고 야구…내년 건강한 경쟁\" - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TbElXU002WEVtdnJwVnNlalIyOXQ5aGMyTnpEa0htS1VNa0VmUDdpcnJrSWN1VU1RcTRPZEx6TlNDbDZoUmR3SnQ1blZPTXQweGtGZHJGMEh3OEXSAWBBVV95cUxNa1Y2SDVCNVVGbGdkRVFCaW55YlVLYlJwWjRQaWoyNFhHYXZHNFI0V2ZSX1dPNmx1VHBTR2Fwakppb3RhSEUtYndvWXMwSTV0T3B1NkJkWDFsVEZBLWV5SUc?oc=5",
-      "date": "2026-12-09T00:53:07+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "Chosunbiz",
       "kind": "언론 보도 모음",
       "title": "동아오츠카, KBO 골든글러브 시상식서 유소년 야구 꿈나무 지원 - Chosunbiz",
@@ -544,29 +544,29 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "연합뉴스",
-      "kind": "언론 보도 모음",
-      "title": "황금장갑의 주인공은…프로야구 골든글러브 시상식 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XSGF6VHhLbjRZeW1yMFh5VXN5d1E3S2I5dU92N093UVlYZWF0S1Rvd1V4a1lXQ0hCelRHRWtqUzFaRnkydndSeTZWNWhTRHpXSGk4bkk2R3dWQWM?oc=5",
-      "date": "2026-12-09T00:03:33+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "매일일보",
-      "kind": "언론 보도 모음",
-      "title": "프로야구 골든글러브… '97%' 김도영·눈물의 구자욱으로 빛났다 - 매일일보",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ocE5JdDA5SGh5NVJvaGRNR2RMN1NjZVo3T1RNcGp3QWc0VHg0M2RxZHhNYnB4QkhQZXc3S25iWU1heVdjc3ltMkctM2o2bmRQXzNhTXIyOEllYTZoU3owZmxMalQ?oc=5",
-      "date": "2026-12-08T23:19:06+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "한겨레",
       "kind": "언론 보도 모음",
       "title": "프로야구 삼성, 12년 만의 우승에도 골든글러브는 ‘빈손’ - 한겨레",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGQ0lzcEYyYnNnSlE1QnVhOENtZFZuVnVXeW9Va3EzN3JUMG9CZnBub0s4MlRwUklldm5DSUVGdWdoRDF5Y0wtVFZGYm84ZFBPbkcxbHNxZjZoLXkzVkFITW1zU005NWs?oc=5",
       "date": "2026-12-08T09:54:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "남도일보",
+      "kind": "언론 보도 모음",
+      "title": "유소년부터 대학까지…KBO 아마야구 축제 성료 - 남도일보",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aQ2lBMGFwSkNYdGhkWUhJdWM0bUc1aWFteldUaXlHNlVvY0tnbzNlN2ZIcWtiVUxKbVZXNDM4em80LWNvWFA1UHJmOWI3T0o2VVVvYzVUT29PTVlidFJoUTI2WGFUQnprZ0drYdIBcEFVX3lxTE42d3NBekd4OHdGOEptUFNaNHFteGs1VHVKcl9WbGVTTkU3M2NOZ2hfbXRzZ2RfNF9lRkFaTWpfTlNKek5NVEdJN1FsSFdRSlo2cnl6bFJ0WDNJTzNTZk94VFMyaVh2UDFUdVlJS2tUNmQ?oc=5",
+      "date": "2026-12-08T08:00:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "뉴스N연합",
+      "kind": "언론 보도 모음",
+      "title": "300억 원 시대 맞은 KBO리그…프로야구 선수 몸값의 새로운 기준 - 뉴스N연합",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vdzVtMjBYYTlLa3QtTjYtWTJiMHR3UGJac3FtclpwWEFRcVpUd19FUktJSlg4V2NFNXJZZVdTWWx0Y2M1NXlLS0VHOWhRanM?oc=5",
+      "date": "2026-12-07T17:13:35+00:00"
     },
     {
       "league": "MLB",
