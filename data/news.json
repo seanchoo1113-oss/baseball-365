@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-13T13:48:07.305159+00:00",
+  "updated": "2026-12-13T15:29:57.026839+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Rockies, Adam Kloffenstein Agree To Minor League Deal",
+      "url": "https://www.mlbtraderumors.com/2026/12/rockies-adam-kloffenstein-agree-to-minor-league-deal.html",
+      "date": "2026-12-13T14:40:06+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "MLB helps make 'Winter Wishes' come true for Boys & Girls Club",
+      "url": "https://www.mlb.com/news/mlb-together-gives-holiday-gifts-at-boys-girls-club-2026",
+      "date": "2026-12-13T14:38:40+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "The Opener: Luxury Tax, Athletics, Angels",
+      "url": "https://www.mlbtraderumors.com/2026/12/the-opener-luxury-tax-athletics-angels.html",
+      "date": "2026-12-13T13:54:38+00:00"
+    },
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
@@ -58,10 +85,10 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "유스연합",
+      "publisher": "패트론타임스",
       "kind": "언론 보도 모음",
-      "title": "KBO, 야구심판 5년마다 보수교육…내년부터 재교육 의무화 - 유스연합",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yU1pzN1UyVm5mMWFQQ0t0cU56VllGRVI0ZDRSWGNfN1JPUF9kVUIzQXgwUGpVN3p4RzROV01qNjhIbWNfbFY4aTV0NjhESHdlWTY4?oc=5",
+      "title": "KBO, 야구심판 5년마다 보수교육…내년부터 재교육 의무화 - 패트론타임스",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5sdlhsblE0bmE1R3lPOG5aeW1CRWVWZVZveW5XT1Z1WXM3aWR0aV9CbnROM3R3aU9kRXo0N2p2bnFNOEI2ajJTT3dZZFBsVkNkNnZN?oc=5",
       "date": "2026-12-13T01:50:50+00:00"
     },
     {
@@ -207,33 +234,6 @@
       "title": "Jon Daniels Withdraws From Angels’ Front Office Search",
       "url": "https://www.mlbtraderumors.com/2026/12/jon-daniels-withdraws-from-angels-front-office-search.html",
       "date": "2026-12-12T03:09:21+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "KBO League’s Kia Tigers Re-Sign James Naile, Adam Oller, Harold Castro",
-      "url": "https://www.mlbtraderumors.com/2026/12/kbo-leagues-kia-tigers-re-sign-james-naile-adam-oller-harold-castro.html",
-      "date": "2026-12-12T01:57:54+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Pirates Acquire Zac Leigh From Cubs For Javier Rivas",
-      "url": "https://www.mlbtraderumors.com/2026/12/pirates-acquire-zac-leigh-from-cubs-for-javier-rivas.html",
-      "date": "2026-12-12T01:01:48+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Why Maroth's 21-loss season might never be matched",
-      "url": "https://www.mlb.com/news/mike-maroth-baseball-last-20-game-loser",
-      "date": "2026-12-11T22:40:52+00:00"
     },
     {
       "league": "MLB",
