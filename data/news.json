@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-14T19:45:53.046932+00:00",
+  "updated": "2026-12-14T21:26:26.676017+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Trade Rumors Front Office Subscriber Chat, Today 3pm CT",
+      "url": "https://www.mlbtraderumors.com/2026/12/trade-rumors-front-office-subscriber-chat-today-3pm-ct-32.html",
+      "date": "2026-12-14T20:00:56+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Hot salsa! Let's revisit Carpenter's epic performance at Wrigley",
+      "url": "https://www.mlb.com/news/matt-carpenter-salsa-hot-streak-cardinals",
+      "date": "2026-12-14T19:35:28+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -65,15 +83,6 @@
       "date": "2026-12-14T14:42:40+00:00"
     },
     {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "한겨레",
-      "kind": "언론 보도 모음",
-      "title": "김도영, 이정후·류현진 제쳤다…올해를 빛낸 야구 선수 ‘1위’ - 한겨레",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9YYTR3ajBFSmdPaXFYVlk0WkVDLWd6LTVzdi1mbFF5TzR5Q2tjOTkzdloyb3l4LWJqUWlpTE5OTnBsOGRaaWp6bVVqQjlmZXBGYlR4SGtDcU1FQW0weDZveEM1WC1BNWs?oc=5",
-      "date": "2026-12-14T05:58:00+00:00"
-    },
-    {
       "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
@@ -117,6 +126,15 @@
       "title": "Giants Acquire International Bonus Money From Yankees",
       "url": "https://www.mlbtraderumors.com/2026/12/giants-acquire-international-bonus-money-from-yankees.html",
       "date": "2026-12-14T02:36:08+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "연합뉴스",
+      "kind": "언론 보도 모음",
+      "title": "프로야구 kt, 내야수 김상수와 '2＋1년 최대 18억원' FA 계약 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53N2g0THhxR1ZOU2tRamt2QVJCVmFzVnRHUG5qUzFEOFA1V0VXaEMxN2xXSVhjN25jak5TU2k5emlfNWFkNERGWEcwODZESHZkTE5fQmk0UmNBY2_SAWBBVV95cUxNcHVKSFlDY1JoaUhSUFJ5dENfUTU5cmtZNE1BMVlmYUVEUjJNWEVpQnV3MGw5SlJzclY5NnZZMVE0aTFwVzJib1F2LVQzTmhqNllaOU5FbmxHaEVhOHhtZHY?oc=5",
+      "date": "2026-12-14T01:20:41+00:00"
     },
     {
       "league": "MLB",
@@ -236,15 +254,6 @@
       "date": "2026-12-13T14:38:40+00:00"
     },
     {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "The Opener: Luxury Tax, Athletics, Angels",
-      "url": "https://www.mlbtraderumors.com/2026/12/the-opener-luxury-tax-athletics-angels.html",
-      "date": "2026-12-13T13:54:38+00:00"
-    },
-    {
       "league": "KBO",
       "source": "Google 뉴스 검색",
       "publisher": "뉴스핌",
@@ -252,6 +261,15 @@
       "title": "[프로야구] 김도영, 연봉 8억원 도장…이정후 넘어 KBO 6년차 최고액 - 뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5XMnFBdGVWdzNLQjNhTUFzWU1iM3ppdWFuanBQVHhaN1FETnNqS0o2Yjg4MElRdUhhYXd1RTc2MEN5aWE3QjQtYXpnQjliTzljN2phRGRwall5RTV1?oc=5",
       "date": "2026-12-13T05:55:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "연합뉴스",
+      "kind": "언론 보도 모음",
+      "title": "KIA 김도영, 연봉 8억원 계약…이정후 넘어 6년 차 최고액 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GMFNPRzZQckFOdHpGZHFKdlhIVFhqQXZBWkNfLUNVanhmQTBKbU1DeURZcVpJVVpKRmtDUTl4bV9xdEVPWVBaTVVQQ1g0bGI0U3RDYlZKNzF0d1XSAWBBVV95cUxPWmRFWWtJbS14d3o5WExOQmpzTTMtR3h4TlBBR29acGtwdVVILWExVW9mT3ltRUVicHg2UDkxTmZfejcxbHBQc0lKSnJwVnBhZWFGUlBNU0dneDZjUm5MUGg?oc=5",
+      "date": "2026-12-13T05:35:24+00:00"
     },
     {
       "league": "MLB",
@@ -265,10 +283,10 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "유스연합",
+      "publisher": "얼리어답터뉴스",
       "kind": "언론 보도 모음",
-      "title": "KBO, 야구심판 5년마다 보수교육…내년부터 재교육 의무화 - 유스연합",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yU1pzN1UyVm5mMWFQQ0t0cU56VllGRVI0ZDRSWGNfN1JPUF9kVUIzQXgwUGpVN3p4RzROV01qNjhIbWNfbFY4aTV0NjhESHdlWTY4?oc=5",
+      "title": "KBO, 야구심판 5년마다 보수교육…내년부터 재교육 의무화 - 얼리어답터뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA0X3RzbkxjdDRHYzNkbjZzQm5BZUg5aS1hQW1TbFFrNGhnZXpsX3VpRkdLRVNTdFk3SXpDc1RkUlZReTVyelZueExn?oc=5",
       "date": "2026-12-13T01:50:50+00:00"
     },
     {
@@ -279,6 +297,24 @@
       "title": "In a David vs. Goliath matchup, they turned to the greatest trick play ever executed",
       "url": "https://www.mlb.com/news/the-greatest-trick-play-in-baseball-history",
       "date": "2026-12-13T01:30:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "How a gamble on Junior gave Seattle a franchise icon",
+      "url": "https://www.mlb.com/news/ken-griffey-jr-mike-harkey-mariners-choice-1987-draft",
+      "date": "2026-12-13T00:20:26+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "How I missed White Sox perfection -- twice",
+      "url": "https://www.mlb.com/news/scott-merkin-missed-mark-buehrle-philip-humber-perfect-games",
+      "date": "2026-12-12T23:58:37+00:00"
     },
     {
       "league": "MLB",
@@ -321,15 +357,6 @@
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
-      "title": "A multiyear deal for a 47-year-old?!",
-      "url": "https://www.mlb.com/news/julio-franco-signs-with-mets",
-      "date": "2026-12-12T05:00:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
       "title": "Inbox: Which prospects could climb onto the Top 100 list?",
       "url": "https://www.mlb.com/news/pipeline-inbox-prospects-nearing-the-top-100-best-milb-rule-5-picks",
       "date": "2026-12-11T21:02:00+00:00"
@@ -351,15 +378,6 @@
       "title": "Why Jon Lester is a deserving Hall of Fame candidate",
       "url": "https://www.mlb.com/news/why-jon-lester-should-make-the-hall-of-fame",
       "date": "2026-12-11T20:15:50+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Leo Cardenas, 5-time All-Star and Reds Hall of Famer, dies at 87",
-      "url": "https://www.mlb.com/news/leo-cardenas-reds-hall-of-famer-dies",
-      "date": "2026-12-11T18:17:23+00:00"
     },
     {
       "league": "MLB",
@@ -409,24 +427,6 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "뉴시스",
-      "kind": "언론 보도 모음",
-      "title": "허구연 KBO 총재, 일본 도쿄돔 찾아 故 장훈 추도식 참석 - 뉴시스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zRGJqRTk1bzhMM1FTcUYwWDZhTHpVQ2FmR29kU3U0Q1JIS3VuTmRma0swMHZHMFl0VUlnSzc5cFhRUnlldm5KY2Ixc041MWRqN21YUnVnZUxQNFRMVEtJStIBeEFVX3lxTE4yVmV3a1gxVWx3RmlNS3ZxZ1Z5OTAydDdiWDY4RllvcDVtazJOYk9KLTFBYzBva1gzbzh4U1pQTlVKN1BEMWFJMGFkTjFtekxUQlhsM05nNFJRUjhGMmF4cnM5MHM2MkxLNnVMbm04SVpMNjlBLVViTA?oc=5",
-      "date": "2026-12-11T05:44:11+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "조선일보",
-      "kind": "언론 보도 모음",
-      "title": "KBO, KBSA-명지전문대학과 함께 심판 양성과정 보수교육 과정 모집 - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTHlGSkZkQUQxZGdsUE05eHJrSWhHVS1uaFpsWE1TZjlOSzJmUk90UVB6STVsRzJhYUVMMmNORXJYcXVrYjlpRElrMGVJeFNvMk5UR3ZFUFdia3k4aFdDZFF3Q01pSjVHbVdZbXlISzdsdkhNWXFhRzFvNUJzN3FhWmdVUQ?oc=5",
-      "date": "2026-12-11T02:45:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "세계일보",
       "kind": "언론 보도 모음",
       "title": "KBO, 야구 심판 5년마다 보수교육 의무화…게임 라이선스 사업 입찰도 - 세계일보",
@@ -449,6 +449,15 @@
       "kind": "언론 보도 모음",
       "title": "'1200만 관중 시대' KBO 야구게임 사업권 주인은? KBO, 2027~2029년 게임 라이선스 사업 대행사 공개 모집 - 머니투데이",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BNkFKS3d2bUJONC1iZGV5aVh0WDA5UW12SUd0LVpnSTB1Mk51a0lwblBWbmtFOWFJQ2NBb3RzUzdfdmJBN19OeEhCanRaWm1MbWtfSHd5NTloX0U5TzAwX1ZfaUlaNHFUNnfSAW9BVV95cUxOUGY4TU5oamtwU0FLdEIyWmpFMDVVNWViOFNJMGdOZ0Y1MTBNRlJKcFVmWkRXeDZEMlRlZmZfb0tic1BtckdpLVpobjRkUXB1bmw5X1owNHlJcXBkWldDclRqeUE5SWZLeGVmVXlfUk0?oc=5",
+      "date": "2026-12-11T02:20:43+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "스타뉴스",
+      "kind": "언론 보도 모음",
+      "title": "'1200만 관중 시대' KBO 야구게임 사업권 주인은? KBO, 2027~2029년 게임 라이선스 사업 대행사 공개 모집 - 스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCWGNUeXZZSTFYY2dNbnNteHQ0SkRfMDlYcU5tY2dZdW1QenlyZ0U2dU1xVm1MUE90MGlZRGNyQXdfYmpVYk9CUUx3eVV1SExHdkxhVUMxZG5mbDdKZTAwQ2V3WXJ6TURMTUc0SEhEU0VmcTltaEE?oc=5",
       "date": "2026-12-11T02:20:43+00:00"
     },
     {
@@ -481,29 +490,20 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "연합뉴스",
+      "kind": "언론 보도 모음",
+      "title": "KBO 이사회, 박근찬 사무총장 연임 의결 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BbDRDWm1vOWNkYUFoaHBWNVdzVTRyNk40dDVTVlRjSUZzUGtnb2xRdncwdXQ2SDYzbDZmVVZEOVdab1FoMTJwZ0x6Y2lMNTZEVVl6NjVTU2ZpWGPSAWBBVV95cUxPSkNzakdfeUtheHJOaTBDSkU4dG9tU2xyX3VrT2dwRDVwTlIwV1hFSzZlNkc4NmVIcEhONkVVMnlfWFhYTVNMbGozWHJjOXJ6OWJpYTk0bWlib2lBUGdkcmk?oc=5",
+      "date": "2026-12-10T06:06:24+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "조선일보",
       "kind": "언론 보도 모음",
       "title": "'연봉 3배 껑충'→KBO 1위 우뚝…왕옌청 성공기에 대만 열광, \"또 다른 해외 진출 길 열었다\" - 조선일보",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTk1QRzJ5cGhMaHlZdXBRQlhKaGtobm51VDU5VDE2Qy1lcFk4bDQ3T1IyYVJ6YTMyYXNoM1JpUGpabXhQU3FteVkwZ3NvYlJBTE52cFdVOC14WEotMEg5dGcwTU1xaHRnRUllTzRwZGRYYXMxbU9yd3NvYkY1dWE2bS01bw?oc=5",
       "date": "2026-12-10T03:26:31+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "스포츠조선",
-      "kind": "언론 보도 모음",
-      "title": "美매체, 한미일 각기 다른 야구문화 조명…KBO리그 'K팝식 응원+ABS' 문화 현상→'투수 질적 공백 너무 커' 지적 - 스포츠조선",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB5MW1iclNSN1h3RUlCclp0TFBGbVdtaHZyUHRoYmhpM2Q1OUVTQm1hUXQ0bmJLU1VpVnlUbzFUampKZXdrcmlFNVBfblhxb2RHRW5uSzBDdXp5MEhqbXI4cWNPLVNiMEhNTFRmSmRUQ25xaW5SYXJibmc5OTRmZw?oc=5",
-      "date": "2026-12-10T00:38:52+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "머니투데이",
-      "kind": "언론 보도 모음",
-      "title": "'1277만 관중' 역대급 KBO 인기, 중계사도 대박 났다! 티빙 경기당 이용자 42%↑·시청시간 50% 폭증 - 머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tSFI0NWlqNk1yeFQyZ1lqZXJRS2dMZDdneE9LOGt6S2hYSjRLQUFSSU1qdnA4Y1VRVWNPdmo4eHdHXzVJV3ozN1QwRWx3c0NZSV9GT0pDb2VrZHNScmVIWnRBOWNPZXRjNVHSAW9BVV95cUxOTlNnQlRLMnJsUjlydUpoRHdaWkwwcjllUU9tUmQ0Y3diUS02LTRWTHkyUXhTdjhBOU5PVzZSRW9oaHpBdHVWTG9jWjNTRXlSNVg5SnRZNHZZNnY3YUNwVndjSk1ia1B2dzFNZ3RQRzA?oc=5",
-      "date": "2026-12-09T08:01:00+00:00"
     },
     {
       "league": "KBO",
@@ -562,11 +562,20 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "남도일보",
+      "publisher": "매일일보",
       "kind": "언론 보도 모음",
-      "title": "유소년부터 대학까지…KBO 아마야구 축제 성료 - 남도일보",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aQ2lBMGFwSkNYdGhkWUhJdWM0bUc1aWFteldUaXlHNlVvY0tnbzNlN2ZIcWtiVUxKbVZXNDM4em80LWNvWFA1UHJmOWI3T0o2VVVvYzVUT29PTVlidFJoUTI2WGFUQnprZ0drYdIBcEFVX3lxTE42d3NBekd4OHdGOEptUFNaNHFteGs1VHVKcl9WbGVTTkU3M2NOZ2hfbXRzZ2RfNF9lRkFaTWpfTlNKek5NVEdJN1FsSFdRSlo2cnl6bFJ0WDNJTzNTZk94VFMyaVh2UDFUdVlJS2tUNmQ?oc=5",
-      "date": "2026-12-08T08:00:00+00:00"
+      "title": "프로야구 골든글러브… '97%' 김도영·눈물의 구자욱으로 빛났다 - 매일일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ocE5JdDA5SGh5NVJvaGRNR2RMN1NjZVo3T1RNcGp3QWc0VHg0M2RxZHhNYnB4QkhQZXc3S25iWU1heVdjc3ltMkctM2o2bmRQXzNhTXIyOEllYTZoU3owZmxMalQ?oc=5",
+      "date": "2026-12-08T23:19:06+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "뉴스핌",
+      "kind": "언론 보도 모음",
+      "title": "[프로야구] 우승팀 삼성 '빈손'…3루수 김도영·유격수 박성한·포수 허인서 등 GG 수상 - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9SSE9lQlREQ0N5V09VSFQ4OFNMZEI2SXgtWW9oR0FRRFktZ3NZaGt3QmVjQXQ3QVA3aUFNOUk0MGxWR0lqa1c3aXQ3aExkMG1IUy1BLUJQRHEzMkZx?oc=5",
+      "date": "2026-12-08T10:27:00+00:00"
     },
     {
       "league": "MLB",
@@ -575,15 +584,6 @@
       "kind": "공식 매체",
       "title": "Play Daily Walkoff: Trivia about your favorite team, 7 days a week",
       "url": "https://www.mlb.com/news/daily-walkoff-trivia-about-your-favorite-team",
-      "date": "2026-12-02T05:30:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Australian Baseball League now available on MLB.TV",
-      "url": "https://www.mlb.com/news/australian-baseball-league-on-mlb-tv-for-2026-27-season",
       "date": "2026-12-02T05:30:00+00:00"
     }
   ],
