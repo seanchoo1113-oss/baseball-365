@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-13T23:20:33.964019+00:00",
+  "updated": "2026-12-14T02:06:58.609745+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Royals Sign Austin Slater To Minors Contract",
+      "url": "https://www.mlbtraderumors.com/2026/12/royals-sign-austin-slater-to-minors-contract.html",
+      "date": "2026-12-14T00:38:05+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Braves Sign Jose Leclerc, Luke Williams To Minor League Deals",
+      "url": "https://www.mlbtraderumors.com/2026/12/braves-sign-jose-leclerc-luke-williams-to-minor-league-deals.html",
+      "date": "2026-12-13T23:47:53+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -216,24 +234,6 @@
       "title": "These players hit multiple home runs in three straight games",
       "url": "https://www.mlb.com/news/players-to-hit-multiple-home-runs-in-three-straight-mlb-games",
       "date": "2026-12-12T21:39:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "NPB’s Yokohama BayStars Sign Carlos Hernandez",
-      "url": "https://www.mlbtraderumors.com/2026/12/npbs-yokohama-baystars-sign-carlos-hernandez.html",
-      "date": "2026-12-12T21:10:53+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Angels Considering Josh Barfield, Matt Forman In Front Office Search",
-      "url": "https://www.mlbtraderumors.com/2026/12/angels-considering-josh-barfield-matt-forman-in-front-office-search.html",
-      "date": "2026-12-12T20:12:24+00:00"
     },
     {
       "league": "MLB",
@@ -587,5 +587,10 @@
       "date": "2026-12-02T05:30:00+00:00"
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "source": "Google 뉴스 검색",
+      "message": "HTTP Error 429: Too Many Requests"
+    }
+  ]
 }
