@@ -1,6 +1,42 @@
 {
-  "updated": "2026-12-14T03:59:16.401147+00:00",
+  "updated": "2026-12-14T06:15:06.785643+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "The best baseball players born on Dec. 14",
+      "url": "https://www.mlb.com/news/baseball-birthdays-for-december-14",
+      "date": "2026-12-14T05:05:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Red Sox Sign Alexis Diaz To Minor League Contract",
+      "url": "https://www.mlbtraderumors.com/2026/12/red-sox-sign-alexis-diaz-to-minor-league-contract.html",
+      "date": "2026-12-14T04:59:05+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Braves To Hire Ramón Vázquez As Minor League Coach",
+      "url": "https://www.mlbtraderumors.com/2026/12/braves-to-hire-ramon-vazquez-as-minor-league-coach.html",
+      "date": "2026-12-14T04:20:36+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "The knuckleballer who helped make Billy Crystal's '61*' a cinematic masterpiece",
+      "url": "https://www.mlb.com/news/tom-candiotti-and-his-knuckleball-in-billy-crystal-movie-61",
+      "date": "2026-12-14T03:51:39+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -30,6 +66,42 @@
     },
     {
       "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "10 moments that defined Biggio's career",
+      "url": "https://www.mlb.com/news/craig-biggio-s-top-moments",
+      "date": "2026-12-13T22:40:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Remembering the Dodgers' famous '4+1' game",
+      "url": "https://www.mlb.com/news/dodgers-four-straight-homers-walk-off-win-in-2006",
+      "date": "2026-12-13T22:38:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Gooden flourishes in All-Star Game -- at 19 years old",
+      "url": "https://www.mlb.com/news/dwight-gooden-strikes-out-the-side-at-1984-all-star-game",
+      "date": "2026-12-13T22:38:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "A look back at MLB Expansion Draft history",
+      "url": "https://www.mlb.com/news/mlb-expansion-draft-history",
+      "date": "2026-12-13T22:36:00+00:00"
+    },
+    {
+      "league": "MLB",
       "source": "MLB Trade Rumors",
       "publisher": "MLB Trade Rumors",
       "kind": "이적시장 보도",
@@ -54,15 +126,6 @@
       "title": "MLBTR Chat Transcript",
       "url": "https://www.mlbtraderumors.com/2026/12/mlbtr-live-chat-930.html",
       "date": "2026-12-13T20:39:34+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Red Sox Sign Alexis Diaz To Minor League Contract",
-      "url": "https://www.mlbtraderumors.com/2026/12/red-sox-sign-alexis-diaz-to-minor-league-contract.html",
-      "date": "2026-12-13T17:59:05+00:00"
     },
     {
       "league": "MLB",
@@ -132,15 +195,6 @@
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
-      "title": "The best baseball players born on Dec. 13",
-      "url": "https://www.mlb.com/news/baseball-birthdays-for-december-13",
-      "date": "2026-12-13T05:05:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
       "title": "Hall of Famer Fergie Jenkins' top 10 moments",
       "url": "https://www.mlb.com/news/fergie-jenkins-best-moments",
       "date": "2026-12-13T05:00:00+00:00"
@@ -175,10 +229,10 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "유스연합",
+      "publisher": "얼리어답터뉴스",
       "kind": "언론 보도 모음",
-      "title": "KBO, 야구심판 5년마다 보수교육…내년부터 재교육 의무화 - 유스연합",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yU1pzN1UyVm5mMWFQQ0t0cU56VllGRVI0ZDRSWGNfN1JPUF9kVUIzQXgwUGpVN3p4RzROV01qNjhIbWNfbFY4aTV0NjhESHdlWTY4?oc=5",
+      "title": "KBO, 야구심판 5년마다 보수교육…내년부터 재교육 의무화 - 얼리어답터뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA0X3RzbkxjdDRHYzNkbjZzQm5BZUg5aS1hQW1TbFFrNGhnZXpsX3VpRkdLRVNTdFk3SXpDc1RkUlZReTVyelZueExn?oc=5",
       "date": "2026-12-13T01:50:50+00:00"
     },
     {
@@ -198,15 +252,6 @@
       "title": "Angels Sign Ryan Burr To Minor League Contract",
       "url": "https://www.mlbtraderumors.com/2026/12/angels-sign-ryan-burr-to-minor-league-contract.html",
       "date": "2026-12-13T00:54:57+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Tigers Agree To Minor League Deals With Dylan Moore, Joey Estes",
-      "url": "https://www.mlbtraderumors.com/2026/12/tigers-agree-to-minor-league-deals-with-dylan-moore-joey-estes.html",
-      "date": "2026-12-12T23:26:29+00:00"
     },
     {
       "league": "MLB",
@@ -285,24 +330,6 @@
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
-      "title": "Twins add to coaching staff, bolster Minor League depth",
-      "url": "https://www.mlb.com/news/twins-offseason-notes-coaching-staff-minor-league-signings",
-      "date": "2026-12-11T19:15:25+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Big Mo prefaced Papi when he capped monster rally with walk-off slam",
-      "url": "https://www.mlb.com/news/mo-vaughn-hits-walk-off-grand-slam-in-red-sox-1998-home-opener",
-      "date": "2026-12-11T18:33:35+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
       "title": "Leo Cardenas, 5-time All-Star and Reds Hall of Famer, dies at 87",
       "url": "https://www.mlb.com/news/leo-cardenas-reds-hall-of-famer-dies",
       "date": "2026-12-11T18:17:23+00:00"
@@ -315,33 +342,6 @@
       "title": "Exploring the ripple effects of blockbuster that brought Miggy to Detroit",
       "url": "https://www.mlb.com/news/miguel-cabrera-trade-lasting-impact-tigers-mlb",
       "date": "2026-12-11T18:15:48+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "When Rays needed Game 163 to clinch playoff spot",
-      "url": "https://www.mlb.com/news/rays-played-game-163-in-2013-to-advance-to-playoffs",
-      "date": "2026-12-11T16:08:05+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Remembering Asdrúbal Cabrera's bat flip -- and season-defining home run",
-      "url": "https://www.mlb.com/news/asdrubal-cabrera-hits-walk-off-home-run-with-iconic-bat-flip",
-      "date": "2026-12-11T15:58:54+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Wood is remembered for his 20-K game. But his final MLB strikeout was unforgettable",
-      "url": "https://www.mlb.com/news/kerry-wood-final-mlb-strikeout-on-may-18-2012",
-      "date": "2026-12-11T15:35:54+00:00"
     },
     {
       "league": "MLB",
@@ -441,15 +441,6 @@
       "title": "'미친' 야구 인기 속, 피어오르는 10구단→12구단...안그래도 수준 떨어진다는데 말입니다 - 조선일보",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOc2hqUXBvbWtqdVJpZmpYdC1hS21sTUctT0p6b1AxV0JvTzRwSkkxbDZMUDhtNEVBZlRhc1hWOWZfUXp5RU5JblprYjVtVGNNR25LZGVrVjBPMENoaFh3YWRsMXdrYXllelUyWXR6OVZzRWQzaHlYdDBHTmwyYzc3b09Naw?oc=5",
       "date": "2026-12-10T23:01:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "MLB, MLBPA hold first post-lockout bargaining session",
-      "url": "https://www.mlb.com/news/mlb-mlbpa-meet-for-bargaining-session-dec-10-2026",
-      "date": "2026-12-10T21:35:46+00:00"
     },
     {
       "league": "KBO",
@@ -573,6 +564,15 @@
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
+      "title": "Play Daily Walkoff: Trivia about your favorite team, 7 days a week",
+      "url": "https://www.mlb.com/news/daily-walkoff-trivia-about-your-favorite-team",
+      "date": "2026-12-02T05:30:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
       "title": "Australian Baseball League now available on MLB.TV",
       "url": "https://www.mlb.com/news/australian-baseball-league-on-mlb-tv-for-2026-27-season",
       "date": "2026-12-02T05:30:00+00:00"
@@ -582,9 +582,9 @@
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
-      "title": "Play Daily Walkoff: Trivia about your favorite team, 7 days a week",
-      "url": "https://www.mlb.com/news/daily-walkoff-trivia-about-your-favorite-team",
-      "date": "2026-12-02T05:30:00+00:00"
+      "title": "The best first baseman in every team's history",
+      "url": "https://www.mlb.com/news/best-all-time-first-baseman-every-mlb-team",
+      "date": "2026-11-23T19:15:00+00:00"
     }
   ],
   "errors": []
