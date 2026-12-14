@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T12:08:37.227141+00:00",
+  "updated": "2026-12-14T14:15:46.768306+00:00",
   "items": [
     {
       "league": "MLB",
@@ -364,6 +364,15 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "데일리안",
+      "kind": "언론 보도 모음",
+      "title": "허구연 KBO 총재, 일본 도쿄 방문해 재일동포 야구 영웅 고 장훈 추모 - 데일리안",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPWk5PdUstSjVHZlVUTmJpVTMxUF9DYWhIZGY3dF9aNkxrR0taSlFfZDM4czFVWEhLQVM3YmtveVlnTVZtX3lkMkJNaWZMUldpMm9qNzM4dkFPVVVLV2lWR01VckdqR3NxYjVxMnh4RGh2c3Jkc1dGVWFFVHdrajNNa3hnbUNyZ2FQQktzZ1ZKbVA0enhnTEV0WGtSc1QzMEpwb3VjRFRUZzBIQ3IybmdqeDFkOTdUSEwtUWwyVGlyTVBIbWpSdi1wZTdsVTBjUnN4NWFVTTBqOE9rWkdRQ3hwb01fS0daRFd4czNaVHhoS2N1YmFNeWlHUQ?oc=5",
+      "date": "2026-12-11T07:25:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "SBS 뉴스",
       "kind": "언론 보도 모음",
       "title": "허구연 KBO 총재, 재일동포 야구인 장훈 씨 추도식 참석 - SBS 뉴스",
@@ -382,11 +391,11 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "뉴스1",
+      "publisher": "뉴시스",
       "kind": "언론 보도 모음",
-      "title": "허구연 KBO 총재, 일본 방문해 故 장훈 추도식 참석 - 뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuZXlnWTJ0TC0zMmpmMTFBZVg2Y0JZWS0yNlR1dXNkdm16eXFHazZOUkVsYTNIbHRJbGdFcHhBNmpJTzZSOUxuZm45enlkbVI0NDQ1THJkR0JIcTMwUUE?oc=5",
-      "date": "2026-12-11T05:25:46+00:00"
+      "title": "허구연 KBO 총재, 일본 도쿄돔 찾아 故 장훈 추도식 참석 - 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zRGJqRTk1bzhMM1FTcUYwWDZhTHpVQ2FmR29kU3U0Q1JIS3VuTmRma0swMHZHMFl0VUlnSzc5cFhRUnlldm5KY2Ixc041MWRqN21YUnVnZUxQNFRMVEtJStIBeEFVX3lxTE4yVmV3a1gxVWx3RmlNS3ZxZ1Z5OTAydDdiWDY4RllvcDVtazJOYk9KLTFBYzBva1gzbzh4U1pQTlVKN1BEMWFJMGFkTjFtekxUQlhsM05nNFJRUjhGMmF4cnM5MHM2MkxLNnVMbm04SVpMNjlBLVViTA?oc=5",
+      "date": "2026-12-11T05:44:11+00:00"
     },
     {
       "league": "KBO",
@@ -396,15 +405,6 @@
       "title": "KBO, KBSA-명지전문대학과 함께 심판 양성과정 보수교육 과정 모집 - 조선일보",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTHlGSkZkQUQxZGdsUE05eHJrSWhHVS1uaFpsWE1TZjlOSzJmUk90UVB6STVsRzJhYUVMMmNORXJYcXVrYjlpRElrMGVJeFNvMk5UR3ZFUFdia3k4aFdDZFF3Q01pSjVHbVdZbXlISzdsdkhNWXFhRzFvNUJzN3FhWmdVUQ?oc=5",
       "date": "2026-12-11T02:45:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "Chosunbiz",
-      "kind": "언론 보도 모음",
-      "title": "KBO, KBSA-명지전문대학과 함께 심판 양성과정 보수교육 과정 모집 - Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNT19kdTZaX0RuRGYyOTlRblFibzltbFBzSnN3dUQtWTdFdHhubGxiY19YS3ZET2hmWkx1Tm5TaEhKOGl6WHBlZzlaV0JoZjFaVmRHZjFRWGljME1mYnM5dkswNmtUN3YybUZKVG94eVYxQ1ExdFo3azRySWxQZFhCVFRYRVZ6bUxrS3ZQWkZwMzNSOTROQmpr0gGXAUFVX3lxTE1PX2R1NlpfRG5EZjI5OVFuUWJvOW1sUHNKc3d1RC1ZN0V0eG5sbGJjX1hLdkRPaGZaTHVOblNoSEo4aXpYcGVnOVpXQmhmMVpWZEdmMVFYaWMwTWZiczl2SzA2a1Q3djJtRkpUb3h5VjFDUTF0WjdrNHJJbFBkWEJUVFhFVnptTGtLdlBaRnAzM1I5NE5Cams?oc=5",
-      "date": "2026-12-11T02:43:00+00:00"
     },
     {
       "league": "KBO",
@@ -535,20 +535,20 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "연합뉴스",
+      "kind": "언론 보도 모음",
+      "title": "황금장갑의 주인공은…프로야구 골든글러브 시상식 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XSGF6VHhLbjRZeW1yMFh5VXN5d1E3S2I5dU92N093UVlYZWF0S1Rvd1V4a1lXQ0hCelRHRWtqUzFaRnkydndSeTZWNWhTRHpXSGk4bkk2R3dWQWM?oc=5",
+      "date": "2026-12-09T00:03:33+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "남도일보",
       "kind": "언론 보도 모음",
       "title": "유소년부터 대학까지…KBO 아마야구 축제 성료 - 남도일보",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aQ2lBMGFwSkNYdGhkWUhJdWM0bUc1aWFteldUaXlHNlVvY0tnbzNlN2ZIcWtiVUxKbVZXNDM4em80LWNvWFA1UHJmOWI3T0o2VVVvYzVUT29PTVlidFJoUTI2WGFUQnprZ0drYdIBcEFVX3lxTE42d3NBekd4OHdGOEptUFNaNHFteGs1VHVKcl9WbGVTTkU3M2NOZ2hfbXRzZ2RfNF9lRkFaTWpfTlNKek5NVEdJN1FsSFdRSlo2cnl6bFJ0WDNJTzNTZk94VFMyaVh2UDFUdVlJS2tUNmQ?oc=5",
       "date": "2026-12-08T08:00:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "스포츠동아",
-      "kind": "언론 보도 모음",
-      "title": "KIA 나성범→LG 문정빈까지…KBO 스타 8인 ‘1박 2일’에 뜬다 - 스포츠동아",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE53cUhidUxDbkc1eUVqTlE0RUlXMUN4RXpUbXdLaVh2UXpQSUxOLVk3QzNPdnhOLVIwRFFLT1k5Vkk5b1FKSl84ODlIXzljUmU2dEJIX0pRX3FwSmwxaFBzOHAtNEpLem5JTE1vdE9R?oc=5",
-      "date": "2026-12-08T05:33:00+00:00"
     },
     {
       "league": "KBO",
