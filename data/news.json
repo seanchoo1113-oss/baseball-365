@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-14T02:06:58.609745+00:00",
+  "updated": "2026-12-14T03:59:16.401147+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Giants Acquire International Bonus Money From Yankees",
+      "url": "https://www.mlbtraderumors.com/2026/12/giants-acquire-international-bonus-money-from-yankees.html",
+      "date": "2026-12-14T02:36:08+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -166,10 +175,10 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "얼리어답터뉴스",
+      "publisher": "유스연합",
       "kind": "언론 보도 모음",
-      "title": "KBO, 야구심판 5년마다 보수교육…내년부터 재교육 의무화 - 얼리어답터뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA0X3RzbkxjdDRHYzNkbjZzQm5BZUg5aS1hQW1TbFFrNGhnZXpsX3VpRkdLRVNTdFk3SXpDc1RkUlZReTVyelZueExn?oc=5",
+      "title": "KBO, 야구심판 5년마다 보수교육…내년부터 재교육 의무화 - 유스연합",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yU1pzN1UyVm5mMWFQQ0t0cU56VllGRVI0ZDRSWGNfN1JPUF9kVUIzQXgwUGpVN3p4RzROV01qNjhIbWNfbFY4aTV0NjhESHdlWTY4?oc=5",
       "date": "2026-12-13T01:50:50+00:00"
     },
     {
@@ -198,15 +207,6 @@
       "title": "Tigers Agree To Minor League Deals With Dylan Moore, Joey Estes",
       "url": "https://www.mlbtraderumors.com/2026/12/tigers-agree-to-minor-league-deals-with-dylan-moore-joey-estes.html",
       "date": "2026-12-12T23:26:29+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Mets Sign Rafael Montero To Minor League Contract",
-      "url": "https://www.mlbtraderumors.com/2026/12/mets-sign-rafael-montero-to-minor-league-contract.html",
-      "date": "2026-12-12T22:46:25+00:00"
     },
     {
       "league": "MLB",
@@ -544,20 +544,20 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "연합뉴스",
+      "kind": "언론 보도 모음",
+      "title": "황금장갑의 주인공은…프로야구 골든글러브 시상식 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XSGF6VHhLbjRZeW1yMFh5VXN5d1E3S2I5dU92N093UVlYZWF0S1Rvd1V4a1lXQ0hCelRHRWtqUzFaRnkydndSeTZWNWhTRHpXSGk4bkk2R3dWQWM?oc=5",
+      "date": "2026-12-09T00:03:33+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "남도일보",
       "kind": "언론 보도 모음",
       "title": "유소년부터 대학까지…KBO 아마야구 축제 성료 - 남도일보",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aQ2lBMGFwSkNYdGhkWUhJdWM0bUc1aWFteldUaXlHNlVvY0tnbzNlN2ZIcWtiVUxKbVZXNDM4em80LWNvWFA1UHJmOWI3T0o2VVVvYzVUT29PTVlidFJoUTI2WGFUQnprZ0drYdIBcEFVX3lxTE42d3NBekd4OHdGOEptUFNaNHFteGs1VHVKcl9WbGVTTkU3M2NOZ2hfbXRzZ2RfNF9lRkFaTWpfTlNKek5NVEdJN1FsSFdRSlo2cnl6bFJ0WDNJTzNTZk94VFMyaVh2UDFUdVlJS2tUNmQ?oc=5",
       "date": "2026-12-08T08:00:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "스포츠동아",
-      "kind": "언론 보도 모음",
-      "title": "KIA 나성범→LG 문정빈까지…KBO 스타 8인 ‘1박 2일’에 뜬다 - 스포츠동아",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE53cUhidUxDbkc1eUVqTlE0RUlXMUN4RXpUbXdLaVh2UXpQSUxOLVk3QzNPdnhOLVIwRFFLT1k5Vkk5b1FKSl84ODlIXzljUmU2dEJIX0pRX3FwSmwxaFBzOHAtNEpLem5JTE1vdE9R?oc=5",
-      "date": "2026-12-08T05:33:00+00:00"
     },
     {
       "league": "KBO",
@@ -587,10 +587,5 @@
       "date": "2026-12-02T05:30:00+00:00"
     }
   ],
-  "errors": [
-    {
-      "source": "Google 뉴스 검색",
-      "message": "HTTP Error 429: Too Many Requests"
-    }
-  ]
+  "errors": []
 }
