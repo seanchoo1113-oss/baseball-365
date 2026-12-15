@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-15T15:55:08.183458+00:00",
+  "updated": "2026-12-15T17:45:40.898949+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Live Chat With MLB Pitcher Robert Stock",
+      "url": "https://www.mlbtraderumors.com/2026/12/live-chat-with-mlb-pitcher-robert-stock.html",
+      "date": "2026-12-15T16:53:56+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Nelson Velázquez Signs With NPB’s Yokohama DeNA BayStars",
+      "url": "https://www.mlbtraderumors.com/2026/12/nelson-velazquez-signs-npb-japan-yokohama-bay-stars.html",
+      "date": "2026-12-15T16:14:51+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -76,11 +94,11 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "스포츠경향",
+      "publisher": "연합뉴스",
       "kind": "언론 보도 모음",
-      "title": "NPB 방출 후 독립야구 MVP, 이젠 KBO 도전하는 SSG 아쿼 이와시타 “난치병 극복하고 142구 완봉승,... - 스포츠경향",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBdllVUWc3Zng0Z1ZyZFE0Z0ZjYmp6ZjlyT3U3SXNSSDVNdmFGWEIzRVFLUkFNcVZWTG1PNnBWdFNlN2FrVzV4VnRiUG82cGhaUlB5dFkyREZZVkcta0HSAWNBVV95cUxNZUIxU1hvcF9nOVNoY1ZvRS1DLU91Smw4d1ZjSElaRkhlVHByd0kyU3ltQU9MY1c0MnJQdW9nVjRTSWswaXZLekY4aWVZVTJTWDN4MlllQ243Mk01R3I5cHJNbnc?oc=5",
-      "date": "2026-12-15T05:37:00+00:00"
+      "title": "프로야구 LG, 연봉 상위 40명에 137억원 지출 1위…키움 최하위 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WdXNyODdsT3huWWZ4MzV0UmljN0lnNmdMYjh2XzFoQ2VObW5aUFI2T293bEo0cGFpa05pUlNBRjNENXR6dEtpMThFcEhlaEtXXzh5YkllVXpUZ3fSAWBBVV95cUxOUnJjRm50RGhCdE9vZ3VDUzdnckQ4RHJtN1V3a3VBVTJKbXYyUVZFcmtkcU4wQmZlZ2psTnNkUjQ3MGtsMnVSVjVQYy1pMUpnelVycWZOYkxteTNGSGxndzU?oc=5",
+      "date": "2026-12-15T07:43:07+00:00"
     },
     {
       "league": "MLB",
@@ -279,24 +297,6 @@
       "title": "The knuckleballer who helped make Billy Crystal's '61*' a cinematic masterpiece",
       "url": "https://www.mlb.com/news/tom-candiotti-and-his-knuckleball-in-billy-crystal-movie-61",
       "date": "2026-12-14T03:51:39+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Giants Acquire International Bonus Money From Yankees",
-      "url": "https://www.mlbtraderumors.com/2026/12/giants-acquire-international-bonus-money-from-yankees.html",
-      "date": "2026-12-14T02:36:08+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Royals Sign Austin Slater To Minors Contract",
-      "url": "https://www.mlbtraderumors.com/2026/12/royals-sign-austin-slater-to-minors-contract.html",
-      "date": "2026-12-14T00:38:05+00:00"
     },
     {
       "league": "MLB",
@@ -535,15 +535,6 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "지디넷코리아",
-      "kind": "언론 보도 모음",
-      "title": "티빙 \"KBO 중계 이용자 2년 새 42% 증가\" - 지디넷코리아",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IZmNZNl9FUnFTSFVKMWFuZG9kdklQemU2YzFLc0puZG40RldtaDF3N2kyaVU1N0dINU11RHdHX1pnNVZucDhZZ3VsblJOX0J5VENhQVR3?oc=5",
-      "date": "2026-12-09T03:04:42+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "매일일보",
       "kind": "언론 보도 모음",
       "title": "동아오츠카, 유소년 야구 발전 지원…2000만원 상당 후원물품 전달 - 매일일보",
@@ -576,6 +567,15 @@
       "title": "동아오츠카, KBO 골든글러브 시상식서 유소년 야구 꿈나무 지원 - Chosunbiz",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMU1ZZFZTdjkwX1BpYVhmY0F4UW1leWZqNWpJMHVXaWZZV2xZUWtDVXhpTWpackZYSER3LVFjUXd1Z09BV29xbU94Q1NRU09TM0J5R0s4NllOUDhMZWt3S29FUUdnZTl0Z1I2YXA2d3V6SGhyM18zaFplRnJwaG5lMWJwMXYzd9IBmgFBVV95cUxNXzhLdUF5TkNxSXhiVmphbVVDNm82Tl9odDIwZHl0YUYxcFBOVlk5YzJ6Z2M0TktlX1hTRXJUQkhmMFJ1aDJEYlZld2p4ZFNINFJnbjJHeXN2Y1lvSUd4QVMtWWFDSlhkYm1uN3FXWGlxUzY5YnVrSjFNRWZjRVllVVc3cGdneXhybTFuSzEwUGwwbGZSY3dnRWRn?oc=5",
       "date": "2026-12-09T00:40:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "매일일보",
+      "kind": "언론 보도 모음",
+      "title": "프로야구 골든글러브… '97%' 김도영·눈물의 구자욱으로 빛났다 - 매일일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ocE5JdDA5SGh5NVJvaGRNR2RMN1NjZVo3T1RNcGp3QWc0VHg0M2RxZHhNYnB4QkhQZXc3S25iWU1heVdjc3ltMkctM2o2bmRQXzNhTXIyOEllYTZoU3owZmxMalQ?oc=5",
+      "date": "2026-12-08T23:19:06+00:00"
     },
     {
       "league": "MLB",
