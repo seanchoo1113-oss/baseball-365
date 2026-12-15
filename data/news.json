@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-15T02:02:07.896199+00:00",
+  "updated": "2026-12-15T03:56:35.199138+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Forrest Whitley To Sign With NPB’s Fukuoka SoftBank Hawks",
+      "url": "https://www.mlbtraderumors.com/2026/12/forrest-whitley-to-sign-with-npbs-fukuoka-softbank-hawks.html",
+      "date": "2026-12-15T03:42:25+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "MLBPA In Favor Of Playoff Reseeding",
+      "url": "https://www.mlbtraderumors.com/2026/12/mlbpa-in-favor-of-playoff-reseeding.html",
+      "date": "2026-12-15T02:26:36+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -219,24 +237,6 @@
     },
     {
       "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Mariners Sign Korey Lee, Steward Berroa, Eiberson Castellano To Minors Deals",
-      "url": "https://www.mlbtraderumors.com/2026/12/mariners-sign-korey-lee-steward-berroa-eiberson-castellano-to-minors-deals.html",
-      "date": "2026-12-13T21:55:22+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "MLBTR Chat Transcript",
-      "url": "https://www.mlbtraderumors.com/2026/12/mlbtr-live-chat-930.html",
-      "date": "2026-12-13T20:39:34+00:00"
-    },
-    {
-      "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
@@ -382,6 +382,15 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "주간한국",
+      "kind": "언론 보도 모음",
+      "title": "구자욱, ‘308억원’ 받고 SSG 랜더스로…KBO 뒤흔든 FA이적史 - 주간한국",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YS0pxSTkwb21MSzNjMmY2Y2RTd1M2TlVwUGhsUElidlo1eHBSS3dWbURoSk4yWXRtSjY2OTFaT2xMNE1aS21mcmR5eHVQd0JUUjgyOXlMTmhyUERqT0d3WXZaNnpzM2VOZVZOYzU0b0LSAXRBVV95cUxNYkNNb0dWR29zNnFaTnFpZmNudkNsTVJucUJmVTBtZ08zdHpQeUk3Uk12dlE1anRoTzRsX19nMHVqUXNPWnhsT1V1Xy10aG1zRVFnelY1RnR5NktxT01LcUwxc0RVUjhwTGJKS3d5M1ZLZkdsSA?oc=5",
+      "date": "2026-12-11T09:00:16+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "뉴스핌",
       "kind": "언론 보도 모음",
       "title": "[프로야구] KBO 허구연 총재, 故 장훈 추도식 후 NPB 커미셔너와 만나 양국 야구발전 논의 - 뉴스핌",
@@ -409,20 +418,20 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "톱스타뉴스",
-      "kind": "언론 보도 모음",
-      "title": "허구연 KBO 총재, 재일동포 야구인 장훈 추도식 참석…NPB와 교류도 논의 - 톱스타뉴스",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1MeTlfdGlaWWFkR1AxMFZ0S24yR2JUNVVDWVB4TW1XZzJaQVQ2WFh2dnBTRnBUUUtFRl9mdUNVQ01McXhCWXM0d0JNQjNhcTc4eUhxZ1ZiSHdZOWdjNVNyZFVOR21xZTNpM3lFOW1UbS1XUQ?oc=5",
-      "date": "2026-12-11T06:39:15+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "연합뉴스",
       "kind": "언론 보도 모음",
       "title": "허구연 KBO 총재, 재일동포 야구인 장훈씨 추도식 참석 - 연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85eVl0RjFwMlZ3dEpxMHZzYXhCMGRvdnlVcmZ4UkpReGxqcXphR2tLczVoS2IwR1pTaThTa0JLcGFMWkZvSzlwLVMyR3Q5YVNxM2ZLZVFaWm5BelXSAWBBVV95cUxPS2UtR204ZnJNNk1pOXdnSDdXM1lma1pXY3cxVGhhRU5CSzBBSlZ4VEZ0Z3VuOXV6bExoTFZVem85RDVGMUozUUVycWNxcjJWZ2t0Sk0wV05JWVNPVGxJai0?oc=5",
       "date": "2026-12-11T06:25:07+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "Chosunbiz",
+      "kind": "언론 보도 모음",
+      "title": "KBO, KBSA-명지전문대학과 함께 심판 양성과정 보수교육 과정 모집 - Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQV0Zmb0NHNnRWVVN1UGZUVkhpSDB0NWd0TnQ4STVjdVFmMEVpVjVmWkgxZURjbk5xbHI2dVhOdGdvazFld2kzT3AxWGpNbWhnYzdSZDZnemVrcHZGX2hRYkJxZG1JT29LZ29yNVBmX1VxN2YzMGNRWkpNWnBlaHZsTi1YTdIBlwFBVV95cUxNT19kdTZaX0RuRGYyOTlRblFibzltbFBzSnN3dUQtWTdFdHhubGxiY19YS3ZET2hmWkx1Tm5TaEhKOGl6WHBlZzlaV0JoZjFaVmRHZjFRWGljME1mYnM5dkswNmtUN3YybUZKVG94eVYxQ1ExdFo3azRySWxQZFhCVFRYRVZ6bUxrS3ZQWkZwMzNSOTROQmpr?oc=5",
+      "date": "2026-12-11T02:44:00+00:00"
     },
     {
       "league": "KBO",
@@ -449,15 +458,6 @@
       "kind": "언론 보도 모음",
       "title": "'1200만 관중 시대' KBO 야구게임 사업권 주인은? KBO, 2027~2029년 게임 라이선스 사업 대행사 공개 모집 - 머니투데이",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BNkFKS3d2bUJONC1iZGV5aVh0WDA5UW12SUd0LVpnSTB1Mk51a0lwblBWbmtFOWFJQ2NBb3RzUzdfdmJBN19OeEhCanRaWm1MbWtfSHd5NTloX0U5TzAwX1ZfaUlaNHFUNnfSAW9BVV95cUxOUGY4TU5oamtwU0FLdEIyWmpFMDVVNWViOFNJMGdOZ0Y1MTBNRlJKcFVmWkRXeDZEMlRlZmZfb0tic1BtckdpLVpobjRkUXB1bmw5X1owNHlJcXBkWldDclRqeUE5SWZLeGVmVXlfUk0?oc=5",
-      "date": "2026-12-11T02:20:43+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "스타뉴스",
-      "kind": "언론 보도 모음",
-      "title": "'1200만 관중 시대' KBO 야구게임 사업권 주인은? KBO, 2027~2029년 게임 라이선스 사업 대행사 공개 모집 - 스타뉴스",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCWGNUeXZZSTFYY2dNbnNteHQ0SkRfMDlYcU5tY2dZdW1QenlyZ0U2dU1xVm1MUE90MGlZRGNyQXdfYmpVYk9CUUx3eVV1SExHdkxhVUMxZG5mbDdKZTAwQ2V3WXJ6TURMTUc0SEhEU0VmcTltaEE?oc=5",
       "date": "2026-12-11T02:20:43+00:00"
     },
     {
@@ -508,6 +508,15 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "스포츠조선",
+      "kind": "언론 보도 모음",
+      "title": "美매체, 한미일 각기 다른 야구문화 조명…KBO리그 'K팝식 응원+ABS' 문화 현상→'투수 질적 공백 너무 커' 지적 - 스포츠조선",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB5MW1iclNSN1h3RUlCclp0TFBGbVdtaHZyUHRoYmhpM2Q1OUVTQm1hUXQ0bmJLU1VpVnlUbzFUampKZXdrcmlFNVBfblhxb2RHRW5uSzBDdXp5MEhqbXI4cWNPLVNiMEhNTFRmSmRUQ25xaW5SYXJibmc5OTRmZw?oc=5",
+      "date": "2026-12-10T00:38:52+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "지디넷코리아",
       "kind": "언론 보도 모음",
       "title": "티빙 \"KBO 중계 이용자 2년 새 42% 증가\" - 지디넷코리아",
@@ -549,15 +558,6 @@
       "title": "동아오츠카, KBO 골든글러브 시상식서 유소년 야구 꿈나무 지원 - Chosunbiz",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMU1ZZFZTdjkwX1BpYVhmY0F4UW1leWZqNWpJMHVXaWZZV2xZUWtDVXhpTWpackZYSER3LVFjUXd1Z09BV29xbU94Q1NRU09TM0J5R0s4NllOUDhMZWt3S29FUUdnZTl0Z1I2YXA2d3V6SGhyM18zaFplRnJwaG5lMWJwMXYzd9IBmgFBVV95cUxNXzhLdUF5TkNxSXhiVmphbVVDNm82Tl9odDIwZHl0YUYxcFBOVlk5YzJ6Z2M0TktlX1hTRXJUQkhmMFJ1aDJEYlZld2p4ZFNINFJnbjJHeXN2Y1lvSUd4QVMtWWFDSlhkYm1uN3FXWGlxUzY5YnVrSjFNRWZjRVllVVc3cGdneXhybTFuSzEwUGwwbGZSY3dnRWRn?oc=5",
       "date": "2026-12-09T00:40:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "연합뉴스",
-      "kind": "언론 보도 모음",
-      "title": "황금장갑의 주인공은…프로야구 골든글러브 시상식 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XSGF6VHhLbjRZeW1yMFh5VXN5d1E3S2I5dU92N093UVlYZWF0S1Rvd1V4a1lXQ0hCelRHRWtqUzFaRnkydndSeTZWNWhTRHpXSGk4bkk2R3dWQWM?oc=5",
-      "date": "2026-12-09T00:03:33+00:00"
     },
     {
       "league": "KBO",
