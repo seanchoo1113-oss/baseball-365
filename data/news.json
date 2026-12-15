@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-15T21:31:25.246970+00:00",
+  "updated": "2026-12-15T23:37:45.541101+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Re-Evaluating Brandon Lowe’s Market",
+      "url": "https://www.mlbtraderumors.com/2026/12/brandon-lowe-rumors-pirates-three-year-offer-54-million-rays-twins.html",
+      "date": "2026-12-15T22:30:02+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Pullovers, polyester and pennants: Boston's bold '70s look",
+      "url": "https://www.mlb.com/news/red-sox-1970s-pullover-uniforms-history",
+      "date": "2026-12-15T22:23:49+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -27,6 +45,15 @@
       "title": "Beyond Baseball: Chris Ray – Craft Brewer",
       "url": "https://www.mlbtraderumors.com/2026/12/beyond-baseball-chris-ray-craft-brewer.html",
       "date": "2026-12-15T20:30:33+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "조선일보",
+      "kind": "언론 보도 모음",
+      "title": "삼성 빅뉴스 떴다! 160km 괴물 외인 KBO행 임박→왜 페덱 대체자 거론되나 \"메디컬 테스트 위해 한국행\" - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMFNDanFxM1htNjEzSWRGenR6U1c2SnNRLUZrTVhlSVk1R0xuWi1tNDFSTlJCQjdwNW82c2psT0NobTExd1ZGTDhVdi1mQ195aWp2WUxDaldoc0h4Z2R1ZHZDcm4zQkJad19ERXVOcnFkUlRWT1BJZmlrQVluY0tVbTdQYw?oc=5",
+      "date": "2026-12-15T19:09:00+00:00"
     },
     {
       "league": "MLB",
@@ -63,15 +90,6 @@
       "title": "Italy's Classic run is inspiring country's baseball future",
       "url": "https://www.mlb.com/news/team-italy-s-classic-run-makes-big-impact-back-home",
       "date": "2026-12-15T17:40:45+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "OSEN",
-      "kind": "언론 보도 모음",
-      "title": "KBO, 초·중·고 창단팀 야구용품 납품업체 선정 입찰 공고 - OSEN",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zMnZsUUcwTjVKMTlDcnMtcFpyZW5ZNEtoeUlLYVRsZWlobHd4MXZkZVI4Ym5qUlppWVhpd19fUEtjbkhtREhaT2RFUkNScVBiakpESg?oc=5",
-      "date": "2026-12-15T17:00:22+00:00"
     },
     {
       "league": "MLB",
@@ -162,6 +180,24 @@
       "title": "[사진]'2026 야구·소프트볼인의 밤' 축사하는 KBO - 머니투데이",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jWXgxMnZxZVZnNmRGZGxRWHpKdkd5SmZNaVI3dDliWW96Vk5fcWE2UjZYc2ZYeTZQZmN5MkEwT3dzVExTU2NiWVdkVVlKWGROMzFCVndCbFozSGVXUTN0WnB1OU44N0ZlQXfSAW9BVV95cUxPSFQwTGJNWHl5VHJ2RWNZQ1JzVjVHTjhvaDZCMWM5YVZ5UnZXcF9aNndUZTJRZ3NQd0tYTTZhdlZpdWQwLXJPc3ZlUWZOdFk0X3dZN3huUUlobDg4cDF0Ykd4X3pPcVdGbHFfbWw4Ymc?oc=5",
       "date": "2026-12-15T09:07:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "머니투데이",
+      "kind": "언론 보도 모음",
+      "title": "KBO 트레이닝 센터 시설 구축 사업자 선정 입찰 시행 - 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBlLVZWY04tNl9FenZ2c05CSW1pYUNXdlFpUUIyWTM4c0xPZl9Lekx1dFprRV82YUNwV1gzQnhiWTJoWXRsUk5nVVE1bmZFazY3SHRUUFNNMVJXS3plNHhfMnVyTnZHa1llbmfSAW9BVV95cUxPUTRid1U3dEVlTThNSmVwR0NrbUZUQndMTTU3UWl2aER5REY3NVlXb1pFa2tad1ZzaV9LSFgwb0lZVDRxSTl6MG1aOHJ6MjFNZk9sRTNzdUh1Qzh6T0pseEQ3LTBzekRValdadmZuX1U?oc=5",
+      "date": "2026-12-15T07:53:01+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "연합뉴스",
+      "kind": "언론 보도 모음",
+      "title": "프로야구 LG, 연봉 상위 40명에 137억원 지출 1위…키움 최하위 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WdXNyODdsT3huWWZ4MzV0UmljN0lnNmdMYjh2XzFoQ2VObW5aUFI2T293bEo0cGFpa05pUlNBRjNENXR6dEtpMThFcEhlaEtXXzh5YkllVXpUZ3fSAWBBVV95cUxOUnJjRm50RGhCdE9vZ3VDUzdnckQ4RHJtN1V3a3VBVTJKbXYyUVZFcmtkcU4wQmZlZ2psTnNkUjQ3MGtsMnVSVjVQYy1pMUpnelVycWZOYkxteTNGSGxndzU?oc=5",
+      "date": "2026-12-15T07:43:07+00:00"
     },
     {
       "league": "MLB",
@@ -273,15 +309,6 @@
     },
     {
       "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Read The Transcript Of Our Live Chat With Former MLB Pitcher Daniel Bard",
-      "url": "https://www.mlbtraderumors.com/2026/12/live-chat-with-former-mlb-pitcher-daniel-bard.html",
-      "date": "2026-12-14T17:55:23+00:00"
-    },
-    {
-      "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
@@ -360,15 +387,6 @@
       "title": "A look back at MLB Expansion Draft history",
       "url": "https://www.mlb.com/news/mlb-expansion-draft-history",
       "date": "2026-12-13T22:36:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Dec. 13: A splashy day in offseason history",
-      "url": "https://www.mlb.com/news/clemens-manny-a-rod-all-signed-december-13-c211095854",
-      "date": "2026-12-13T15:10:00+00:00"
     },
     {
       "league": "MLB",
@@ -517,29 +535,11 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "연합뉴스",
-      "kind": "언론 보도 모음",
-      "title": "KBO 이사회, 박근찬 사무총장 연임 의결 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BbDRDWm1vOWNkYUFoaHBWNVdzVTRyNk40dDVTVlRjSUZzUGtnb2xRdncwdXQ2SDYzbDZmVVZEOVdab1FoMTJwZ0x6Y2lMNTZEVVl6NjVTU2ZpWGPSAWBBVV95cUxPSkNzakdfeUtheHJOaTBDSkU4dG9tU2xyX3VrT2dwRDVwTlIwV1hFSzZlNkc4NmVIcEhONkVVMnlfWFhYTVNMbGozWHJjOXJ6OWJpYTk0bWlib2lBUGdkcmk?oc=5",
-      "date": "2026-12-10T06:06:24+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "조선일보",
       "kind": "언론 보도 모음",
       "title": "'연봉 3배 껑충'→KBO 1위 우뚝…왕옌청 성공기에 대만 열광, \"또 다른 해외 진출 길 열었다\" - 조선일보",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTk1QRzJ5cGhMaHlZdXBRQlhKaGtobm51VDU5VDE2Qy1lcFk4bDQ3T1IyYVJ6YTMyYXNoM1JpUGpabXhQU3FteVkwZ3NvYlJBTE52cFdVOC14WEotMEg5dGcwTU1xaHRnRUllTzRwZGRYYXMxbU9yd3NvYkY1dWE2bS01bw?oc=5",
       "date": "2026-12-10T03:26:31+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "지디넷코리아",
-      "kind": "언론 보도 모음",
-      "title": "티빙 \"KBO 중계 이용자 2년 새 42% 증가\" - 지디넷코리아",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IZmNZNl9FUnFTSFVKMWFuZG9kdklQemU2YzFLc0puZG40RldtaDF3N2kyaVU1N0dINU11RHdHX1pnNVZucDhZZ3VsblJOX0J5VENhQVR3?oc=5",
-      "date": "2026-12-09T03:04:42+00:00"
     },
     {
       "league": "KBO",
