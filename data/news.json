@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-16T07:22:58.860479+00:00",
+  "updated": "2026-12-16T09:14:57.519823+00:00",
   "items": [
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "시사IN",
+      "kind": "언론 보도 모음",
+      "title": "롯데 34년 무관, 각본 같은 승리··· 2026 KBO 올해의 장면들 [경기장의 안과 밖] - 시사IN",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XNldnUVRBemRIN3ZiWS14bG1NRjRQU2J3b3dUNDdabl9JZTA1RUx1NU82RFF1NmJDN2tTX29pMlo0cDV1dHFUUXBVMG5MX2t0dlBiM0UxdU5LRWk1QS1VM0hOaTdOUkx2a1E?oc=5",
+      "date": "2026-12-16T06:17:56+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -18,15 +27,6 @@
       "title": "Padres To Promote Scott Mitchell To Bullpen Coach",
       "url": "https://www.mlbtraderumors.com/2026/12/padres-to-promote-scott-mitchell-to-bullpen-coach.html",
       "date": "2026-12-16T03:33:17+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "시사IN",
-      "kind": "언론 보도 모음",
-      "title": "롯데 34년 무관, 각본 같은 승리··· 2026 KBO 올해의 장면들 [경기장의 안과 밖] - 시사IN",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XNldnUVRBemRIN3ZiWS14bG1NRjRQU2J3b3dUNDdabl9JZTA1RUx1NU82RFF1NmJDN2tTX29pMlo0cDV1dHFUUXBVMG5MX2t0dlBiM0UxdU5LRWk1QS1VM0hOaTdOUkx2a1E?oc=5",
-      "date": "2026-12-16T03:13:41+00:00"
     },
     {
       "league": "MLB",
@@ -227,6 +227,15 @@
       "date": "2026-12-15T11:42:00+00:00"
     },
     {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "연합뉴스",
+      "kind": "언론 보도 모음",
+      "title": "김건 이영민타격상·이영복 지도자상…야구·소프트볼인의 밤 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03LS1UVGlwckJIZXhTNndQTDJYY0hFWHp1QnA4VFRnSElWTVNnRjhOeHg3WXRlSzBXNXdhVlkwRHRUcEI2M1BCR0dzeXNYZElvRF9aRHRtTThkT2PSAWBBVV95cUxOZ3NHNWhBcVZndzJhblRkWTBhMTFuTkxvYmNMRjB3M0JqWEZkMFdud0NEV3FzeWM5Ykh6Qmdrd0d0ZlcydTBjOHR3SEVLWENQcmNiQ2lfaGdKV2hFOGVxQlg?oc=5",
+      "date": "2026-12-15T09:51:13+00:00"
+    },
+    {
       "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
@@ -297,6 +306,15 @@
       "title": "[프로야구] '137억 LG·48억 키움' 선수단 연봉 격차 88억원…내년부터 하한액 도입 - 뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBTaHBKRXlNT2Z6U3ltVElHcXJpaFhzYk1qNGlLSVM2MUk4RDVyWElJcDM1LS1iRldqY2hRbzhySmYwX1BtRUQxLWlKWTd1NzQ1LWpjSGtWUExlazhw?oc=5",
       "date": "2026-12-15T08:00:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "연합뉴스",
+      "kind": "언론 보도 모음",
+      "title": "프로야구 LG, 연봉 상위 40명에 137억원 지출 1위…키움 최하위 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WdXNyODdsT3huWWZ4MzV0UmljN0lnNmdMYjh2XzFoQ2VObW5aUFI2T293bEo0cGFpa05pUlNBRjNENXR6dEtpMThFcEhlaEtXXzh5YkllVXpUZ3fSAWBBVV95cUxOUnJjRm50RGhCdE9vZ3VDUzdnckQ4RHJtN1V3a3VBVTJKbXYyUVZFcmtkcU4wQmZlZ2psTnNkUjQ3MGtsMnVSVjVQYy1pMUpnelVycWZOYkxteTNGSGxndzU?oc=5",
+      "date": "2026-12-15T07:43:07+00:00"
     },
     {
       "league": "KBO",
@@ -434,15 +452,6 @@
       "date": "2026-12-13T05:55:00+00:00"
     },
     {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "유스연합",
-      "kind": "언론 보도 모음",
-      "title": "KBO, 야구심판 5년마다 보수교육…내년부터 재교육 의무화 - 유스연합",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yU1pzN1UyVm5mMWFQQ0t0cU56VllGRVI0ZDRSWGNfN1JPUF9kVUIzQXgwUGpVN3p4RzROV01qNjhIbWNfbFY4aTV0NjhESHdlWTY4?oc=5",
-      "date": "2026-12-13T01:50:50+00:00"
-    },
-    {
       "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
@@ -468,15 +477,6 @@
       "title": "Best moment of Bell's career? A life-changing $1 million grand slam",
       "url": "https://www.mlb.com/news/jay-bell-grand-slam-helps-fan-win-contest-promotion",
       "date": "2026-12-12T15:47:30+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "주간한국",
-      "kind": "언론 보도 모음",
-      "title": "구자욱, ‘308억원’ 받고 SSG 랜더스로…KBO 뒤흔든 FA이적史 - 주간한국",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YS0pxSTkwb21MSzNjMmY2Y2RTd1M2TlVwUGhsUElidlo1eHBSS3dWbURoSk4yWXRtSjY2OTFaT2xMNE1aS21mcmR5eHVQd0JUUjgyOXlMTmhyUERqT0d3WXZaNnpzM2VOZVZOYzU0b0LSAXRBVV95cUxNYkNNb0dWR29zNnFaTnFpZmNudkNsTVJucUJmVTBtZ08zdHpQeUk3Uk12dlE1anRoTzRsX19nMHVqUXNPWnhsT1V1Xy10aG1zRVFnelY1RnR5NktxT01LcUwxc0RVUjhwTGJKS3d5M1ZLZkdsSA?oc=5",
-      "date": "2026-12-11T09:00:16+00:00"
     },
     {
       "league": "KBO",
@@ -562,20 +562,20 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "연합뉴스",
+      "kind": "언론 보도 모음",
+      "title": "KBO 이사회, 박근찬 사무총장 연임 의결 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BbDRDWm1vOWNkYUFoaHBWNVdzVTRyNk40dDVTVlRjSUZzUGtnb2xRdncwdXQ2SDYzbDZmVVZEOVdab1FoMTJwZ0x6Y2lMNTZEVVl6NjVTU2ZpWGPSAWBBVV95cUxPSkNzakdfeUtheHJOaTBDSkU4dG9tU2xyX3VrT2dwRDVwTlIwV1hFSzZlNkc4NmVIcEhONkVVMnlfWFhYTVNMbGozWHJjOXJ6OWJpYTk0bWlib2lBUGdkcmk?oc=5",
+      "date": "2026-12-10T06:06:24+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "조선일보",
       "kind": "언론 보도 모음",
       "title": "'연봉 3배 껑충'→KBO 1위 우뚝…왕옌청 성공기에 대만 열광, \"또 다른 해외 진출 길 열었다\" - 조선일보",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTk1QRzJ5cGhMaHlZdXBRQlhKaGtobm51VDU5VDE2Qy1lcFk4bDQ3T1IyYVJ6YTMyYXNoM1JpUGpabXhQU3FteVkwZ3NvYlJBTE52cFdVOC14WEotMEg5dGcwTU1xaHRnRUllTzRwZGRYYXMxbU9yd3NvYkY1dWE2bS01bw?oc=5",
       "date": "2026-12-10T03:26:31+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "머니투데이",
-      "kind": "언론 보도 모음",
-      "title": "'1277만 관중' 역대급 KBO 인기, 중계사도 대박 났다! 티빙 경기당 이용자 42%↑·시청시간 50% 폭증 - 머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tSFI0NWlqNk1yeFQyZ1lqZXJRS2dMZDdneE9LOGt6S2hYSjRLQUFSSU1qdnA4Y1VRVWNPdmo4eHdHXzVJV3ozN1QwRWx3c0NZSV9GT0pDb2VrZHNScmVIWnRBOWNPZXRjNVHSAW9BVV95cUxOTlNnQlRLMnJsUjlydUpoRHdaWkwwcjllUU9tUmQ0Y3diUS02LTRWTHkyUXhTdjhBOU5PVzZSRW9oaHpBdHVWTG9jWjNTRXlSNVg5SnRZNHZZNnY3YUNwVndjSk1ia1B2dzFNZ3RQRzA?oc=5",
-      "date": "2026-12-09T08:01:00+00:00"
     },
     {
       "league": "MLB",
