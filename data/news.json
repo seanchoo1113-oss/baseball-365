@@ -1,13 +1,22 @@
 {
-  "updated": "2026-12-16T16:59:23.999277+00:00",
+  "updated": "2026-12-16T19:01:47.114901+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Live Chat With Former MLB Pitcher Luis Avilán",
+      "url": "https://www.mlbtraderumors.com/2026/12/live-chat-with-former-mlb-pitcher-luis-avilan.html",
+      "date": "2026-12-16T17:55:12+00:00"
+    },
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "머니투데이",
+      "publisher": "OSEN",
       "kind": "언론 보도 모음",
-      "title": "\"야구 말고 다른 일도 하는데…\" KBO 최초! 한화 방출 투수 제2의 인생, 이탈리아 야구 기적 이어간다 - 머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wTzVKcjgyWHVXbjFReHZheUI4Wk9iMzQ2b29DakZVN2UydjMwQWFQQ3VGbFBXR1JWejVtZ2RxSUZuVVJOczdodS1seVhFYzFCWmFRLWw5bV8yS2ZuQy1xMFJianlERjJETWfSAW9BVV95cUxOblZ4RkpqNXRFMVBWOVZ6MGFHcTlMRk1ZYU1MUVVMMzZpUE5fS2RaQm9HYlVkUG5IU29MaTU1b1NGM0FmRlhpcGNtV0NtN29pUmpzVmxpbjYxbHBKY2tpQjdQTGhpdURmMG5WR3Bud28?oc=5",
+      "title": "\"야구 말고 다른 일도 하는데…\" KBO 최초! 한화 방출 투수 제2의 인생, 이탈리아 야구 기적 이어간다 - OSEN",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5QMkk1MlRGbE9vUmFmZngzbE5GUElWdmpEdXFYaUtsM0c2YVNTRlBwYjYySjJsQUwxNFpwZGtGNzlLTnJYNmZJT0JneGJWWmVPWXgw?oc=5",
       "date": "2026-12-16T16:17:00+00:00"
     },
     {
@@ -27,15 +36,6 @@
       "title": "The Opener: Guerrero, Rockies Announcers, Player Chat",
       "url": "https://www.mlbtraderumors.com/2026/12/the-opener-guerrero-rockies-announcers-player-chat.html",
       "date": "2026-12-16T14:43:37+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "부산일보",
-      "kind": "언론 보도 모음",
-      "title": "롯데, 연봉 상위 40명에 109억 지출… 10개 구단 중 7위 - 부산일보",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9xZkllZEN0eDJGYWdMWnI3Mnd4cWRGTnU2c0NZMTBkY1Y5b2RScTNHcGwyLTR5bGF4SHdkRHlXNU5pUjhJcnFHbG1pX2RuLXRsLUZrNnRWNlNIdzZuQWxyMk5DQTdBWWlHTVNmaGRnUFMzUFc5Q1c2U2lrbw?oc=5",
-      "date": "2026-12-16T09:27:24+00:00"
     },
     {
       "league": "KBO",
@@ -263,15 +263,6 @@
       "date": "2026-12-15T11:42:00+00:00"
     },
     {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "연합뉴스",
-      "kind": "언론 보도 모음",
-      "title": "김건 이영민타격상·이영복 지도자상…야구·소프트볼인의 밤 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03LS1UVGlwckJIZXhTNndQTDJYY0hFWHp1QnA4VFRnSElWTVNnRjhOeHg3WXRlSzBXNXdhVlkwRHRUcEI2M1BCR0dzeXNYZElvRF9aRHRtTThkT2PSAWBBVV95cUxOZ3NHNWhBcVZndzJhblRkWTBhMTFuTkxvYmNMRjB3M0JqWEZkMFdud0NEV3FzeWM5Ykh6Qmdrd0d0ZlcydTBjOHR3SEVLWENQcmNiQ2lfaGdKV2hFOGVxQlg?oc=5",
-      "date": "2026-12-15T09:51:13+00:00"
-    },
-    {
       "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
@@ -337,29 +328,11 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "연합뉴스",
-      "kind": "언론 보도 모음",
-      "title": "프로야구 LG, 연봉 상위 40명에 137억원 지출 1위…키움 최하위 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WdXNyODdsT3huWWZ4MzV0UmljN0lnNmdMYjh2XzFoQ2VObW5aUFI2T293bEo0cGFpa05pUlNBRjNENXR6dEtpMThFcEhlaEtXXzh5YkllVXpUZ3fSAWBBVV95cUxOUnJjRm50RGhCdE9vZ3VDUzdnckQ4RHJtN1V3a3VBVTJKbXYyUVZFcmtkcU4wQmZlZ2psTnNkUjQ3MGtsMnVSVjVQYy1pMUpnelVycWZOYkxteTNGSGxndzU?oc=5",
-      "date": "2026-12-15T07:43:07+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "스포츠경향",
       "kind": "언론 보도 모음",
       "title": "NPB 방출 후 독립야구 MVP, 이젠 KBO 도전하는 SSG 아쿼 이와시타 “난치병 극복하고 142구 완봉승,... - 스포츠경향",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBdllVUWc3Zng0Z1ZyZFE0Z0ZjYmp6ZjlyT3U3SXNSSDVNdmFGWEIzRVFLUkFNcVZWTG1PNnBWdFNlN2FrVzV4VnRiUG82cGhaUlB5dFkyREZZVkcta0HSAWNBVV95cUxNZUIxU1hvcF9nOVNoY1ZvRS1DLU91Smw4d1ZjSElaRkhlVHByd0kyU3ltQU9MY1c0MnJQdW9nVjRTSWswaXZLekY4aWVZVTJTWDN4MlllQ243Mk01R3I5cHJNbnc?oc=5",
       "date": "2026-12-15T05:37:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Poll: Do You Support A Salary Cap And Floor In MLB?",
-      "url": "https://www.mlbtraderumors.com/2026/12/mlbtr-poll-support-salary-cap-floor.html",
-      "date": "2026-12-15T03:59:58+00:00"
     },
     {
       "league": "MLB",
@@ -461,6 +434,15 @@
       "date": "2026-12-13T05:55:00+00:00"
     },
     {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "패트론타임스",
+      "kind": "언론 보도 모음",
+      "title": "KBO, 야구심판 5년마다 보수교육…내년부터 재교육 의무화 - 패트론타임스",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5sdlhsblE0bmE1R3lPOG5aeW1CRWVWZVZveW5XT1Z1WXM3aWR0aV9CbnROM3R3aU9kRXo0N2p2bnFNOEI2ajJTT3dZZFBsVkNkNnZN?oc=5",
+      "date": "2026-12-13T01:50:50+00:00"
+    },
+    {
       "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
@@ -486,6 +468,24 @@
       "title": "Best moment of Bell's career? A life-changing $1 million grand slam",
       "url": "https://www.mlb.com/news/jay-bell-grand-slam-helps-fan-win-contest-promotion",
       "date": "2026-12-12T15:47:30+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "다나와 자동차",
+      "kind": "언론 보도 모음",
+      "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼 - 다나와 자동차",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBDeEIzS3J5bTdVQkpTckVIcFJ2cXg2aXBwLTlQTG85NXVYTC1jajVQNFFTeUhiQWhGNHRmdDdEbTExcGdqM0U1Rm4xcEs3Z0hJWkpnZmNWUmpUMkNB?oc=5",
+      "date": "2026-12-11T19:03:33+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "주간한국",
+      "kind": "언론 보도 모음",
+      "title": "구자욱, ‘308억원’ 받고 SSG 랜더스로…KBO 뒤흔든 FA이적史 - 주간한국",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YS0pxSTkwb21MSzNjMmY2Y2RTd1M2TlVwUGhsUElidlo1eHBSS3dWbURoSk4yWXRtSjY2OTFaT2xMNE1aS21mcmR5eHVQd0JUUjgyOXlMTmhyUERqT0d3WXZaNnpzM2VOZVZOYzU0b0LSAXRBVV95cUxNYkNNb0dWR29zNnFaTnFpZmNudkNsTVJucUJmVTBtZ08zdHpQeUk3Uk12dlE1anRoTzRsX19nMHVqUXNPWnhsT1V1Xy10aG1zRVFnelY1RnR5NktxT01LcUwxc0RVUjhwTGJKS3d5M1ZLZkdsSA?oc=5",
+      "date": "2026-12-11T09:00:16+00:00"
     },
     {
       "league": "KBO",
