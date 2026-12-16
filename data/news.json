@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-16T01:30:06.494334+00:00",
+  "updated": "2026-12-16T02:57:52.149763+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Mariners Announce 2027 Coaching Staff",
+      "url": "https://www.mlbtraderumors.com/2026/12/mariners-announce-2027-coaching-staff.html",
+      "date": "2026-12-16T02:15:19+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Familiar face returns as Mariners set '27 coaching staff",
+      "url": "https://www.mlb.com/news/mariners-2027-coaching-staff",
+      "date": "2026-12-16T02:11:53+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -229,6 +247,15 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "머니투데이",
+      "kind": "언론 보도 모음",
+      "title": "KBO, 트레이닝 센터 시설 구축 사업자 선정 입찰 - 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12ZXowTjBYVU9vYk0zUzRXMlM4R0RLY0ZGUkZCdXBONUVLLTIxaDVwWUQ0OUZiQm5VMng2MW5kUUNRTjRZV0dxX2FsNy12MDJhTmhlc3pVdzBnSXZSSWhwZ01JM2NRbFh4RUHSAW9BVV95cUxPcGM4TVFhMXNVbVBNdWhQbGN1UUNKeDJLcTJMX29FckVpenpkUlo5NVF2LUlWdXVfZlN5eUhPNVoxQzNqQ2Y2Y3RYMG83OEdTN2ZEdnd0OWNXSHlHQWxQX2JjR09RV3JGOFpmYnFrdGM?oc=5",
+      "date": "2026-12-15T08:37:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "뉴스핌",
       "kind": "언론 보도 모음",
       "title": "[프로야구] '137억 LG·48억 키움' 선수단 연봉 격차 88억원…내년부터 하한액 도입 - 뉴스핌",
@@ -306,15 +333,6 @@
       "title": "Brewers To Sign Cody Laweryson",
       "url": "https://www.mlbtraderumors.com/2026/12/brewers-to-sign-cody-laweryson.html",
       "date": "2026-12-15T01:03:44+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Braves Sign Luis Peralta, Parker Mushinski To Minor League Deals",
-      "url": "https://www.mlbtraderumors.com/2026/12/braves-sign-luis-peralta-parker-mushinski-to-minor-league-deals.html",
-      "date": "2026-12-14T23:42:03+00:00"
     },
     {
       "league": "MLB",
@@ -461,24 +479,6 @@
       "date": "2026-12-12T23:58:37+00:00"
     },
     {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "A lineup of the most underrated HOFers",
-      "url": "https://www.mlb.com/news/most-underrated-hall-of-famers",
-      "date": "2026-12-12T21:40:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "주간한국",
-      "kind": "언론 보도 모음",
-      "title": "구자욱, ‘308억원’ 받고 SSG 랜더스로…KBO 뒤흔든 FA이적史 - 주간한국",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YS0pxSTkwb21MSzNjMmY2Y2RTd1M2TlVwUGhsUElidlo1eHBSS3dWbURoSk4yWXRtSjY2OTFaT2xMNE1aS21mcmR5eHVQd0JUUjgyOXlMTmhyUERqT0d3WXZaNnpzM2VOZVZOYzU0b0LSAXRBVV95cUxNYkNNb0dWR29zNnFaTnFpZmNudkNsTVJucUJmVTBtZ08zdHpQeUk3Uk12dlE1anRoTzRsX19nMHVqUXNPWnhsT1V1Xy10aG1zRVFnelY1RnR5NktxT01LcUwxc0RVUjhwTGJKS3d5M1ZLZkdsSA?oc=5",
-      "date": "2026-12-11T09:00:16+00:00"
-    },
-    {
       "league": "KBO",
       "source": "Google 뉴스 검색",
       "publisher": "뉴스핌",
@@ -562,20 +562,20 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "연합뉴스",
+      "kind": "언론 보도 모음",
+      "title": "KBO 이사회, 박근찬 사무총장 연임 의결 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BbDRDWm1vOWNkYUFoaHBWNVdzVTRyNk40dDVTVlRjSUZzUGtnb2xRdncwdXQ2SDYzbDZmVVZEOVdab1FoMTJwZ0x6Y2lMNTZEVVl6NjVTU2ZpWGPSAWBBVV95cUxPSkNzakdfeUtheHJOaTBDSkU4dG9tU2xyX3VrT2dwRDVwTlIwV1hFSzZlNkc4NmVIcEhONkVVMnlfWFhYTVNMbGozWHJjOXJ6OWJpYTk0bWlib2lBUGdkcmk?oc=5",
+      "date": "2026-12-10T06:06:24+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "조선일보",
       "kind": "언론 보도 모음",
       "title": "'연봉 3배 껑충'→KBO 1위 우뚝…왕옌청 성공기에 대만 열광, \"또 다른 해외 진출 길 열었다\" - 조선일보",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTk1QRzJ5cGhMaHlZdXBRQlhKaGtobm51VDU5VDE2Qy1lcFk4bDQ3T1IyYVJ6YTMyYXNoM1JpUGpabXhQU3FteVkwZ3NvYlJBTE52cFdVOC14WEotMEg5dGcwTU1xaHRnRUllTzRwZGRYYXMxbU9yd3NvYkY1dWE2bS01bw?oc=5",
       "date": "2026-12-10T03:26:31+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "매일일보",
-      "kind": "언론 보도 모음",
-      "title": "동아오츠카, 유소년 야구 발전 지원…2000만원 상당 후원물품 전달 - 매일일보",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xWDlVVVY5cGJiZ0hwMjM2Mlh2bkNJQncyeUdUd0VKN05Mc1RNUTJybURKeVM0TTlJVlh5dnVBSnNVaE5jWUlrS2c5VTdPZ2NFM3Z2dUlra0l6VXJ2VFhPQ1BOeTA?oc=5",
-      "date": "2026-12-09T02:01:24+00:00"
     },
     {
       "league": "MLB",
