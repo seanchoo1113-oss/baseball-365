@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-16T15:05:10.672518+00:00",
+  "updated": "2026-12-16T16:59:23.999277+00:00",
   "items": [
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "머니투데이",
+      "kind": "언론 보도 모음",
+      "title": "\"야구 말고 다른 일도 하는데…\" KBO 최초! 한화 방출 투수 제2의 인생, 이탈리아 야구 기적 이어간다 - 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wTzVKcjgyWHVXbjFReHZheUI4Wk9iMzQ2b29DakZVN2UydjMwQWFQQ3VGbFBXR1JWejVtZ2RxSUZuVVJOczdodS1seVhFYzFCWmFRLWw5bV8yS2ZuQy1xMFJianlERjJETWfSAW9BVV95cUxOblZ4RkpqNXRFMVBWOVZ6MGFHcTlMRk1ZYU1MUVVMMzZpUE5fS2RaQm9HYlVkUG5IU29MaTU1b1NGM0FmRlhpcGNtV0NtN29pUmpzVmxpbjYxbHBKY2tpQjdQTGhpdURmMG5WR3Bud28?oc=5",
+      "date": "2026-12-16T16:17:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Royals Announce Several Minor League Deals",
+      "url": "https://www.mlbtraderumors.com/2026/12/royals-announce-several-minor-league-deals.html",
+      "date": "2026-12-16T16:01:53+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -345,15 +363,6 @@
     },
     {
       "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Forrest Whitley To Sign With NPB’s Fukuoka SoftBank Hawks",
-      "url": "https://www.mlbtraderumors.com/2026/12/forrest-whitley-to-sign-with-npbs-fukuoka-softbank-hawks.html",
-      "date": "2026-12-15T03:42:25+00:00"
-    },
-    {
-      "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
@@ -481,15 +490,6 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "주간한국",
-      "kind": "언론 보도 모음",
-      "title": "구자욱, ‘308억원’ 받고 SSG 랜더스로…KBO 뒤흔든 FA이적史 - 주간한국",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YS0pxSTkwb21MSzNjMmY2Y2RTd1M2TlVwUGhsUElidlo1eHBSS3dWbURoSk4yWXRtSjY2OTFaT2xMNE1aS21mcmR5eHVQd0JUUjgyOXlMTmhyUERqT0d3WXZaNnpzM2VOZVZOYzU0b0LSAXRBVV95cUxNYkNNb0dWR29zNnFaTnFpZmNudkNsTVJucUJmVTBtZ08zdHpQeUk3Uk12dlE1anRoTzRsX19nMHVqUXNPWnhsT1V1Xy10aG1zRVFnelY1RnR5NktxT01LcUwxc0RVUjhwTGJKS3d5M1ZLZkdsSA?oc=5",
-      "date": "2026-12-11T09:00:16+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "뉴스핌",
       "kind": "언론 보도 모음",
       "title": "[프로야구] KBO 허구연 총재, 故 장훈 추도식 후 NPB 커미셔너와 만나 양국 야구발전 논의 - 뉴스핌",
@@ -504,6 +504,15 @@
       "title": "허구연 KBO 총재, 재일동포 야구인 장훈씨 추도식 참석 - 연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85eVl0RjFwMlZ3dEpxMHZzYXhCMGRvdnlVcmZ4UkpReGxqcXphR2tLczVoS2IwR1pTaThTa0JLcGFMWkZvSzlwLVMyR3Q5YVNxM2ZLZVFaWm5BelXSAWBBVV95cUxPS2UtR204ZnJNNk1pOXdnSDdXM1lma1pXY3cxVGhhRU5CSzBBSlZ4VEZ0Z3VuOXV6bExoTFZVem85RDVGMUozUUVycWNxcjJWZ2t0Sk0wV05JWVNPVGxJai0?oc=5",
       "date": "2026-12-11T06:25:07+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "뉴시스",
+      "kind": "언론 보도 모음",
+      "title": "허구연 KBO 총재, 일본 도쿄돔 찾아 故 장훈 추도식 참석 - 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zRGJqRTk1bzhMM1FTcUYwWDZhTHpVQ2FmR29kU3U0Q1JIS3VuTmRma0swMHZHMFl0VUlnSzc5cFhRUnlldm5KY2Ixc041MWRqN21YUnVnZUxQNFRMVEtJStIBeEFVX3lxTE4yVmV3a1gxVWx3RmlNS3ZxZ1Z5OTAydDdiWDY4RllvcDVtazJOYk9KLTFBYzBva1gzbzh4U1pQTlVKN1BEMWFJMGFkTjFtekxUQlhsM05nNFJRUjhGMmF4cnM5MHM2MkxLNnVMbm04SVpMNjlBLVViTA?oc=5",
+      "date": "2026-12-11T05:44:11+00:00"
     },
     {
       "league": "KBO",
@@ -567,15 +576,6 @@
       "title": "'연봉 3배 껑충'→KBO 1위 우뚝…왕옌청 성공기에 대만 열광, \"또 다른 해외 진출 길 열었다\" - 조선일보",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTk1QRzJ5cGhMaHlZdXBRQlhKaGtobm51VDU5VDE2Qy1lcFk4bDQ3T1IyYVJ6YTMyYXNoM1JpUGpabXhQU3FteVkwZ3NvYlJBTE52cFdVOC14WEotMEg5dGcwTU1xaHRnRUllTzRwZGRYYXMxbU9yd3NvYkY1dWE2bS01bw?oc=5",
       "date": "2026-12-10T03:26:31+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "스포츠조선",
-      "kind": "언론 보도 모음",
-      "title": "美매체, 한미일 각기 다른 야구문화 조명…KBO리그 'K팝식 응원+ABS' 문화 현상→'투수 질적 공백 너무 커' 지적 - 스포츠조선",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB5MW1iclNSN1h3RUlCclp0TFBGbVdtaHZyUHRoYmhpM2Q1OUVTQm1hUXQ0bmJLU1VpVnlUbzFUampKZXdrcmlFNVBfblhxb2RHRW5uSzBDdXp5MEhqbXI4cWNPLVNiMEhNTFRmSmRUQ25xaW5SYXJibmc5OTRmZw?oc=5",
-      "date": "2026-12-10T00:38:52+00:00"
     },
     {
       "league": "MLB",
