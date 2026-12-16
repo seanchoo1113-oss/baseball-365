@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-16T09:14:57.519823+00:00",
+  "updated": "2026-12-16T11:05:16.319191+00:00",
   "items": [
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "부산일보",
+      "kind": "언론 보도 모음",
+      "title": "롯데, 연봉 상위 40명에 109억 지출… 10개 구단 중 7위 - 부산일보",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9xZkllZEN0eDJGYWdMWnI3Mnd4cWRGTnU2c0NZMTBkY1Y5b2RScTNHcGwyLTR5bGF4SHdkRHlXNU5pUjhJcnFHbG1pX2RuLXRsLUZrNnRWNlNIdzZuQWxyMk5DQTdBWWlHTVNmaGRnUFMzUFc5Q1c2U2lrbw?oc=5",
+      "date": "2026-12-16T09:27:24+00:00"
+    },
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
@@ -8,7 +17,7 @@
       "kind": "언론 보도 모음",
       "title": "롯데 34년 무관, 각본 같은 승리··· 2026 KBO 올해의 장면들 [경기장의 안과 밖] - 시사IN",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XNldnUVRBemRIN3ZiWS14bG1NRjRQU2J3b3dUNDdabl9JZTA1RUx1NU82RFF1NmJDN2tTX29pMlo0cDV1dHFUUXBVMG5MX2t0dlBiM0UxdU5LRWk1QS1VM0hOaTdOUkx2a1E?oc=5",
-      "date": "2026-12-16T06:17:56+00:00"
+      "date": "2026-12-16T09:18:36+00:00"
     },
     {
       "league": "MLB",
@@ -292,15 +301,6 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "머니투데이",
-      "kind": "언론 보도 모음",
-      "title": "KBO, 트레이닝 센터 시설 구축 사업자 선정 입찰 - 머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12ZXowTjBYVU9vYk0zUzRXMlM4R0RLY0ZGUkZCdXBONUVLLTIxaDVwWUQ0OUZiQm5VMng2MW5kUUNRTjRZV0dxX2FsNy12MDJhTmhlc3pVdzBnSXZSSWhwZ01JM2NRbFh4RUHSAW9BVV95cUxPcGM4TVFhMXNVbVBNdWhQbGN1UUNKeDJLcTJMX29FckVpenpkUlo5NVF2LUlWdXVfZlN5eUhPNVoxQzNqQ2Y2Y3RYMG83OEdTN2ZEdnd0OWNXSHlHQWxQX2JjR09RV3JGOFpmYnFrdGM?oc=5",
-      "date": "2026-12-15T08:37:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "뉴스핌",
       "kind": "언론 보도 모음",
       "title": "[프로야구] '137억 LG·48억 키움' 선수단 연봉 격차 88억원…내년부터 하한액 도입 - 뉴스핌",
@@ -481,6 +481,15 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "주간한국",
+      "kind": "언론 보도 모음",
+      "title": "구자욱, ‘308억원’ 받고 SSG 랜더스로…KBO 뒤흔든 FA이적史 - 주간한국",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YS0pxSTkwb21MSzNjMmY2Y2RTd1M2TlVwUGhsUElidlo1eHBSS3dWbURoSk4yWXRtSjY2OTFaT2xMNE1aS21mcmR5eHVQd0JUUjgyOXlMTmhyUERqT0d3WXZaNnpzM2VOZVZOYzU0b0LSAXRBVV95cUxNYkNNb0dWR29zNnFaTnFpZmNudkNsTVJucUJmVTBtZ08zdHpQeUk3Uk12dlE1anRoTzRsX19nMHVqUXNPWnhsT1V1Xy10aG1zRVFnelY1RnR5NktxT01LcUwxc0RVUjhwTGJKS3d5M1ZLZkdsSA?oc=5",
+      "date": "2026-12-11T09:00:16+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "뉴스핌",
       "kind": "언론 보도 모음",
       "title": "[프로야구] KBO 허구연 총재, 故 장훈 추도식 후 NPB 커미셔너와 만나 양국 야구발전 논의 - 뉴스핌",
@@ -558,15 +567,6 @@
       "title": "[프로야구] KBO, 박근찬 사무총장 연임 의결…2029년까지 임기 수행 - 뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96R3Zqa3BJRHVVNzFYQWpXNmRWenRhdjN0eFctYkJ2QmNjR0dNVkxoZTMwNk5IQnVJeWZ0TjNxTnJzaWpnSWZ4eHFGN290REdqelc1LTgwaDAzMEo2?oc=5",
       "date": "2026-12-10T09:38:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "연합뉴스",
-      "kind": "언론 보도 모음",
-      "title": "KBO 이사회, 박근찬 사무총장 연임 의결 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BbDRDWm1vOWNkYUFoaHBWNVdzVTRyNk40dDVTVlRjSUZzUGtnb2xRdncwdXQ2SDYzbDZmVVZEOVdab1FoMTJwZ0x6Y2lMNTZEVVl6NjVTU2ZpWGPSAWBBVV95cUxPSkNzakdfeUtheHJOaTBDSkU4dG9tU2xyX3VrT2dwRDVwTlIwV1hFSzZlNkc4NmVIcEhONkVVMnlfWFhYTVNMbGozWHJjOXJ6OWJpYTk0bWlib2lBUGdkcmk?oc=5",
-      "date": "2026-12-10T06:06:24+00:00"
     },
     {
       "league": "KBO",
