@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-17T13:19:14.820828+00:00",
+  "updated": "2026-12-17T15:01:47.210463+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "The Opener: Labor Talks, Player Chat, Sanoja",
+      "url": "https://www.mlbtraderumors.com/2026/12/the-opener-labor-talks-player-chat-sanoja.html",
+      "date": "2026-12-17T14:42:49+00:00"
+    },
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
@@ -22,11 +31,11 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "조선일보",
+      "publisher": "머니투데이",
       "kind": "언론 보도 모음",
-      "title": "‘일본은 어떻게 괴물 투수를 키우나’ KBO, 日 전문기관과 손잡았다…부산에 육성 시설 구축 - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOLVl6bnZab3pOdXEzdVIwVWx6Z2xhTy1GUmVGVUxRbTRHR2lxeDVRQVRzTjJQb294ZEl0UVVpa2hRc2RhZ2tJSjU4N25kVGVKZkdvTHItSS1GbEUzWS16b25hVkk2MjlfY2U0VF9qa1Z4NUR4bjdRcnhycVB0Z29PMjE0bw?oc=5",
-      "date": "2026-12-17T07:40:11+00:00"
+      "title": "KBO, 2027년 비디오 판독센터 운영 대행사 공개 입찰... 잠실야구장 이전 시스템 구축 포함 - 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PS05FRWhvbWRhcFZzdjZ6SC1ONUM5QVBiRHduNkxyVl9yYm9jRGRiQ0tyMTBwcmxfYjJxX3RtTEZPWEZGOVhNNG1MMDVqSzZld25hNEFTVUllclhRTWNucEtWYndlTFdmRGfSAW9BVV95cUxOMFN5WGpob2lqdkN3SEtPX1NvZ2FPRnpBR21wbEY2cHR4ME1yTUlMNkhMZlBGeDB1bTQxYU56Rjk4M1I3eld1UmRUcEFIVlZYb19kT0h2WXlGSVZkVnNiTkZrY0FtVEU3R3hQTl9lSFE?oc=5",
+      "date": "2026-12-17T08:03:53+00:00"
     },
     {
       "league": "KBO",
@@ -342,15 +351,6 @@
       "title": "Cubs Notes: Rotation, Ramírez, Shaw, Bullpen",
       "url": "https://www.mlbtraderumors.com/2026/12/cubs-notes-rotation-ramirez-shaw-bullpen.html",
       "date": "2026-12-15T23:44:43+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Re-Evaluating Brandon Lowe’s Market",
-      "url": "https://www.mlbtraderumors.com/2026/12/brandon-lowe-rumors-pirates-three-year-offer-54-million-rays-twins.html",
-      "date": "2026-12-15T22:30:02+00:00"
     },
     {
       "league": "MLB",
