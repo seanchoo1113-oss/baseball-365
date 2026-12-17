@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-17T09:06:43.036845+00:00",
+  "updated": "2026-12-17T10:58:29.087557+00:00",
   "items": [
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "뉴스핌",
+      "kind": "언론 보도 모음",
+      "title": "[프로야구] KBO, 일본 넥스트 베이스와 업무협약…스포츠 과학 기반 선수 육성 - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBrUU4tMVU3bWVKM0N4X0puLWZFRkZaNV9WazY2dGJjamUyMjA0dU5UUTlyYWNUajlVX0JVUklVbnk2T3hJV3FQZDZ6WFE2ZV95STAxQW15VXBNcldK?oc=5",
+      "date": "2026-12-17T10:07:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "한국연예스포츠신문",
+      "kind": "언론 보도 모음",
+      "title": "KBO, 일본 넥스트 베이스와 손잡고 과학적 선수 육성 나선다 - 한국연예스포츠신문",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16YmNQUnFaYWYtN0t5U3pCSXl2aFZhbHNicERVeUkxQnNzdnN4bkNiLXBpS3lvaUdKemVxOHVJR3VJbVNUYjk4YUtfREMzQmE2cTdQZFAzM0p4UG1Xb01wUzFnS1lqRVh3MEE?oc=5",
+      "date": "2026-12-17T08:15:00+00:00"
+    },
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
@@ -9,6 +27,15 @@
       "title": "‘일본은 어떻게 괴물 투수를 키우나’ KBO, 日 전문기관과 손잡았다…부산에 육성 시설 구축 - 조선일보",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOLVl6bnZab3pOdXEzdVIwVWx6Z2xhTy1GUmVGVUxRbTRHR2lxeDVRQVRzTjJQb294ZEl0UVVpa2hRc2RhZ2tJSjU4N25kVGVKZkdvTHItSS1GbEUzWS16b25hVkk2MjlfY2U0VF9qa1Z4NUR4bjdRcnhycVB0Z29PMjE0bw?oc=5",
       "date": "2026-12-17T07:40:11+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "전남일보|진일보",
+      "kind": "언론 보도 모음",
+      "title": "KBO, 일본 넥스트 베이스와 손잡고 과학적 선수 육성 나선다 - 전남일보|진일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaSFVtS3NjNXQtajA4MWZjWE5GcFU0WENqSTJ1SXNJWnpnSXo5cEVzN0wzOXpNUHktc183cmRZU29qQzkwUWxaUHZ2SUdQY3FmeXFYeXAyZ3g0RlJKaU5pTWNRWjQ4RWN2d2w2bWs0Yw?oc=5",
+      "date": "2026-12-17T07:32:41+00:00"
     },
     {
       "league": "KBO",
@@ -36,15 +63,6 @@
       "title": "Poll: The Best Current MLB Ballpark",
       "url": "https://www.mlbtraderumors.com/2026/12/poll-the-best-current-mlb-ballpark.html",
       "date": "2026-12-17T03:59:31+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "Chosunbiz",
-      "kind": "언론 보도 모음",
-      "title": "소년원에 나타난 KBO 총재와 홈런왕…야구로 새로운 인생 응원한다, 전국 10개 소년원 지원 - Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdVVfSjd4ZTkxenBlWnpGVzJheGoyTHlLalg1bVJKUEY5dGNSQ2FrZUJLMTVmWEZnMXlfbG9NZmN2UzVPRWl2NDZKTDhjT0pMUFhGZzRDM0o2Y1dsV1lVa2x5QjBBQ01WU3BuNEpvN2xGSHU3NjhSclFReWNEX1dCVXNnMNIBlwFBVV95cUxPSWRxckJBQXJ4eDlnVUptZnE5dVltd3BtRzU0RkQ1WVpsSE9PUkZDbDFpcHRnd2kxYXNtYVFjYnY5MFVSR3k4NEdWczQwUk0zV2lrMXhwZkxIRGdrSkV3UkhCMTh3bW4talRLQk5zUE9IVTFhMklJUUF0UjQ5VU5XWFd4Tzh5RGpWSzZkbUotMjZsVVdNS2Rv?oc=5",
-      "date": "2026-12-17T03:40:00+00:00"
     },
     {
       "league": "KBO",
@@ -461,15 +479,6 @@
       "date": "2026-12-13T05:55:00+00:00"
     },
     {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "유스연합",
-      "kind": "언론 보도 모음",
-      "title": "KBO, 야구심판 5년마다 보수교육…내년부터 재교육 의무화 - 유스연합",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yU1pzN1UyVm5mMWFQQ0t0cU56VllGRVI0ZDRSWGNfN1JPUF9kVUIzQXgwUGpVN3p4RzROV01qNjhIbWNfbFY4aTV0NjhESHdlWTY4?oc=5",
-      "date": "2026-12-13T01:50:50+00:00"
-    },
-    {
       "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
@@ -558,15 +567,6 @@
       "title": "'미친' 야구 인기 속, 피어오르는 10구단→12구단...안그래도 수준 떨어진다는데 말입니다 - 조선일보",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOc2hqUXBvbWtqdVJpZmpYdC1hS21sTUctT0p6b1AxV0JvTzRwSkkxbDZMUDhtNEVBZlRhc1hWOWZfUXp5RU5JblprYjVtVGNNR25LZGVrVjBPMENoaFh3YWRsMXdrYXllelUyWXR6OVZzRWQzaHlYdDBHTmwyYzc3b09Naw?oc=5",
       "date": "2026-12-10T23:01:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "뉴스핌",
-      "kind": "언론 보도 모음",
-      "title": "[프로야구] KBO, 박근찬 사무총장 연임 의결…2029년까지 임기 수행 - 뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96R3Zqa3BJRHVVNzFYQWpXNmRWenRhdjN0eFctYkJ2QmNjR0dNVkxoZTMwNk5IQnVJeWZ0TjNxTnJzaWpnSWZ4eHFGN290REdqelc1LTgwaDAzMEo2?oc=5",
-      "date": "2026-12-10T09:38:00+00:00"
     },
     {
       "league": "MLB",
