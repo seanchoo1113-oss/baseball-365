@@ -1,6 +1,51 @@
 {
-  "updated": "2026-12-17T02:59:41.454418+00:00",
+  "updated": "2026-12-17T05:01:38.405401+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Poll: The Best Current MLB Ballpark",
+      "url": "https://www.mlbtraderumors.com/2026/12/poll-the-best-current-mlb-ballpark.html",
+      "date": "2026-12-17T03:59:31+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "머니투데이",
+      "kind": "언론 보도 모음",
+      "title": "소년원에 나타난 KBO 총재와 홈런왕…야구로 새로운 인생 응원한다, 전국 10개 소년원 지원 - 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZSlhuVEItbXhPdUxqd0g2X2RiQzAwN3oydTdmM0kwTkdUclJvQXVoekRfTTZEdk5MdDZBNTRJVVNpRHdXNHRYNWxiYnpWQnduZXlmSzRSdFVVYWlUaEZDc1phTW56OTJWUEHSAW9BVV95cUxPTF9mcV81RlJkczhNcWFRMVFyLWhzUkM2RXhkVVJqb2lVRTBHUG1HTmo4RThTdUpwU1ZkOUFZU2tDb0tGQW4wN1pqT1paNGh1cHpJSzZyNWtiUVB2N2Vwbkh4Z2h5Skd0ak81ZE1fVEU?oc=5",
+      "date": "2026-12-17T03:40:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Tigers To Sign John Rooney To Minor League Deal",
+      "url": "https://www.mlbtraderumors.com/2026/12/tigers-to-sign-john-rooney-to-minor-league-deal.html",
+      "date": "2026-12-17T03:15:06+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Dodger Stadium transforms into winter wonderland for morning of fun, giving",
+      "url": "https://www.mlb.com/news/dodgers-host-holiday-party-for-los-angeles-students",
+      "date": "2026-12-17T03:10:51+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "The Man: Chase Utley's top 10 moments",
+      "url": "https://www.mlb.com/news/chase-utley-top-career-moments",
+      "date": "2026-12-17T02:32:00+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -47,15 +92,6 @@
       "date": "2026-12-16T22:18:00+00:00"
     },
     {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "조선일보",
-      "kind": "언론 보도 모음",
-      "title": "두산 초대박 소식! 진짜 이정후 전 동료 영입하나→ML 87G 우완 KBO행 임박 \"비벤스, 韓구단과 계약 체결했다\" - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMVQ3N2lma1NGaFZHbFgzRUx5ZVNhc3RFcm1UQ2g2UGJtbkNnMnFYOHpJX2dBUEtqcHpUQ3VnRlY1VXU3VXU4VE90WkxESXZ4Z1JGaENaRDNMUXJIY2Y4alAyOEJPR01uVGlyeUhJOVl4aGNPVGRJM0w4Y3p3R0p4UUQ1OA?oc=5",
-      "date": "2026-12-16T21:11:00+00:00"
-    },
-    {
       "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
@@ -87,18 +123,18 @@
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
-      "title": "Pullovers, polyester and pennants: Boston's bold '70s look",
-      "url": "https://www.mlb.com/news/red-sox-1970s-pullover-uniforms-history",
-      "date": "2026-12-16T19:30:00+00:00"
+      "title": "Onion shares 3 key reasons for decision to join White Sox booth",
+      "url": "https://www.mlb.com/news/connor-onion-on-joining-white-sox-broadcast",
+      "date": "2026-12-16T19:51:48+00:00"
     },
     {
       "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Poll: The Best Current MLB Ballpark",
-      "url": "https://www.mlbtraderumors.com/2026/12/poll-the-best-current-mlb-ballpark.html",
-      "date": "2026-12-16T19:11:31+00:00"
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Pullovers, polyester and pennants: Boston's bold '70s look",
+      "url": "https://www.mlb.com/news/red-sox-1970s-pullover-uniforms-history",
+      "date": "2026-12-16T19:30:00+00:00"
     },
     {
       "league": "MLB",
@@ -130,11 +166,20 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "OSEN",
+      "publisher": "머니투데이",
       "kind": "언론 보도 모음",
-      "title": "\"야구 말고 다른 일도 하는데…\" KBO 최초! 한화 방출 투수 제2의 인생, 이탈리아 야구 기적 이어간다 - OSEN",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5QMkk1MlRGbE9vUmFmZngzbE5GUElWdmpEdXFYaUtsM0c2YVNTRlBwYjYySjJsQUwxNFpwZGtGNzlLTnJYNmZJT0JneGJWWmVPWXgw?oc=5",
+      "title": "\"야구 말고 다른 일도 하는데…\" KBO 최초! 한화 방출 투수 제2의 인생, 이탈리아 야구 기적 이어간다 - 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wTzVKcjgyWHVXbjFReHZheUI4Wk9iMzQ2b29DakZVN2UydjMwQWFQQ3VGbFBXR1JWejVtZ2RxSUZuVVJOczdodS1seVhFYzFCWmFRLWw5bV8yS2ZuQy1xMFJianlERjJETWfSAW9BVV95cUxOblZ4RkpqNXRFMVBWOVZ6MGFHcTlMRk1ZYU1MUVVMMzZpUE5fS2RaQm9HYlVkUG5IU29MaTU1b1NGM0FmRlhpcGNtV0NtN29pUmpzVmxpbjYxbHBKY2tpQjdQTGhpdURmMG5WR3Bud28?oc=5",
       "date": "2026-12-16T16:17:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Lou Brock's record-breaking '74 season was aided by ... an injury?",
+      "url": "https://www.mlb.com/news/lou-brock-set-stolen-base-record-1974",
+      "date": "2026-12-16T16:09:58+00:00"
     },
     {
       "league": "MLB",
@@ -153,6 +198,15 @@
       "title": "The Opener: Guerrero, Rockies Announcers, Player Chat",
       "url": "https://www.mlbtraderumors.com/2026/12/the-opener-guerrero-rockies-announcers-player-chat.html",
       "date": "2026-12-16T14:43:37+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "The best baseball players born on Dec. 17",
+      "url": "https://www.mlb.com/news/baseball-birthdays-for-december-17",
+      "date": "2026-12-16T09:20:00+00:00"
     },
     {
       "league": "KBO",
@@ -255,15 +309,6 @@
     },
     {
       "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Chris Bassitt Plans To Continue Playing",
-      "url": "https://www.mlbtraderumors.com/2026/12/chris-bassitt-plans-to-continue-playing.html",
-      "date": "2026-12-15T21:30:08+00:00"
-    },
-    {
-      "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
@@ -326,15 +371,6 @@
       "date": "2026-12-15T11:42:00+00:00"
     },
     {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "The best baseball players born on Dec. 16",
-      "url": "https://www.mlb.com/news/baseball-birthdays-for-december-16",
-      "date": "2026-12-15T09:34:00+00:00"
-    },
-    {
       "league": "KBO",
       "source": "Google 뉴스 검색",
       "publisher": "MBC 뉴스",
@@ -382,6 +418,15 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "KBS 뉴스",
+      "kind": "언론 보도 모음",
+      "title": "프로야구 전 구단 ‘샐러리캡’ 준수…키움은 48억으로 최하위 - KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Cc0pBQjFLSnNKeXpjNS1OcVZhcGlGdENkeDJzQjREeTlmVFJ4REhWbnNQMmUyVWVnODJ4LWVGU0N5ZWI5WXhEeDl2RV9YaTJsY1lJU0MwWU1xM2c?oc=5",
+      "date": "2026-12-15T08:18:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "뉴스핌",
       "kind": "언론 보도 모음",
       "title": "[프로야구] '137억 LG·48억 키움' 선수단 연봉 격차 88억원…내년부터 하한액 도입 - 뉴스핌",
@@ -396,42 +441,6 @@
       "title": "NPB 방출 후 독립야구 MVP, 이젠 KBO 도전하는 SSG 아쿼 이와시타 “난치병 극복하고 142구 완봉승,... - 스포츠경향",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBdllVUWc3Zng0Z1ZyZFE0Z0ZjYmp6ZjlyT3U3SXNSSDVNdmFGWEIzRVFLUkFNcVZWTG1PNnBWdFNlN2FrVzV4VnRiUG82cGhaUlB5dFkyREZZVkcta0HSAWNBVV95cUxNZUIxU1hvcF9nOVNoY1ZvRS1DLU91Smw4d1ZjSElaRkhlVHByd0kyU3ltQU9MY1c0MnJQdW9nVjRTSWswaXZLekY4aWVZVTJTWDN4MlllQ243Mk01R3I5cHJNbnc?oc=5",
       "date": "2026-12-15T05:37:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "The 2027 HOF candidates were involved in HOW many no-hitters?!",
-      "url": "https://www.mlb.com/news/2027-hall-of-fame-ballot-no-hitters",
-      "date": "2026-12-15T03:00:09+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Trophy from inaugural WPBL championship makes its way to Cooperstown",
-      "url": "https://www.mlb.com/news/women-s-pro-baseball-league-trophy-in-hall-of-fame",
-      "date": "2026-12-14T23:27:43+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "His curveball was a perfect pitch. Now he's going for perfect pitch on 'The Voice'",
-      "url": "https://www.mlb.com/news/adam-wainwright-the-voice-celebrity-contestant",
-      "date": "2026-12-14T16:34:51+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Mariano Rivera and Barry Bonds faced off one time. Here's what happened",
-      "url": "https://www.mlb.com/news/mariano-rivera-vs-barry-bonds-one-career-matchup-june-8-2002",
-      "date": "2026-12-14T15:23:32+00:00"
     },
     {
       "league": "KBO",
@@ -465,27 +474,9 @@
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
-      "title": "How I missed White Sox perfection -- twice",
-      "url": "https://www.mlb.com/news/scott-merkin-missed-mark-buehrle-philip-humber-perfect-games",
-      "date": "2026-12-12T23:58:37+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
       "title": "Best moment of Bell's career? A life-changing $1 million grand slam",
       "url": "https://www.mlb.com/news/jay-bell-grand-slam-helps-fan-win-contest-promotion",
       "date": "2026-12-12T15:47:30+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "다나와 자동차",
-      "kind": "언론 보도 모음",
-      "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼 - 다나와 자동차",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBDeEIzS3J5bTdVQkpTckVIcFJ2cXg2aXBwLTlQTG85NXVYTC1jajVQNFFTeUhiQWhGNHRmdDdEbTExcGdqM0U1Rm4xcEs3Z0hJWkpnZmNWUmpUMkNB?oc=5",
-      "date": "2026-12-11T19:03:33+00:00"
     },
     {
       "league": "KBO",
@@ -544,6 +535,15 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "스타뉴스",
+      "kind": "언론 보도 모음",
+      "title": "'1200만 관중 시대' KBO 야구게임 사업권 주인은? KBO, 2027~2029년 게임 라이선스 사업 대행사 공개 모집 - 스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCWGNUeXZZSTFYY2dNbnNteHQ0SkRfMDlYcU5tY2dZdW1QenlyZ0U2dU1xVm1MUE90MGlZRGNyQXdfYmpVYk9CUUx3eVV1SExHdkxhVUMxZG5mbDdKZTAwQ2V3WXJ6TURMTUc0SEhEU0VmcTltaEE?oc=5",
+      "date": "2026-12-11T02:20:43+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "조선일보",
       "kind": "언론 보도 모음",
       "title": "'미친' 야구 인기 속, 피어오르는 10구단→12구단...안그래도 수준 떨어진다는데 말입니다 - 조선일보",
@@ -569,13 +569,13 @@
       "date": "2026-12-10T09:38:00+00:00"
     },
     {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "조선일보",
-      "kind": "언론 보도 모음",
-      "title": "'연봉 3배 껑충'→KBO 1위 우뚝…왕옌청 성공기에 대만 열광, \"또 다른 해외 진출 길 열었다\" - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTk1QRzJ5cGhMaHlZdXBRQlhKaGtobm51VDU5VDE2Qy1lcFk4bDQ3T1IyYVJ6YTMyYXNoM1JpUGpabXhQU3FteVkwZ3NvYlJBTE52cFdVOC14WEotMEg5dGcwTU1xaHRnRUllTzRwZGRYYXMxbU9yd3NvYkY1dWE2bS01bw?oc=5",
-      "date": "2026-12-10T03:26:31+00:00"
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Australian Baseball League now available on MLB.TV",
+      "url": "https://www.mlb.com/news/australian-baseball-league-on-mlb-tv-for-2026-27-season",
+      "date": "2026-12-02T05:30:00+00:00"
     },
     {
       "league": "MLB",
