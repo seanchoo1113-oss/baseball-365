@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-17T15:01:47.210463+00:00",
+  "updated": "2026-12-17T16:59:09.941900+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Rangers, Michael Stefanic Agree To Minor League Deal",
+      "url": "https://www.mlbtraderumors.com/2026/12/rangers-sign-michael-stefanic-infielder-minors.html",
+      "date": "2026-12-17T16:07:38+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -342,15 +351,6 @@
       "title": "Who will be the No. 1 prospect in each system one year from now?",
       "url": "https://www.mlb.com/news/predicting-each-team-s-top-prospect-at-end-of-2027",
       "date": "2026-12-16T00:00:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Cubs Notes: Rotation, Ramírez, Shaw, Bullpen",
-      "url": "https://www.mlbtraderumors.com/2026/12/cubs-notes-rotation-ramirez-shaw-bullpen.html",
-      "date": "2026-12-15T23:44:43+00:00"
     },
     {
       "league": "MLB",
