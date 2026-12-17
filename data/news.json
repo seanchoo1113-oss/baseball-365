@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-17T01:22:47.686386+00:00",
+  "updated": "2026-12-17T02:59:41.454418+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Nationals To Hire Kevin Torres As Catching Coordinator",
+      "url": "https://www.mlbtraderumors.com/2026/12/nationals-to-hire-kevin-torres-as-catching-coordinator.html",
+      "date": "2026-12-17T01:29:53+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB.com",
@@ -261,15 +270,6 @@
       "title": "Rays take big steps toward ballpark groundbreaking",
       "url": "https://www.mlb.com/news/rays-take-steps-toward-breaking-ground-on-new-stadium",
       "date": "2026-12-15T20:46:21+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "MLBTR Demographic Poll: Age",
-      "url": "https://www.mlbtraderumors.com/2026/12/mlbtr-demographic-poll-age.html",
-      "date": "2026-12-15T18:36:47+00:00"
     },
     {
       "league": "MLB",
