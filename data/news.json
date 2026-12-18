@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T10:58:16.423540+00:00",
+  "updated": "2026-12-18T13:15:23.384704+00:00",
   "items": [
     {
       "league": "KBO",
@@ -20,6 +20,15 @@
       "date": "2026-12-18T06:39:59+00:00"
     },
     {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "한겨레",
+      "kind": "언론 보도 모음",
+      "title": "프로야구, 내년 3월20일 막 올린다…역대 가장 이른 개막 - 한겨레",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PM18yUnpGVDFpVjJtWmlWamhXQzd3X3JuLUEzc19BNTR3SHFDYVJQNk9sLWozUHFyYTllMnlaQW1nQ0dUeVhud2JEOG1xX0tpYTlnQUdUTFYzT2ctQzJCQm9GNG1PMzA?oc=5",
+      "date": "2026-12-18T05:39:00+00:00"
+    },
+    {
       "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
@@ -31,11 +40,20 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "뉴시스",
+      "publisher": "톱스타뉴스",
       "kind": "언론 보도 모음",
-      "title": "2027 프로야구, 역대 가장 이른 3월20일 개막…류지현 감독, 친정 LG와 격돌 - 뉴시스",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE40c1MtQndOMjFsQ2h1cGoyMml1blFNbzNWNFctWDNXRXItZGlBeUdHOTUyZE1VWlBsWjVLbE1zQ1dkekd3MUlGOEdhcmtDajBSYTRmZXFZNm5WdWJjdl9NRnBXRTUxQXJTNnR6VGE0QlFoRXVhV0k0Y9IBeEFVX3lxTE40c1MtQndOMjFsQ2h1cGoyMml1blFNbzNWNFctWDNXRXItZGlBeUdHOTUyZE1VWlBsWjVLbE1zQ1dkekd3MUlGOEdhcmtDajBSYTRmZXFZNm5WdWJjdl9NRnBXRTUxQXJTNnR6VGE0QlFoRXVhV0k0Yw?oc=5",
-      "date": "2026-12-18T05:13:05+00:00"
+      "title": "KBO, 2027 프로야구 3월 20일 역대 최조기 개막…정규시즌 720경기 편성 - 톱스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9nMTNmb0JPYTM5OVB5Mkt4bWFUQ0kzSHVDRjZITlYtSGF3LWJZbVhRY2hkODlrT0ZaQmQzVF9Ud3d0bWJpLVBEczR2RHVZek1SOTMteGlJNW41dnlRSXJPUllRQnJmVVFEQ3E3TE9IMWdDZw?oc=5",
+      "date": "2026-12-18T05:20:04+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "연합뉴스",
+      "kind": "언론 보도 모음",
+      "title": "46돌 맞는 2027 프로야구, 역대 가장 이른 3월 20일 개막 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TQnF4aWNGMWZ4NDkxZXA5eGw4eWo5c2VLWEZTcV9HZ2RneXlGRm1QcEJ1WUdoVXFzV0gtZ3p2ZnJjRVVwX043dnRRWW9sV0NKYnRCMVJIWTlsVTTSAWBBVV95cUxNVUpnT3c2Qm5rdmlIMjBsSWowZGM4R1pwYWdvZDRzSkp2YTRNUEw1UkZtU3pyaHJCVjVIZExHTHZjRWRfVkF5aXJEMFJnX1JzSFR2S3ZqMjBFQnV1LUpNVEg?oc=5",
+      "date": "2026-12-18T05:07:30+00:00"
     },
     {
       "league": "MLB",
@@ -283,6 +301,15 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "스타뉴스",
+      "kind": "언론 보도 모음",
+      "title": "KBO, 2027년 비디오 판독센터 운영 대행사 공개 입찰... 잠실야구장 이전 시스템 구축 포함 - 스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11ZEJ2RGRrUEZGdDRXNkpjelB5cERhaXdCSzFPczdtQXlJT3VLVDRJN0VGUnVHUFVVRW9WZFlzMkRCUnN2cFZNeURRZTlEOXNTeVdaMDI3elh0TTNQSVRhWnFCWklnV0hZWW42UVRIYkFpLWJkYmc?oc=5",
+      "date": "2026-12-17T08:03:53+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "전남일보|진일보",
       "kind": "언론 보도 모음",
       "title": "KBO, 일본 넥스트 베이스와 손잡고 과학적 선수 육성 나선다 - 전남일보|진일보",
@@ -472,15 +499,6 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "MBC 뉴스",
-      "kind": "언론 보도 모음",
-      "title": "프로야구 LG, 연봉 상위 40명에 137억 최다 지출··전 구단 상한액 준수 - MBC 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBpLV9feG5nZHprVWdSOTNkWlBOZmhzTGxjS29EUDUwOXp3NEd0aHViOFAwNTNNek45QXI3ZHltREs5TEktMGdDdDIxUl8wc0doMkNsS0xXU01yaHlIOTZnUWNVWVhTbklzcFJ5Q25lVTB5Q0Utdm1F0gF3QVVfeXFMT2h4TEhsUnNWOC01X2t6S2tDMWRFVmlzNWZFQlE0VVNtTkE5NzVGY0o3YUJTT1NCTDYzSmczNk9Qd1pWUXoyU1g1eGE0Q3JEMkp1bzg0ZE55TE1NeWlKYXhsUGVoVE1nblQ5X3hUcEQ4VGVKN1dQZm8?oc=5",
-      "date": "2026-12-15T09:22:06+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "머니투데이",
       "kind": "언론 보도 모음",
       "title": "[포토]'함께 아마야구 꿈의 구장을 만들어가요!' 허구연 KBO 총재 - 머니투데이",
@@ -494,15 +512,6 @@
       "kind": "언론 보도 모음",
       "title": "[사진]'2026 야구·소프트볼인의 밤' 축사하는 KBO - 조선일보",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ040VFdyOUJEVWlwTTdWbjAzbk8zaGozdjVtSEhkM2gxU25qRDdfdG94dlI2TFZjYm9QWERIbkg2ZE1iY2t1SWRma2szdFY4QWlTY25nWXJ1THM0bWxIdEdER2ZKZEhPQzBuNVRxNDUtQlR6enUzY1MzX19YUm5EeHpnX1RMZXJa?oc=5",
-      "date": "2026-12-15T09:09:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "Chosunbiz",
-      "kind": "언론 보도 모음",
-      "title": "[사진]'2026 야구·소프트볼인의 밤' 축사하는 KBO - Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYTVCZ2lwVkFOMTJDYkJmQURLbDdVQjMya2RzYXB4WmMxVWVRdVJkVEZsV1NHakYxUkRfX0lBMHBhWnBkUUVBVmpWbElnRlBQWFhyUWpyNmw5R25KTUlBNFFINUNCS0NQUFlUTDlzdjJlQW41cHQtMmsxY3Zad0cyOUVhd3lfcEZs0gGcAUFVX3lxTE44b3RDMkdhOFdfLXR0X2V2akVqS0RlOHlaOWdnVTl0U1hmMjBkZXd2ZWkzOWZFSXdxcFllaHA3X0dxaExtT05DbzNneDNiMS1ENElFN1hULWVPbkJ4SlJFN0RvTkZGUF92enBwN21EUE1JVjhUMW5ua3JMbTVRTjlWQmlvYVJUZEZlZFhWSm9YdE92a09kQVRUTHJfdA?oc=5",
       "date": "2026-12-15T09:09:00+00:00"
     },
     {
@@ -558,15 +567,6 @@
       "title": "Best moment of Bell's career? A life-changing $1 million grand slam",
       "url": "https://www.mlb.com/news/jay-bell-grand-slam-helps-fan-win-contest-promotion",
       "date": "2026-12-12T15:47:30+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "다나와 자동차",
-      "kind": "언론 보도 모음",
-      "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼 - 다나와 자동차",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBDeEIzS3J5bTdVQkpTckVIcFJ2cXg2aXBwLTlQTG85NXVYTC1jajVQNFFTeUhiQWhGNHRmdDdEbTExcGdqM0U1Rm4xcEs3Z0hJWkpnZmNWUmpUMkNB?oc=5",
-      "date": "2026-12-11T19:03:33+00:00"
     },
     {
       "league": "MLB",
