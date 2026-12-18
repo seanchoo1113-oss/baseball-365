@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-18T01:21:24.369130+00:00",
+  "updated": "2026-12-18T03:01:02.024151+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Babe Ruth's 'Called Shot' is still debated today",
+      "url": "https://www.mlb.com/news/john-thorn-on-babe-ruth-called-shot",
+      "date": "2026-12-18T01:31:34+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Phillies Sign Johnathan Rodriguez To Minor League Deal",
+      "url": "https://www.mlbtraderumors.com/2026/12/phillies-sign-johnathan-rodriguez-to-minor-league-deal.html",
+      "date": "2026-12-18T01:27:45+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -9,6 +27,15 @@
       "title": "KBO League’s KT Wiz Re-Sign Sam Hilliard, Davis Daniel",
       "url": "https://www.mlbtraderumors.com/2026/12/kbo-leagues-kt-wiz-re-sign-sam-hilliard-davis-daniel.html",
       "date": "2026-12-18T00:33:56+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Mets' Kids Holiday Party features gifts, cheer and some familiar faces",
+      "url": "https://www.mlb.com/news/mets-host-2026-kids-holiday-party",
+      "date": "2026-12-18T00:26:14+00:00"
     },
     {
       "league": "KBO",
@@ -157,6 +184,15 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "머니투데이",
+      "kind": "언론 보도 모음",
+      "title": "KBO, 2027년 비디오 판독센터 운영 대행사 공개 입찰... 잠실야구장 이전 시스템 구축 포함 - 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PS05FRWhvbWRhcFZzdjZ6SC1ONUM5QVBiRHduNkxyVl9yYm9jRGRiQ0tyMTBwcmxfYjJxX3RtTEZPWEZGOVhNNG1MMDVqSzZld25hNEFTVUllclhRTWNucEtWYndlTFdmRGfSAW9BVV95cUxOMFN5WGpob2lqdkN3SEtPX1NvZ2FPRnpBR21wbEY2cHR4ME1yTUlMNkhMZlBGeDB1bTQxYU56Rjk4M1I3eld1UmRUcEFIVlZYb19kT0h2WXlGSVZkVnNiTkZrY0FtVEU3R3hQTl9lSFE?oc=5",
+      "date": "2026-12-17T08:03:53+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "전남일보|진일보",
       "kind": "언론 보도 모음",
       "title": "KBO, 일본 넥스트 베이스와 손잡고 과학적 선수 육성 나선다 - 전남일보|진일보",
@@ -171,6 +207,15 @@
       "title": "KBO, 일본 넥스트베이스와 트레이닝센터 구축·운영 업무협약 - 연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2UC1SZ2owMTlrZ1llcUxuYWtYUkNLR3JLeGN0R3VaZ3hPdEdueDdjQWhSSjV5dUtmdldoTmZkeFh4cnpwMl9MZGtzeGI4V0JWRm5YM2ZNNmJ3dVnSAWBBVV95cUxQVVpObHhEdFFvUkI2WlpROWtJMks4MXNabWZDYW04MHZNUkNva0hYWXRzTFZjaFRWeDNOM0ZjWWVFQkFENDBLaGd4NUNwcW1QZmNwWkU5NG9BYzBQLUhHN1I?oc=5",
       "date": "2026-12-17T06:07:28+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "MHN스포츠",
+      "kind": "언론 보도 모음",
+      "title": "[오피셜]'야구 바이오메카닉스?' 이제 일본까지 안 가도 됩니다…KBO, 넥스트 베이스와 업무 협약으로 구단 부담 줄였다 - MHN스포츠",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pVFU4YjZtc24yN2tyeXNKTTVwaW96eEdiUENMRUtGNG5FVV9RQ2ctbGlibElNQmtiTWFUSFRvY1QxQndHWVo3S20yTjhQOF80aFltMnk0WHNMWHFpa1ZNX1RWYw?oc=5",
+      "date": "2026-12-17T06:00:01+00:00"
     },
     {
       "league": "KBO",
@@ -243,15 +288,6 @@
       "title": "The youngest ranked pitching prospect in each farm system",
       "url": "https://www.mlb.com/news/youngest-ranked-pitching-prospect-on-each-team-2026",
       "date": "2026-12-17T00:23:15+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Yanquiel Fernández To Sign With NPB’s Hiroshima Carp",
-      "url": "https://www.mlbtraderumors.com/2026/12/yanquiel-fernandez-to-sign-with-npbs-hiroshima-carp.html",
-      "date": "2026-12-16T23:44:48+00:00"
     },
     {
       "league": "MLB",
@@ -342,24 +378,6 @@
       "title": "The best baseball players born on Dec. 17",
       "url": "https://www.mlb.com/news/baseball-birthdays-for-december-17",
       "date": "2026-12-16T09:20:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "D.C. Council approves $410M in bonds for Nationals Park upgrades",
-      "url": "https://www.mlb.com/news/nationals-park-renovations-approved-2026",
-      "date": "2026-12-16T02:54:53+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Familiar face returns as Mariners set '27 coaching staff",
-      "url": "https://www.mlb.com/news/mariners-2027-coaching-staff",
-      "date": "2026-12-16T02:11:53+00:00"
     },
     {
       "league": "KBO",
@@ -506,6 +524,15 @@
       "date": "2026-12-13T05:55:00+00:00"
     },
     {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "유스연합",
+      "kind": "언론 보도 모음",
+      "title": "KBO, 야구심판 5년마다 보수교육…내년부터 재교육 의무화 - 유스연합",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yU1pzN1UyVm5mMWFQQ0t0cU56VllGRVI0ZDRSWGNfN1JPUF9kVUIzQXgwUGpVN3p4RzROV01qNjhIbWNfbFY4aTV0NjhESHdlWTY4?oc=5",
+      "date": "2026-12-13T01:50:50+00:00"
+    },
+    {
       "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
@@ -513,6 +540,15 @@
       "title": "Best moment of Bell's career? A life-changing $1 million grand slam",
       "url": "https://www.mlb.com/news/jay-bell-grand-slam-helps-fan-win-contest-promotion",
       "date": "2026-12-12T15:47:30+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "다나와 자동차",
+      "kind": "언론 보도 모음",
+      "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼 - 다나와 자동차",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBDeEIzS3J5bTdVQkpTckVIcFJ2cXg2aXBwLTlQTG85NXVYTC1jajVQNFFTeUhiQWhGNHRmdDdEbTExcGdqM0U1Rm4xcEs3Z0hJWkpnZmNWUmpUMkNB?oc=5",
+      "date": "2026-12-11T19:03:33+00:00"
     },
     {
       "league": "KBO",
@@ -531,42 +567,6 @@
       "title": "허구연 KBO 총재, 재일동포 야구인 장훈씨 추도식 참석 - 연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85eVl0RjFwMlZ3dEpxMHZzYXhCMGRvdnlVcmZ4UkpReGxqcXphR2tLczVoS2IwR1pTaThTa0JLcGFMWkZvSzlwLVMyR3Q5YVNxM2ZLZVFaWm5BelXSAWBBVV95cUxPS2UtR204ZnJNNk1pOXdnSDdXM1lma1pXY3cxVGhhRU5CSzBBSlZ4VEZ0Z3VuOXV6bExoTFZVem85RDVGMUozUUVycWNxcjJWZ2t0Sk0wV05JWVNPVGxJai0?oc=5",
       "date": "2026-12-11T06:25:07+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "세계일보",
-      "kind": "언론 보도 모음",
-      "title": "KBO, 야구 심판 5년마다 보수교육 의무화…게임 라이선스 사업 입찰도 - 세계일보",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBsWUF0cnlPelNkUGdlZ1NpYjZkVGd3OWNEc0syc1E4LU0wcFN2cWdyU2Y2MEFxNmltTFQ1MkU5MHlqU2Z4TzZHVXhXNXBaS3QzLTFCYXlJclHSAVRBVV95cUxQRFNRLVBqajI5VUp5RXJkdk1HWllQMWIzZmpCTDVnS0NZdFFFSVBDZ2MzYmN4RjRXU29RUURFajdUZUJaMndRLWlKODJjRGIwZ1dCMXA?oc=5",
-      "date": "2026-12-11T02:39:11+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "머니투데이",
-      "kind": "언론 보도 모음",
-      "title": "'야구심판 전문성 높인다' KBO, KBSA·명지전문대와 함께 2027년 첫 보수교육 과정 신설 - 머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00c3RhdElTb2dRdDVlZmx6djI2UDRoR2c0N19GamZPV3VMekxndk1qd3l6bjVuS0hWM1hrb2lLLXl0UldXemR4cFY1OWhGNmhyX1luYzNRMWVDR2Q3T3VkS3dVeUUzMll1SHfSAW9BVV95cUxQbFE3SnhQZUtqTFl6ZVpxSFcyZGNNcUd5V3R5SzlLZDJzZlFoenBaaVpXX01RdlVncl9fWHBaSHpybFNPZWpCSkdYWFVpcE9zSEVLdkNsUS1SMUNBVWtPNURwTzRFRlREaG1uamVXVHM?oc=5",
-      "date": "2026-12-11T02:31:05+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "머니투데이",
-      "kind": "언론 보도 모음",
-      "title": "'1200만 관중 시대' KBO 야구게임 사업권 주인은? KBO, 2027~2029년 게임 라이선스 사업 대행사 공개 모집 - 머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BNkFKS3d2bUJONC1iZGV5aVh0WDA5UW12SUd0LVpnSTB1Mk51a0lwblBWbmtFOWFJQ2NBb3RzUzdfdmJBN19OeEhCanRaWm1MbWtfSHd5NTloX0U5TzAwX1ZfaUlaNHFUNnfSAW9BVV95cUxOUGY4TU5oamtwU0FLdEIyWmpFMDVVNWViOFNJMGdOZ0Y1MTBNRlJKcFVmWkRXeDZEMlRlZmZfb0tic1BtckdpLVpobjRkUXB1bmw5X1owNHlJcXBkWldDclRqeUE5SWZLeGVmVXlfUk0?oc=5",
-      "date": "2026-12-11T02:20:43+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "스타뉴스",
-      "kind": "언론 보도 모음",
-      "title": "'1200만 관중 시대' KBO 야구게임 사업권 주인은? KBO, 2027~2029년 게임 라이선스 사업 대행사 공개 모집 - 스타뉴스",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCWGNUeXZZSTFYY2dNbnNteHQ0SkRfMDlYcU5tY2dZdW1QenlyZ0U2dU1xVm1MUE90MGlZRGNyQXdfYmpVYk9CUUx3eVV1SExHdkxhVUMxZG5mbDdKZTAwQ2V3WXJ6TURMTUc0SEhEU0VmcTltaEE?oc=5",
-      "date": "2026-12-11T02:20:43+00:00"
     },
     {
       "league": "MLB",
