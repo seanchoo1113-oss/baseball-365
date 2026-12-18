@@ -1,6 +1,60 @@
 {
-  "updated": "2026-12-18T05:01:49.018072+00:00",
+  "updated": "2026-12-18T07:26:22.303714+00:00",
   "items": [
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "포커스타임즈",
+      "kind": "언론 보도 모음",
+      "title": "2027 프로야구 3월 20일 개막…잠실 대체구장 첫 경기는 한화-LG - 포커스타임즈",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tbHJZWGh3TUNjX0pLbFF2ZE5oUEJWY0lqNFRKOUVzeTFZZmhlVW1xX084aXNGZWZLOHF4SWFvSHVOOEYyZk85OXpKc3UzdTVBWWxSWmd0ZjE?oc=5",
+      "date": "2026-12-18T06:39:59+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "NFL legend Marv Levy has unique place in Cubs history with WS attendance feat",
+      "url": "https://www.mlb.com/news/marv-levy-cubs-fandom-world-series-attendance",
+      "date": "2026-12-18T05:25:24+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "뉴시스",
+      "kind": "언론 보도 모음",
+      "title": "2027 프로야구, 역대 가장 이른 3월20일 개막…류지현 감독, 친정 LG와 격돌 - 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE40c1MtQndOMjFsQ2h1cGoyMml1blFNbzNWNFctWDNXRXItZGlBeUdHOTUyZE1VWlBsWjVLbE1zQ1dkekd3MUlGOEdhcmtDajBSYTRmZXFZNm5WdWJjdl9NRnBXRTUxQXJTNnR6VGE0QlFoRXVhV0k0Y9IBeEFVX3lxTE40c1MtQndOMjFsQ2h1cGoyMml1blFNbzNWNFctWDNXRXItZGlBeUdHOTUyZE1VWlBsWjVLbE1zQ1dkekd3MUlGOEdhcmtDajBSYTRmZXFZNm5WdWJjdl9NRnBXRTUxQXJTNnR6VGE0QlFoRXVhV0k0Yw?oc=5",
+      "date": "2026-12-18T05:13:05+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "연합뉴스",
+      "kind": "언론 보도 모음",
+      "title": "46돌 맞는 2027 프로야구, 역대 가장 이른 3월 20일 개막 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1VSmdPdzZCbmt2aUgyMGxJajBkYzhHWnBhZ29kNHNKSnZhNE1QTDVSRm1TenJockJWNUhkTEdMdmNFZF9WQXlpckQwUmdfUnNIVHZLdmoyMEVCdXUtSk1USNIBYEFVX3lxTE1VSmdPdzZCbmt2aUgyMGxJajBkYzhHWnBhZ29kNHNKSnZhNE1QTDVSRm1TenJockJWNUhkTEdMdmNFZF9WQXlpckQwUmdfUnNIVHZLdmoyMEVCdXUtSk1USA?oc=5",
+      "date": "2026-12-18T05:07:30+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Jocko Maxwell, the forgotten sports broadcasting great",
+      "url": "https://www.mlb.com/news/jocko-maxwell-first-black-radio-sports-broadcaster",
+      "date": "2026-12-18T05:03:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "15 Ty Cobb facts baseball fans should know",
+      "url": "https://www.mlb.com/news/ty-cobb-amazing-facts-and-stats",
+      "date": "2026-12-18T05:01:00+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB.com",
@@ -9,6 +63,15 @@
       "title": "Each team's rep(s) on the 2027 Hall of Fame ballot",
       "url": "https://www.mlb.com/news/2027-hall-of-fame-candidates-for-each-team",
       "date": "2026-12-18T05:00:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "뉴스핌",
+      "kind": "언론 보도 모음",
+      "title": "[프로야구] 2027시즌 KBO 내년 3월 20일 대구·수원·광주·잠실·문학 개막전 - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBIM0tMdVlOSUFDa3M3Zlk2VW5fUXUxVTRjalZjbnF3dDdOclRQRzdpdl9ydTZpT2VYX3VNYzVQOTJWc01YT0NUVGd5eVNPZVZSM2U3ZHRra2hMd3BS?oc=5",
+      "date": "2026-12-18T04:42:00+00:00"
     },
     {
       "league": "MLB",
@@ -173,6 +236,15 @@
       "date": "2026-12-17T14:42:49+00:00"
     },
     {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "The best baseball players born on Dec. 18",
+      "url": "https://www.mlb.com/news/baseball-birthdays-for-december-18",
+      "date": "2026-12-17T13:08:00+00:00"
+    },
+    {
       "league": "KBO",
       "source": "Google 뉴스 검색",
       "publisher": "뉴스핌",
@@ -180,15 +252,6 @@
       "title": "[프로야구] KBO, 일본 넥스트 베이스와 업무협약…스포츠 과학 기반 선수 육성 - 뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBrUU4tMVU3bWVKM0N4X0puLWZFRkZaNV9WazY2dGJjamUyMjA0dU5UUTlyYWNUajlVX0JVUklVbnk2T3hJV3FQZDZ6WFE2ZV95STAxQW15VXBNcldK?oc=5",
       "date": "2026-12-17T10:07:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "시사IN",
-      "kind": "언론 보도 모음",
-      "title": "롯데 34년 무관, 각본 같은 승리··· 2026 KBO 올해의 장면들 [경기장의 안과 밖] - 시사IN",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XNldnUVRBemRIN3ZiWS14bG1NRjRQU2J3b3dUNDdabl9JZTA1RUx1NU82RFF1NmJDN2tTX29pMlo0cDV1dHFUUXBVMG5MX2t0dlBiM0UxdU5LRWk1QS1VM0hOaTdOUkx2a1E?oc=5",
-      "date": "2026-12-17T09:57:13+00:00"
     },
     {
       "league": "KBO",
@@ -216,24 +279,6 @@
       "title": "KBO, 일본 넥스트 베이스와 손잡고 과학적 선수 육성 나선다 - 전남일보|진일보",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaSFVtS3NjNXQtajA4MWZjWE5GcFU0WENqSTJ1SXNJWnpnSXo5cEVzN0wzOXpNUHktc183cmRZU29qQzkwUWxaUHZ2SUdQY3FmeXFYeXAyZ3g0RlJKaU5pTWNRWjQ4RWN2d2w2bWs0Yw?oc=5",
       "date": "2026-12-17T07:32:41+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "연합뉴스",
-      "kind": "언론 보도 모음",
-      "title": "KBO, 일본 넥스트베이스와 트레이닝센터 구축·운영 업무협약 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2UC1SZ2owMTlrZ1llcUxuYWtYUkNLR3JLeGN0R3VaZ3hPdEdueDdjQWhSSjV5dUtmdldoTmZkeFh4cnpwMl9MZGtzeGI4V0JWRm5YM2ZNNmJ3dVnSAWBBVV95cUxQVVpObHhEdFFvUkI2WlpROWtJMks4MXNabWZDYW04MHZNUkNva0hYWXRzTFZjaFRWeDNOM0ZjWWVFQkFENDBLaGd4NUNwcW1QZmNwWkU5NG9BYzBQLUhHN1I?oc=5",
-      "date": "2026-12-17T06:07:28+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "MHN스포츠",
-      "kind": "언론 보도 모음",
-      "title": "[오피셜]'야구 바이오메카닉스?' 이제 일본까지 안 가도 됩니다…KBO, 넥스트 베이스와 업무 협약으로 구단 부담 줄였다 - MHN스포츠",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pVFU4YjZtc24yN2tyeXNKTTVwaW96eEdiUENMRUtGNG5FVV9RQ2ctbGlibElNQmtiTWFUSFRvY1QxQndHWVo3S20yTjhQOF80aFltMnk0WHNMWHFpa1ZNX1RWYw?oc=5",
-      "date": "2026-12-17T06:00:01+00:00"
     },
     {
       "league": "KBO",
@@ -297,15 +342,6 @@
       "title": "The youngest ranked pitching prospect in each farm system",
       "url": "https://www.mlb.com/news/youngest-ranked-pitching-prospect-on-each-team-2026",
       "date": "2026-12-17T00:23:15+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Blue Jays' 9 international signings span 3 continents",
-      "url": "https://www.mlb.com/news/blue-jays-2026-international-signings",
-      "date": "2026-12-16T22:18:00+00:00"
     },
     {
       "league": "MLB",
@@ -380,15 +416,6 @@
       "date": "2026-12-16T16:09:58+00:00"
     },
     {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "The best baseball players born on Dec. 17",
-      "url": "https://www.mlb.com/news/baseball-birthdays-for-december-17",
-      "date": "2026-12-16T09:20:00+00:00"
-    },
-    {
       "league": "KBO",
       "source": "Google 뉴스 검색",
       "publisher": "매일신문",
@@ -411,15 +438,6 @@
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
-      "title": "Phillies announce personnel moves in player development department",
-      "url": "https://www.mlb.com/news/phillies-make-changes-to-player-development-staff",
-      "date": "2026-12-15T17:44:53+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
       "title": "Italy's Classic run is inspiring country's baseball future",
       "url": "https://www.mlb.com/news/team-italy-s-classic-run-makes-big-impact-back-home",
       "date": "2026-12-15T17:40:45+00:00"
@@ -432,15 +450,6 @@
       "title": "Piazza hit many impressive HRs in LA, but only one quite like this",
       "url": "https://www.mlb.com/news/mike-piazza-hits-home-run-out-of-dodger-stadium",
       "date": "2026-12-15T15:26:32+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Cleveland weathered the storm when snow disrupted start of 2007 season",
-      "url": "https://www.mlb.com/news/snow-postponed-start-of-cleveland-2007-season-at-progressive-field",
-      "date": "2026-12-15T13:59:55+00:00"
     },
     {
       "league": "KBO",
@@ -560,15 +569,6 @@
       "date": "2026-12-11T07:34:00+00:00"
     },
     {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "연합뉴스",
-      "kind": "언론 보도 모음",
-      "title": "허구연 KBO 총재, 재일동포 야구인 장훈씨 추도식 참석 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85eVl0RjFwMlZ3dEpxMHZzYXhCMGRvdnlVcmZ4UkpReGxqcXphR2tLczVoS2IwR1pTaThTa0JLcGFMWkZvSzlwLVMyR3Q5YVNxM2ZLZVFaWm5BelXSAWBBVV95cUxPS2UtR204ZnJNNk1pOXdnSDdXM1lma1pXY3cxVGhhRU5CSzBBSlZ4VEZ0Z3VuOXV6bExoTFZVem85RDVGMUozUUVycWNxcjJWZ2t0Sk0wV05JWVNPVGxJai0?oc=5",
-      "date": "2026-12-11T06:25:07+00:00"
-    },
-    {
       "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
@@ -587,10 +587,5 @@
       "date": "2026-12-02T05:30:00+00:00"
     }
   ],
-  "errors": [
-    {
-      "source": "Google 뉴스 검색",
-      "message": "HTTP Error 429: Too Many Requests"
-    }
-  ]
+  "errors": []
 }
