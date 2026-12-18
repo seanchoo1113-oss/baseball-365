@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-18T13:15:23.384704+00:00",
+  "updated": "2026-12-18T14:59:38.980438+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "The Opener: Labor Meeting, Skenes, Player Chat",
+      "url": "https://www.mlbtraderumors.com/2026/12/the-opener-labor-meeting-skenes-player-chat.html",
+      "date": "2026-12-18T14:57:51+00:00"
+    },
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
@@ -20,15 +29,6 @@
       "date": "2026-12-18T06:39:59+00:00"
     },
     {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "한겨레",
-      "kind": "언론 보도 모음",
-      "title": "프로야구, 내년 3월20일 막 올린다…역대 가장 이른 개막 - 한겨레",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PM18yUnpGVDFpVjJtWmlWamhXQzd3X3JuLUEzc19BNTR3SHFDYVJQNk9sLWozUHFyYTllMnlaQW1nQ0dUeVhud2JEOG1xX0tpYTlnQUdUTFYzT2ctQzJCQm9GNG1PMzA?oc=5",
-      "date": "2026-12-18T05:39:00+00:00"
-    },
-    {
       "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
@@ -40,11 +40,11 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "톱스타뉴스",
+      "publisher": "뉴시스",
       "kind": "언론 보도 모음",
-      "title": "KBO, 2027 프로야구 3월 20일 역대 최조기 개막…정규시즌 720경기 편성 - 톱스타뉴스",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9nMTNmb0JPYTM5OVB5Mkt4bWFUQ0kzSHVDRjZITlYtSGF3LWJZbVhRY2hkODlrT0ZaQmQzVF9Ud3d0bWJpLVBEczR2RHVZek1SOTMteGlJNW41dnlRSXJPUllRQnJmVVFEQ3E3TE9IMWdDZw?oc=5",
-      "date": "2026-12-18T05:20:04+00:00"
+      "title": "2027 프로야구, 역대 가장 이른 3월20일 개막…류지현 감독, 친정 LG와 격돌 - 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE40c1MtQndOMjFsQ2h1cGoyMml1blFNbzNWNFctWDNXRXItZGlBeUdHOTUyZE1VWlBsWjVLbE1zQ1dkekd3MUlGOEdhcmtDajBSYTRmZXFZNm5WdWJjdl9NRnBXRTUxQXJTNnR6VGE0QlFoRXVhV0k0Y9IBeEFVX3lxTE40c1MtQndOMjFsQ2h1cGoyMml1blFNbzNWNFctWDNXRXItZGlBeUdHOTUyZE1VWlBsWjVLbE1zQ1dkekd3MUlGOEdhcmtDajBSYTRmZXFZNm5WdWJjdl9NRnBXRTUxQXJTNnR6VGE0QlFoRXVhV0k0Yw?oc=5",
+      "date": "2026-12-18T05:13:05+00:00"
     },
     {
       "league": "KBO",
@@ -292,24 +292,6 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "머니투데이",
-      "kind": "언론 보도 모음",
-      "title": "KBO, 2027년 비디오 판독센터 운영 대행사 공개 입찰... 잠실야구장 이전 시스템 구축 포함 - 머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PS05FRWhvbWRhcFZzdjZ6SC1ONUM5QVBiRHduNkxyVl9yYm9jRGRiQ0tyMTBwcmxfYjJxX3RtTEZPWEZGOVhNNG1MMDVqSzZld25hNEFTVUllclhRTWNucEtWYndlTFdmRGfSAW9BVV95cUxOMFN5WGpob2lqdkN3SEtPX1NvZ2FPRnpBR21wbEY2cHR4ME1yTUlMNkhMZlBGeDB1bTQxYU56Rjk4M1I3eld1UmRUcEFIVlZYb19kT0h2WXlGSVZkVnNiTkZrY0FtVEU3R3hQTl9lSFE?oc=5",
-      "date": "2026-12-17T08:03:53+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "스타뉴스",
-      "kind": "언론 보도 모음",
-      "title": "KBO, 2027년 비디오 판독센터 운영 대행사 공개 입찰... 잠실야구장 이전 시스템 구축 포함 - 스타뉴스",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11ZEJ2RGRrUEZGdDRXNkpjelB5cERhaXdCSzFPczdtQXlJT3VLVDRJN0VGUnVHUFVVRW9WZFlzMkRCUnN2cFZNeURRZTlEOXNTeVdaMDI3elh0TTNQSVRhWnFCWklnV0hZWW42UVRIYkFpLWJkYmc?oc=5",
-      "date": "2026-12-17T08:03:53+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "전남일보|진일보",
       "kind": "언론 보도 모음",
       "title": "KBO, 일본 넥스트 베이스와 손잡고 과학적 선수 육성 나선다 - 전남일보|진일보",
@@ -342,15 +324,6 @@
       "title": "소년원에 나타난 KBO 총재와 홈런왕…야구로 새로운 인생 응원한다, 전국 10개 소년원 지원 - 머니투데이",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZSlhuVEItbXhPdUxqd0g2X2RiQzAwN3oydTdmM0kwTkdUclJvQXVoekRfTTZEdk5MdDZBNTRJVVNpRHdXNHRYNWxiYnpWQnduZXlmSzRSdFVVYWlUaEZDc1phTW56OTJWUEHSAW9BVV95cUxPTF9mcV81RlJkczhNcWFRMVFyLWhzUkM2RXhkVVJqb2lVRTBHUG1HTmo4RThTdUpwU1ZkOUFZU2tDb0tGQW4wN1pqT1paNGh1cHpJSzZyNWtiUVB2N2Vwbkh4Z2h5Skd0ak81ZE1fVEU?oc=5",
       "date": "2026-12-17T03:40:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Tigers To Sign John Rooney To Minor League Deal",
-      "url": "https://www.mlbtraderumors.com/2026/12/tigers-to-sign-john-rooney-to-minor-league-deal.html",
-      "date": "2026-12-17T03:15:06+00:00"
     },
     {
       "league": "MLB",
@@ -443,15 +416,6 @@
       "date": "2026-12-16T16:17:00+00:00"
     },
     {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Lou Brock's record-breaking '74 season was aided by ... an injury?",
-      "url": "https://www.mlb.com/news/lou-brock-set-stolen-base-record-1974",
-      "date": "2026-12-16T16:09:58+00:00"
-    },
-    {
       "league": "KBO",
       "source": "Google 뉴스 검색",
       "publisher": "매일신문",
@@ -488,6 +452,15 @@
       "date": "2026-12-15T15:26:32+00:00"
     },
     {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Cleveland weathered the storm when snow disrupted start of 2007 season",
+      "url": "https://www.mlb.com/news/snow-postponed-start-of-cleveland-2007-season-at-progressive-field",
+      "date": "2026-12-15T13:59:55+00:00"
+    },
+    {
       "league": "KBO",
       "source": "Google 뉴스 검색",
       "publisher": "대전일보",
@@ -495,6 +468,15 @@
       "title": "KBO 리그, 프로야구 연봉킹 구단은 어디? - 대전일보",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0yM2U5NjkxRVB1YXd0Z2d3OFc1WWwtOHRIT2dTWUlOMXFKekVweUI1V1V3Wnl3OUhTTndvRG1HNm1QUWg3aWdCZGNwRTZ5Q2FHVGcyajBMZDdLRDdCSzZ1d3M1ZEpfVmhYMzZEZk5Kc9IBc0FVX3lxTE8xeWVMTGtNY1NqWXNxaER2R3F3MlpRNVdtTmxkY0cwbVpqcXRhdC04Z3pMTkF0YndPSlFaMlJTTWFhOG5ldE5iTnJlNUxUSnhzR1BVandRUTNBS0ZMQnZpT3YyTWowTVVyek1BQmpPR3hrQjQ?oc=5",
       "date": "2026-12-15T11:42:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "MBC 뉴스",
+      "kind": "언론 보도 모음",
+      "title": "프로야구 LG, 연봉 상위 40명에 137억 최다 지출··전 구단 상한액 준수 - MBC 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBpLV9feG5nZHprVWdSOTNkWlBOZmhzTGxjS29EUDUwOXp3NEd0aHViOFAwNTNNek45QXI3ZHltREs5TEktMGdDdDIxUl8wc0doMkNsS0xXU01yaHlIOTZnUWNVWVhTbklzcFJ5Q25lVTB5Q0Utdm1F0gF3QVVfeXFMT2h4TEhsUnNWOC01X2t6S2tDMWRFVmlzNWZFQlE0VVNtTkE5NzVGY0o3YUJTT1NCTDYzSmczNk9Qd1pWUXoyU1g1eGE0Q3JEMkp1bzg0ZE55TE1NeWlKYXhsUGVoVE1nblQ5X3hUcEQ4VGVKN1dQZm8?oc=5",
+      "date": "2026-12-15T09:22:06+00:00"
     },
     {
       "league": "KBO",
@@ -512,6 +494,15 @@
       "kind": "언론 보도 모음",
       "title": "[사진]'2026 야구·소프트볼인의 밤' 축사하는 KBO - 조선일보",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ040VFdyOUJEVWlwTTdWbjAzbk8zaGozdjVtSEhkM2gxU25qRDdfdG94dlI2TFZjYm9QWERIbkg2ZE1iY2t1SWRma2szdFY4QWlTY25nWXJ1THM0bWxIdEdER2ZKZEhPQzBuNVRxNDUtQlR6enUzY1MzX19YUm5EeHpnX1RMZXJa?oc=5",
+      "date": "2026-12-15T09:09:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "Chosunbiz",
+      "kind": "언론 보도 모음",
+      "title": "[사진]'2026 야구·소프트볼인의 밤' 축사하는 KBO - Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYTVCZ2lwVkFOMTJDYkJmQURLbDdVQjMya2RzYXB4WmMxVWVRdVJkVEZsV1NHakYxUkRfX0lBMHBhWnBkUUVBVmpWbElnRlBQWFhyUWpyNmw5R25KTUlBNFFINUNCS0NQUFlUTDlzdjJlQW41cHQtMmsxY3Zad0cyOUVhd3lfcEZs0gGcAUFVX3lxTE44b3RDMkdhOFdfLXR0X2V2akVqS0RlOHlaOWdnVTl0U1hmMjBkZXd2ZWkzOWZFSXdxcFllaHA3X0dxaExtT05DbzNneDNiMS1ENElFN1hULWVPbkJ4SlJFN0RvTkZGUF92enBwN21EUE1JVjhUMW5ua3JMbTVRTjlWQmlvYVJUZEZlZFhWSm9YdE92a09kQVRUTHJfdA?oc=5",
       "date": "2026-12-15T09:09:00+00:00"
     },
     {
@@ -567,6 +558,15 @@
       "title": "Best moment of Bell's career? A life-changing $1 million grand slam",
       "url": "https://www.mlb.com/news/jay-bell-grand-slam-helps-fan-win-contest-promotion",
       "date": "2026-12-12T15:47:30+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "다나와 자동차",
+      "kind": "언론 보도 모음",
+      "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼 - 다나와 자동차",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBDeEIzS3J5bTdVQkpTckVIcFJ2cXg2aXBwLTlQTG85NXVYTC1jajVQNFFTeUhiQWhGNHRmdDdEbTExcGdqM0U1Rm4xcEs3Z0hJWkpnZmNWUmpUMkNB?oc=5",
+      "date": "2026-12-11T19:03:33+00:00"
     },
     {
       "league": "MLB",
