@@ -1,6 +1,42 @@
 {
-  "updated": "2026-12-18T16:54:20.845969+00:00",
+  "updated": "2026-12-18T19:06:58.507047+00:00",
   "items": [
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "주간조선",
+      "kind": "언론 보도 모음",
+      "title": "일본 규약 베끼던 KBO, 이젠 일본이 배우러 온다 - 주간조선",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wQ1V6dXpMVUNMS0kwWUY1S1dvT3dlYlJfRy1QWlBFSkFidVJhcDlpRTN1cmU1aXhoMGlXeFRzd1dYSDA2eUl6MFR6b2I3UkxvTnNNazFCekZ3STZqbUpVSFFubGNCeHVEdEQw?oc=5",
+      "date": "2026-12-18T19:00:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Live Chat With Former MLB Catcher Tucker Barnhart",
+      "url": "https://www.mlbtraderumors.com/2026/12/live-chat-with-former-mlb-catcher-tucker-barnhart.html",
+      "date": "2026-12-18T18:55:02+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "How MLB Could Legally Impose A Salary Cap On The Players",
+      "url": "https://www.mlbtraderumors.com/2026/12/how-mlb-legally-impose-salary-cap.html",
+      "date": "2026-12-18T17:35:44+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Murphy discusses all things Springsteen on E Street Radio",
+      "url": "https://www.mlb.com/news/brewers-manager-pat-murphy-on-e-street-radio",
+      "date": "2026-12-18T17:20:59+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -18,6 +54,15 @@
       "title": "The night Pedro outdueled the Rocket in a Yankee Stadium classic",
       "url": "https://www.mlb.com/news/pedro-martinez-roger-clemens-2000-pitching-duel",
       "date": "2026-12-18T15:05:06+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "These are the 9 weirdest stats, games and plays from the 2026 Minor League season",
+      "url": "https://www.mlb.com/news/crooked-numbers-weirdest-moments-from-2026-minor-league-season",
+      "date": "2026-12-18T15:02:25+00:00"
     },
     {
       "league": "MLB",
@@ -291,24 +336,6 @@
     },
     {
       "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Rangers, Michael Stefanic Agree To Minor League Deal",
-      "url": "https://www.mlbtraderumors.com/2026/12/rangers-sign-michael-stefanic-infielder-minors.html",
-      "date": "2026-12-17T16:07:38+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "The Opener: Labor Talks, Player Chat, Sanoja",
-      "url": "https://www.mlbtraderumors.com/2026/12/the-opener-labor-talks-player-chat-sanoja.html",
-      "date": "2026-12-17T14:42:49+00:00"
-    },
-    {
-      "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
@@ -429,15 +456,6 @@
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
-      "title": "Pullovers, polyester and pennants: Boston's bold '70s look",
-      "url": "https://www.mlb.com/news/red-sox-1970s-pullover-uniforms-history",
-      "date": "2026-12-16T19:30:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
       "title": "Beltrán had uphill climb -- literally -- to make career-defining catch",
       "url": "https://www.mlb.com/news/carlos-beltran-makes-over-the-shoulder-catch-on-tal-s-hill",
       "date": "2026-12-16T18:31:55+00:00"
@@ -474,15 +492,6 @@
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
-      "title": "Who will be the No. 1 prospect in each system one year from now?",
-      "url": "https://www.mlb.com/news/predicting-each-team-s-top-prospect-at-end-of-2027",
-      "date": "2026-12-16T00:00:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
       "title": "Italy's Classic run is inspiring country's baseball future",
       "url": "https://www.mlb.com/news/team-italy-s-classic-run-makes-big-impact-back-home",
       "date": "2026-12-15T17:40:45+00:00"
@@ -499,11 +508,11 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "머니투데이",
+      "publisher": "Chosunbiz",
       "kind": "언론 보도 모음",
-      "title": "[포토]'함께 아마야구 꿈의 구장을 만들어가요!' 허구연 KBO 총재 - 머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSYmRmTFQyNy02cnhXRXRGU3kzZGJaQzEweDM5RTQ4dDVaUFBOVWVTT0twem01ZFBsTGlXLXFQVC1lVE1SSGNTT2Y2Z2hfT0VIaHpKSHpaeE5PQjhLelh2YWVUNTZiR2g0a0HSAW9BVV95cUxQN0t3Q3hqSF92SU53SG1ub2JWVFhvY3FqMFowU1JkVnl2MWdsZzJtSWtGM3kwN3JxdmlFaWN4NTZEQm9PSHQtNzlyeDdJRWlFNmlwTmRHT1JZenVHaE1MQmRFUTQtanNWeWczeG1OTmc?oc=5",
-      "date": "2026-12-15T09:10:24+00:00"
+      "title": "[사진]'2026 야구·소프트볼인의 밤' 축사하는 KBO - Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYTVCZ2lwVkFOMTJDYkJmQURLbDdVQjMya2RzYXB4WmMxVWVRdVJkVEZsV1NHakYxUkRfX0lBMHBhWnBkUUVBVmpWbElnRlBQWFhyUWpyNmw5R25KTUlBNFFINUNCS0NQUFlUTDlzdjJlQW41cHQtMmsxY3Zad0cyOUVhd3lfcEZs0gGcAUFVX3lxTE44b3RDMkdhOFdfLXR0X2V2akVqS0RlOHlaOWdnVTl0U1hmMjBkZXd2ZWkzOWZFSXdxcFllaHA3X0dxaExtT05DbzNneDNiMS1ENElFN1hULWVPbkJ4SlJFN0RvTkZGUF92enBwN21EUE1JVjhUMW5ua3JMbTVRTjlWQmlvYVJUZEZlZFhWSm9YdE92a09kQVRUTHJfdA?oc=5",
+      "date": "2026-12-15T09:09:00+00:00"
     },
     {
       "league": "KBO",
@@ -512,15 +521,6 @@
       "kind": "언론 보도 모음",
       "title": "[사진]'2026 야구·소프트볼인의 밤' 축사하는 KBO - 조선일보",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ040VFdyOUJEVWlwTTdWbjAzbk8zaGozdjVtSEhkM2gxU25qRDdfdG94dlI2TFZjYm9QWERIbkg2ZE1iY2t1SWRma2szdFY4QWlTY25nWXJ1THM0bWxIdEdER2ZKZEhPQzBuNVRxNDUtQlR6enUzY1MzX19YUm5EeHpnX1RMZXJa?oc=5",
-      "date": "2026-12-15T09:09:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "Chosunbiz",
-      "kind": "언론 보도 모음",
-      "title": "[사진]'2026 야구·소프트볼인의 밤' 축사하는 KBO - Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYTVCZ2lwVkFOMTJDYkJmQURLbDdVQjMya2RzYXB4WmMxVWVRdVJkVEZsV1NHakYxUkRfX0lBMHBhWnBkUUVBVmpWbElnRlBQWFhyUWpyNmw5R25KTUlBNFFINUNCS0NQUFlUTDlzdjJlQW41cHQtMmsxY3Zad0cyOUVhd3lfcEZs0gGcAUFVX3lxTE44b3RDMkdhOFdfLXR0X2V2akVqS0RlOHlaOWdnVTl0U1hmMjBkZXd2ZWkzOWZFSXdxcFllaHA3X0dxaExtT05DbzNneDNiMS1ENElFN1hULWVPbkJ4SlJFN0RvTkZGUF92enBwN21EUE1JVjhUMW5ua3JMbTVRTjlWQmlvYVJUZEZlZFhWSm9YdE92a09kQVRUTHJfdA?oc=5",
       "date": "2026-12-15T09:09:00+00:00"
     },
     {
