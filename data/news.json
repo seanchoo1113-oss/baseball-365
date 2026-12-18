@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-18T14:59:38.980438+00:00",
+  "updated": "2026-12-18T16:54:20.845969+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "KBO’s Samsung Lions Re-Sign Lewin Díaz, Ariel Jurado",
+      "url": "https://www.mlbtraderumors.com/2026/12/lewin-diaz-ariel-jurado-re-sign-kbo-samsung-lions.html",
+      "date": "2026-12-18T16:15:09+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "The night Pedro outdueled the Rocket in a Yankee Stadium classic",
+      "url": "https://www.mlb.com/news/pedro-martinez-roger-clemens-2000-pitching-duel",
+      "date": "2026-12-18T15:05:06+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -9,6 +27,15 @@
       "title": "The Opener: Labor Meeting, Skenes, Player Chat",
       "url": "https://www.mlbtraderumors.com/2026/12/the-opener-labor-meeting-skenes-player-chat.html",
       "date": "2026-12-18T14:57:51+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Broglio-for-Brock will always hold a special place in Cards lore",
+      "url": "https://www.mlb.com/news/lou-brock-for-ernie-broglio-historic-deal",
+      "date": "2026-12-18T14:16:02+00:00"
     },
     {
       "league": "KBO",
@@ -29,6 +56,15 @@
       "date": "2026-12-18T06:39:59+00:00"
     },
     {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "한겨레",
+      "kind": "언론 보도 모음",
+      "title": "프로야구, 내년 3월20일 막 올린다…역대 가장 이른 개막 - 한겨레",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PM18yUnpGVDFpVjJtWmlWamhXQzd3X3JuLUEzc19BNTR3SHFDYVJQNk9sLWozUHFyYTllMnlaQW1nQ0dUeVhud2JEOG1xX0tpYTlnQUdUTFYzT2ctQzJCQm9GNG1PMzA?oc=5",
+      "date": "2026-12-18T05:39:00+00:00"
+    },
+    {
       "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
@@ -36,6 +72,15 @@
       "title": "NFL legend Marv Levy has unique place in Cubs history with WS attendance feat",
       "url": "https://www.mlb.com/news/marv-levy-cubs-fandom-world-series-attendance",
       "date": "2026-12-18T05:25:24+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "톱스타뉴스",
+      "kind": "언론 보도 모음",
+      "title": "KBO, 2027 프로야구 3월 20일 역대 최조기 개막…정규시즌 720경기 편성 - 톱스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9nMTNmb0JPYTM5OVB5Mkt4bWFUQ0kzSHVDRjZITlYtSGF3LWJZbVhRY2hkODlrT0ZaQmQzVF9Ud3d0bWJpLVBEczR2RHVZek1SOTMteGlJNW41dnlRSXJPUllRQnJmVVFEQ3E3TE9IMWdDZw?oc=5",
+      "date": "2026-12-18T05:20:04+00:00"
     },
     {
       "league": "KBO",
@@ -292,6 +337,15 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "머니투데이",
+      "kind": "언론 보도 모음",
+      "title": "KBO, 2027년 비디오 판독센터 운영 대행사 공개 입찰... 잠실야구장 이전 시스템 구축 포함 - 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PS05FRWhvbWRhcFZzdjZ6SC1ONUM5QVBiRHduNkxyVl9yYm9jRGRiQ0tyMTBwcmxfYjJxX3RtTEZPWEZGOVhNNG1MMDVqSzZld25hNEFTVUllclhRTWNucEtWYndlTFdmRGfSAW9BVV95cUxOMFN5WGpob2lqdkN3SEtPX1NvZ2FPRnpBR21wbEY2cHR4ME1yTUlMNkhMZlBGeDB1bTQxYU56Rjk4M1I3eld1UmRUcEFIVlZYb19kT0h2WXlGSVZkVnNiTkZrY0FtVEU3R3hQTl9lSFE?oc=5",
+      "date": "2026-12-17T08:03:53+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "전남일보|진일보",
       "kind": "언론 보도 모음",
       "title": "KBO, 일본 넥스트 베이스와 손잡고 과학적 선수 육성 나선다 - 전남일보|진일보",
@@ -306,15 +360,6 @@
       "title": "투구 폼·스윙 분석해 맞춤 훈련… KBO, 기장에 ‘야구 실험실’ 연다 - 이데일리",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNGRiVzFRaGROY3Fad3NDbC1sSEFiSk8tdHdBMS01eW43OE5mR01OMzd2YTZCS3B4bThDM1J1ZTVSdlNRVFNGcV96cy01LXB0OEU5VXJHYmFvSzZrbndQOVpDNy02UVNGSGRGd1hkcnp3dGs5bDhtR3FnZnhoQUh6Uw?oc=5",
       "date": "2026-12-17T05:49:49+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Poll: The Best Current MLB Ballpark",
-      "url": "https://www.mlbtraderumors.com/2026/12/poll-the-best-current-mlb-ballpark.html",
-      "date": "2026-12-17T03:59:31+00:00"
     },
     {
       "league": "KBO",
@@ -443,24 +488,6 @@
       "date": "2026-12-15T17:40:45+00:00"
     },
     {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Piazza hit many impressive HRs in LA, but only one quite like this",
-      "url": "https://www.mlb.com/news/mike-piazza-hits-home-run-out-of-dodger-stadium",
-      "date": "2026-12-15T15:26:32+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Cleveland weathered the storm when snow disrupted start of 2007 season",
-      "url": "https://www.mlb.com/news/snow-postponed-start-of-cleveland-2007-season-at-progressive-field",
-      "date": "2026-12-15T13:59:55+00:00"
-    },
-    {
       "league": "KBO",
       "source": "Google 뉴스 검색",
       "publisher": "대전일보",
@@ -468,15 +495,6 @@
       "title": "KBO 리그, 프로야구 연봉킹 구단은 어디? - 대전일보",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0yM2U5NjkxRVB1YXd0Z2d3OFc1WWwtOHRIT2dTWUlOMXFKekVweUI1V1V3Wnl3OUhTTndvRG1HNm1QUWg3aWdCZGNwRTZ5Q2FHVGcyajBMZDdLRDdCSzZ1d3M1ZEpfVmhYMzZEZk5Kc9IBc0FVX3lxTE8xeWVMTGtNY1NqWXNxaER2R3F3MlpRNVdtTmxkY0cwbVpqcXRhdC04Z3pMTkF0YndPSlFaMlJTTWFhOG5ldE5iTnJlNUxUSnhzR1BVandRUTNBS0ZMQnZpT3YyTWowTVVyek1BQmpPR3hrQjQ?oc=5",
       "date": "2026-12-15T11:42:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "MBC 뉴스",
-      "kind": "언론 보도 모음",
-      "title": "프로야구 LG, 연봉 상위 40명에 137억 최다 지출··전 구단 상한액 준수 - MBC 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBpLV9feG5nZHprVWdSOTNkWlBOZmhzTGxjS29EUDUwOXp3NEd0aHViOFAwNTNNek45QXI3ZHltREs5TEktMGdDdDIxUl8wc0doMkNsS0xXU01yaHlIOTZnUWNVWVhTbklzcFJ5Q25lVTB5Q0Utdm1F0gF3QVVfeXFMT2h4TEhsUnNWOC01X2t6S2tDMWRFVmlzNWZFQlE0VVNtTkE5NzVGY0o3YUJTT1NCTDYzSmczNk9Qd1pWUXoyU1g1eGE0Q3JEMkp1bzg0ZE55TE1NeWlKYXhsUGVoVE1nblQ5X3hUcEQ4VGVKN1dQZm8?oc=5",
-      "date": "2026-12-15T09:22:06+00:00"
     },
     {
       "league": "KBO",
@@ -542,15 +560,6 @@
       "date": "2026-12-13T05:55:00+00:00"
     },
     {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "유스연합",
-      "kind": "언론 보도 모음",
-      "title": "KBO, 야구심판 5년마다 보수교육…내년부터 재교육 의무화 - 유스연합",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yU1pzN1UyVm5mMWFQQ0t0cU56VllGRVI0ZDRSWGNfN1JPUF9kVUIzQXgwUGpVN3p4RzROV01qNjhIbWNfbFY4aTV0NjhESHdlWTY4?oc=5",
-      "date": "2026-12-13T01:50:50+00:00"
-    },
-    {
       "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
@@ -560,13 +569,13 @@
       "date": "2026-12-12T15:47:30+00:00"
     },
     {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "다나와 자동차",
-      "kind": "언론 보도 모음",
-      "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼 - 다나와 자동차",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBDeEIzS3J5bTdVQkpTckVIcFJ2cXg2aXBwLTlQTG85NXVYTC1jajVQNFFTeUhiQWhGNHRmdDdEbTExcGdqM0U1Rm4xcEs3Z0hJWkpnZmNWUmpUMkNB?oc=5",
-      "date": "2026-12-11T19:03:33+00:00"
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Play Daily Walkoff: Trivia about your favorite team, 7 days a week",
+      "url": "https://www.mlb.com/news/daily-walkoff-trivia-about-your-favorite-team",
+      "date": "2026-12-02T05:30:00+00:00"
     },
     {
       "league": "MLB",
@@ -575,15 +584,6 @@
       "kind": "공식 매체",
       "title": "Australian Baseball League now available on MLB.TV",
       "url": "https://www.mlb.com/news/australian-baseball-league-on-mlb-tv-for-2026-27-season",
-      "date": "2026-12-02T05:30:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Play Daily Walkoff: Trivia about your favorite team, 7 days a week",
-      "url": "https://www.mlb.com/news/daily-walkoff-trivia-about-your-favorite-team",
       "date": "2026-12-02T05:30:00+00:00"
     }
   ],
