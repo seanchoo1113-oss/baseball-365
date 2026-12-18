@@ -1,6 +1,42 @@
 {
-  "updated": "2026-12-17T22:49:57.046676+00:00",
+  "updated": "2026-12-18T01:21:24.369130+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "KBO League’s KT Wiz Re-Sign Sam Hilliard, Davis Daniel",
+      "url": "https://www.mlbtraderumors.com/2026/12/kbo-leagues-kt-wiz-re-sign-sam-hilliard-davis-daniel.html",
+      "date": "2026-12-18T00:33:56+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "뉴스핌",
+      "kind": "언론 보도 모음",
+      "title": "[프로야구] KBO, 서울소년원에 티볼세트 기부…학생들의 안정적 사회 복귀 지원 - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9UYzU5UG1mNkxISjJBeGQ2QURDVnd1WVRhQ001MDhQTlZJWnUxS0ZqRTlZN01EOTVQckV0N0s0NGdLd3Q3U2NsQm9iQ0VENE1ZNTA3WjBpakxpd3NL?oc=5",
+      "date": "2026-12-18T00:24:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Red Sox To Add Andy Schatzley To Coaching Staff",
+      "url": "https://www.mlbtraderumors.com/2026/12/red-sox-to-add-andy-schatzley-to-coaching-staff.html",
+      "date": "2026-12-17T23:45:31+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Tigers Agree To Minor League Deals With Dylan Moore, Joey Estes",
+      "url": "https://www.mlbtraderumors.com/2026/12/tigers-agree-to-minor-league-deals-with-dylan-moore-joey-estes.html",
+      "date": "2026-12-17T23:18:29+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -99,6 +135,15 @@
       "title": "[프로야구] KBO, 일본 넥스트 베이스와 업무협약…스포츠 과학 기반 선수 육성 - 뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBrUU4tMVU3bWVKM0N4X0puLWZFRkZaNV9WazY2dGJjamUyMjA0dU5UUTlyYWNUajlVX0JVUklVbnk2T3hJV3FQZDZ6WFE2ZV95STAxQW15VXBNcldK?oc=5",
       "date": "2026-12-17T10:07:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "시사IN",
+      "kind": "언론 보도 모음",
+      "title": "롯데 34년 무관, 각본 같은 승리··· 2026 KBO 올해의 장면들 [경기장의 안과 밖] - 시사IN",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XNldnUVRBemRIN3ZiWS14bG1NRjRQU2J3b3dUNDdabl9JZTA1RUx1NU82RFF1NmJDN2tTX29pMlo0cDV1dHFUUXBVMG5MX2t0dlBiM0UxdU5LRWk1QS1VM0hOaTdOUkx2a1E?oc=5",
+      "date": "2026-12-17T09:57:13+00:00"
     },
     {
       "league": "KBO",
@@ -210,15 +255,6 @@
     },
     {
       "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Yankees To Re-Sign Eli Morgan To Minor League Deal",
-      "url": "https://www.mlbtraderumors.com/2026/12/yankees-to-re-sign-eli-morgan-to-minor-league-deal.html",
-      "date": "2026-12-16T22:29:18+00:00"
-    },
-    {
-      "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
@@ -246,15 +282,6 @@
     },
     {
       "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Blue Jays To Sign Rodolfo Castro To Minor League Deal",
-      "url": "https://www.mlbtraderumors.com/2026/12/blue-jays-sign-rodolfo-castro-infielder.html",
-      "date": "2026-12-16T20:29:56+00:00"
-    },
-    {
-      "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
@@ -279,15 +306,6 @@
       "title": "Beltrán had uphill climb -- literally -- to make career-defining catch",
       "url": "https://www.mlb.com/news/carlos-beltran-makes-over-the-shoulder-catch-on-tal-s-hill",
       "date": "2026-12-16T18:31:55+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Read The Transcript Of Our Live Chat With Former MLB Pitcher Luis Avilán",
-      "url": "https://www.mlbtraderumors.com/2026/12/live-chat-with-former-mlb-pitcher-luis-avilan.html",
-      "date": "2026-12-16T17:55:12+00:00"
     },
     {
       "league": "MLB",
@@ -499,15 +517,6 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "다나와 자동차",
-      "kind": "언론 보도 모음",
-      "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼 - 다나와 자동차",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBDeEIzS3J5bTdVQkpTckVIcFJ2cXg2aXBwLTlQTG85NXVYTC1jajVQNFFTeUhiQWhGNHRmdDdEbTExcGdqM0U1Rm4xcEs3Z0hJWkpnZmNWUmpUMkNB?oc=5",
-      "date": "2026-12-11T19:03:33+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "뉴스핌",
       "kind": "언론 보도 모음",
       "title": "[프로야구] KBO 허구연 총재, 故 장훈 추도식 후 NPB 커미셔너와 만나 양국 야구발전 논의 - 뉴스핌",
@@ -558,15 +567,6 @@
       "title": "'1200만 관중 시대' KBO 야구게임 사업권 주인은? KBO, 2027~2029년 게임 라이선스 사업 대행사 공개 모집 - 스타뉴스",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCWGNUeXZZSTFYY2dNbnNteHQ0SkRfMDlYcU5tY2dZdW1QenlyZ0U2dU1xVm1MUE90MGlZRGNyQXdfYmpVYk9CUUx3eVV1SExHdkxhVUMxZG5mbDdKZTAwQ2V3WXJ6TURMTUc0SEhEU0VmcTltaEE?oc=5",
       "date": "2026-12-11T02:20:43+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "조선일보",
-      "kind": "언론 보도 모음",
-      "title": "'미친' 야구 인기 속, 피어오르는 10구단→12구단...안그래도 수준 떨어진다는데 말입니다 - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOc2hqUXBvbWtqdVJpZmpYdC1hS21sTUctT0p6b1AxV0JvTzRwSkkxbDZMUDhtNEVBZlRhc1hWOWZfUXp5RU5JblprYjVtVGNNR25LZGVrVjBPMENoaFh3YWRsMXdrYXllelUyWXR6OVZzRWQzaHlYdDBHTmwyYzc3b09Naw?oc=5",
-      "date": "2026-12-10T23:01:00+00:00"
     },
     {
       "league": "MLB",
