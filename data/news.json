@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-18T03:01:02.024151+00:00",
+  "updated": "2026-12-18T05:01:49.018072+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Each team's rep(s) on the 2027 Hall of Fame ballot",
+      "url": "https://www.mlb.com/news/2027-hall-of-fame-candidates-for-each-team",
+      "date": "2026-12-18T05:00:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Skenes: “Nothing Is Off The Table” Regarding Possible Extension With Pirates",
+      "url": "https://www.mlbtraderumors.com/2026/12/paul-skenes-rumors-pirates-extension-free-agency.html",
+      "date": "2026-12-18T04:06:08+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Miles Mikolas Considering Retirement, Experimenting With Knuckleball",
+      "url": "https://www.mlbtraderumors.com/2026/12/miles-mikolas-considering-retirement-experimenting-with-knuckleball.html",
+      "date": "2026-12-18T03:21:17+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB.com",
@@ -99,15 +126,6 @@
       "title": "Each franchise's best homegrown Draft pick",
       "url": "https://www.mlb.com/news/best-draft-pick-for-every-major-league-team-c182546864",
       "date": "2026-12-17T21:15:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Skenes: “Nothing Is Off The Table” Regarding Possible Extension With Pirates",
-      "url": "https://www.mlbtraderumors.com/2026/12/paul-skenes-rumors-pirates-extension-free-agency.html",
-      "date": "2026-12-17T20:15:08+00:00"
     },
     {
       "league": "MLB",
@@ -273,15 +291,6 @@
     },
     {
       "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Nationals To Hire Kevin Torres As Catching Coordinator",
-      "url": "https://www.mlbtraderumors.com/2026/12/nationals-to-hire-kevin-torres-as-catching-coordinator.html",
-      "date": "2026-12-17T01:29:53+00:00"
-    },
-    {
-      "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
@@ -434,15 +443,6 @@
       "date": "2026-12-15T13:59:55+00:00"
     },
     {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Tigers, Red Wings help to make kids' holiday wishes come true",
-      "url": "https://www.mlb.com/news/tigers-red-wings-annual-holiday-kids-shopping-spree",
-      "date": "2026-12-15T13:52:58+00:00"
-    },
-    {
       "league": "KBO",
       "source": "Google 뉴스 검색",
       "publisher": "대전일보",
@@ -587,5 +587,10 @@
       "date": "2026-12-02T05:30:00+00:00"
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "source": "Google 뉴스 검색",
+      "message": "HTTP Error 429: Too Many Requests"
+    }
+  ]
 }
