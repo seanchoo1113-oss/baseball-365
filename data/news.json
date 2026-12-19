@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-19T16:54:00.420797+00:00",
+  "updated": "2026-12-19T18:57:31.221247+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Carlos Correa Feeling “100 Percent” In Recovery From Ankle Surgery",
+      "url": "https://www.mlbtraderumors.com/2026/12/carlos-correa-feeling-100-percent-in-recovery-from-ankle-surgery.html",
+      "date": "2026-12-19T17:44:21+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Looking back at Webb's 'Maddux' from Cy-winning '06 season",
+      "url": "https://www.mlb.com/news/brandon-webb-maddux-shutout-vs-cardinals",
+      "date": "2026-12-19T17:20:47+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -345,15 +363,6 @@
     },
     {
       "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Miles Mikolas Considering Retirement, Experimenting With Knuckleball",
-      "url": "https://www.mlbtraderumors.com/2026/12/miles-mikolas-considering-retirement-experimenting-with-knuckleball.html",
-      "date": "2026-12-18T03:21:17+00:00"
-    },
-    {
-      "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
@@ -477,15 +486,6 @@
       "title": "Beltrán had uphill climb -- literally -- to make career-defining catch",
       "url": "https://www.mlb.com/news/carlos-beltran-makes-over-the-shoulder-catch-on-tal-s-hill",
       "date": "2026-12-16T18:31:55+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "The José Bautista trade: How a minor deal created a major star",
-      "url": "https://www.mlb.com/news/impact-of-jose-bautista-trade-to-blue-jays",
-      "date": "2026-12-16T17:21:23+00:00"
     },
     {
       "league": "KBO",
