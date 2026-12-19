@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-19T18:57:31.221247+00:00",
+  "updated": "2026-12-19T20:50:51.498723+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Every holiday season, the Racing Presidents don their ballet shoes",
+      "url": "https://www.mlb.com/news/nationals-racing-presidents-dance-in-the-nutcracker",
+      "date": "2026-12-19T20:31:05+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Mike Phillips Passes Away",
+      "url": "https://www.mlbtraderumors.com/2026/12/mike-phillips-passes-away.html",
+      "date": "2026-12-19T20:23:07+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Marlins Sign Tucker Davidson, Logan Driscoll To Minor League Contracts",
+      "url": "https://www.mlbtraderumors.com/2026/12/marlins-sign-tucker-davidson-logan-driscoll-to-minor-league-contracts.html",
+      "date": "2026-12-19T19:35:38+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -18,6 +45,15 @@
       "title": "Looking back at Webb's 'Maddux' from Cy-winning '06 season",
       "url": "https://www.mlb.com/news/brandon-webb-maddux-shutout-vs-cardinals",
       "date": "2026-12-19T17:20:47+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "When Griffey hit the warehouse and stole the Derby show",
+      "url": "https://www.mlb.com/news/ken-griffey-jr-1993-home-run-derby-warehouse",
+      "date": "2026-12-19T16:44:01+00:00"
     },
     {
       "league": "MLB",
@@ -228,15 +264,6 @@
     },
     {
       "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "The Opener: Labor Meeting, Skenes, Player Chat",
-      "url": "https://www.mlbtraderumors.com/2026/12/the-opener-labor-meeting-skenes-player-chat.html",
-      "date": "2026-12-18T14:57:51+00:00"
-    },
-    {
-      "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
@@ -342,15 +369,6 @@
       "title": "[프로야구] 2027시즌 KBO 내년 3월 20일 대구·수원·광주·잠실·문학 개막전 - 뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBIM0tMdVlOSUFDa3M3Zlk2VW5fUXUxVTRjalZjbnF3dDdOclRQRzdpdl9ydTZpT2VYX3VNYzVQOTJWc01YT0NUVGd5eVNPZVZSM2U3ZHRra2hMd3BS?oc=5",
       "date": "2026-12-18T04:42:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Skenes: “Nothing Is Off The Table” Regarding Possible Extension With Pirates",
-      "url": "https://www.mlbtraderumors.com/2026/12/paul-skenes-rumors-pirates-extension-free-agency.html",
-      "date": "2026-12-18T04:06:08+00:00"
     },
     {
       "league": "KBO",
@@ -479,15 +497,6 @@
       "date": "2026-12-16T21:02:16+00:00"
     },
     {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Beltrán had uphill climb -- literally -- to make career-defining catch",
-      "url": "https://www.mlb.com/news/carlos-beltran-makes-over-the-shoulder-catch-on-tal-s-hill",
-      "date": "2026-12-16T18:31:55+00:00"
-    },
-    {
       "league": "KBO",
       "source": "Google 뉴스 검색",
       "publisher": "머니투데이",
@@ -575,15 +584,6 @@
       "kind": "공식 매체",
       "title": "Play Daily Walkoff: Trivia about your favorite team, 7 days a week",
       "url": "https://www.mlb.com/news/daily-walkoff-trivia-about-your-favorite-team",
-      "date": "2026-12-02T05:30:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Australian Baseball League now available on MLB.TV",
-      "url": "https://www.mlb.com/news/australian-baseball-league-on-mlb-tv-for-2026-27-season",
       "date": "2026-12-02T05:30:00+00:00"
     }
   ],
