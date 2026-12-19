@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-19T20:50:51.498723+00:00",
+  "updated": "2026-12-19T22:47:50.849425+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Mets To Hire Adreina Salas For Front Office Role",
+      "url": "https://www.mlbtraderumors.com/2026/12/mets-to-hire-adreina-salas-for-front-office-role.html",
+      "date": "2026-12-19T22:21:11+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "머니투데이",
+      "kind": "언론 보도 모음",
+      "title": "'왜' KBO는 꽁꽁 싸매나, MLB는 무료로 다 푸는데... 역대급 '1277만 흥행' 뛰어넘을 '韓 야구' 다음 단계는 [류선규의 비즈볼] - 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9admcwOUtqWnVERUM2dXdGeExCaDBJejhLc0xfN3JDV3hMVkRDVF9iUWdRSkFobEhBY0tzUjRPU3MzTVFPWTFQV0F0TG94WnRPdjVpdVdUQ1RPaDZlVjVFZ2RRWklSWjJoTGfSAW9BVV95cUxQaHZ0bGo2MG1KUE5HZlZ2Wlh5R2wyMFBNUTFwTTN0LTF6b3BTT29yV3FwdDJXaFpuQmVWLW9jSkpTTm5HYnNKZlI4V1ZlOHFRelUxVjJvV3N3T29qYnFjUEZxZVQ5UU1VRmoxWnpWNlU?oc=5",
+      "date": "2026-12-19T21:48:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Rangers Sign Kazuto Taguchi To Minors Contract",
+      "url": "https://www.mlbtraderumors.com/2026/12/rangers-sign-kazuto-taguchi-to-minors-contract.html",
+      "date": "2026-12-19T21:03:17+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB.com",
@@ -210,15 +237,6 @@
     },
     {
       "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "How MLB Could Legally Impose A Salary Cap On The Players",
-      "url": "https://www.mlbtraderumors.com/2026/12/how-mlb-legally-impose-salary-cap.html",
-      "date": "2026-12-18T17:35:44+00:00"
-    },
-    {
-      "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
@@ -234,15 +252,6 @@
       "title": "Choo's wild, and victorious, flock of seagulls moment",
       "url": "https://www.mlb.com/news/shin-soo-choo-2009-walk-off-single-seagulls",
       "date": "2026-12-18T17:15:52+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "KBO’s Samsung Lions Re-Sign Lewin Díaz, Ariel Jurado",
-      "url": "https://www.mlbtraderumors.com/2026/12/lewin-diaz-ariel-jurado-re-sign-kbo-samsung-lions.html",
-      "date": "2026-12-18T16:15:09+00:00"
     },
     {
       "league": "MLB",
@@ -445,15 +454,6 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "머니투데이",
-      "kind": "언론 보도 모음",
-      "title": "KBO, 2027년 비디오 판독센터 운영 대행사 공개 입찰... 잠실야구장 이전 시스템 구축 포함 - 머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PS05FRWhvbWRhcFZzdjZ6SC1ONUM5QVBiRHduNkxyVl9yYm9jRGRiQ0tyMTBwcmxfYjJxX3RtTEZPWEZGOVhNNG1MMDVqSzZld25hNEFTVUllclhRTWNucEtWYndlTFdmRGfSAW9BVV95cUxOMFN5WGpob2lqdkN3SEtPX1NvZ2FPRnpBR21wbEY2cHR4ME1yTUlMNkhMZlBGeDB1bTQxYU56Rjk4M1I3eld1UmRUcEFIVlZYb19kT0h2WXlGSVZkVnNiTkZrY0FtVEU3R3hQTl9lSFE?oc=5",
-      "date": "2026-12-17T08:03:53+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "전남일보|진일보",
       "kind": "언론 보도 모음",
       "title": "KBO, 일본 넥스트 베이스와 손잡고 과학적 선수 육성 나선다 - 전남일보|진일보",
@@ -486,15 +486,6 @@
       "title": "The youngest ranked pitching prospect in each farm system",
       "url": "https://www.mlb.com/news/youngest-ranked-pitching-prospect-on-each-team-2026",
       "date": "2026-12-17T00:23:15+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Onion? Yep, you're saying it right -- just ask his basketball broadcast partner",
-      "url": "https://www.mlb.com/news/connor-onion-on-unique-last-name-bill-raftery",
-      "date": "2026-12-16T21:02:16+00:00"
     },
     {
       "league": "KBO",
@@ -585,6 +576,15 @@
       "title": "Play Daily Walkoff: Trivia about your favorite team, 7 days a week",
       "url": "https://www.mlb.com/news/daily-walkoff-trivia-about-your-favorite-team",
       "date": "2026-12-02T05:30:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "The top moments of David Wright's stellar Mets career",
+      "url": "https://www.mlb.com/news/david-wright-top-moments",
+      "date": "2023-12-20T05:00:00+00:00"
     }
   ],
   "errors": []
