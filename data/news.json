@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-18T22:51:06.241533+00:00",
+  "updated": "2026-12-19T01:21:05.083758+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "MLB changing uniform policy for teams' local promotions",
+      "url": "https://www.mlb.com/news/mlb-uniforms-promotions",
+      "date": "2026-12-18T23:56:43+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Blue Jays Sign Alex Jackson To Minor League Deal",
+      "url": "https://www.mlbtraderumors.com/2026/12/blue-jays-sign-alex-jackson-to-minor-league-deal.html",
+      "date": "2026-12-18T23:45:10+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -81,6 +99,15 @@
       "title": "Murphy discusses all things Springsteen on E Street Radio",
       "url": "https://www.mlb.com/news/brewers-manager-pat-murphy-on-e-street-radio",
       "date": "2026-12-18T17:20:59+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Choo's wild, and victorious, flock of seagulls moment",
+      "url": "https://www.mlb.com/news/shin-soo-choo-2009-walk-off-single-seagulls",
+      "date": "2026-12-18T17:15:52+00:00"
     },
     {
       "league": "MLB",
@@ -327,15 +354,6 @@
     },
     {
       "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Is A Nolan McLean Extension Next For The Mets?",
-      "url": "https://www.mlbtraderumors.com/2026/12/is-a-nolan-mclean-extension-next-for-the-mets.html",
-      "date": "2026-12-17T22:23:50+00:00"
-    },
-    {
-      "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
@@ -420,15 +438,6 @@
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
-      "title": "Dodger Stadium transforms into winter wonderland for morning of fun, giving",
-      "url": "https://www.mlb.com/news/dodgers-host-holiday-party-for-los-angeles-students",
-      "date": "2026-12-17T03:10:51+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
       "title": "The Man: Chase Utley's top 10 moments",
       "url": "https://www.mlb.com/news/chase-utley-top-career-moments",
       "date": "2026-12-17T02:32:00+00:00"
@@ -450,15 +459,6 @@
       "title": "Onion? Yep, you're saying it right -- just ask his basketball broadcast partner",
       "url": "https://www.mlb.com/news/connor-onion-on-unique-last-name-bill-raftery",
       "date": "2026-12-16T21:02:16+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "'Operation Holiday Joy' brings cheer to San Diego military families",
-      "url": "https://www.mlb.com/news/padres-hold-holiday-event-for-military-families-in-san-diego",
-      "date": "2026-12-16T20:32:29+00:00"
     },
     {
       "league": "MLB",
