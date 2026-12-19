@@ -1,6 +1,51 @@
 {
-  "updated": "2026-12-19T02:57:54.026312+00:00",
+  "updated": "2026-12-19T04:55:32.091355+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "10 top moments from Al Kaline's career",
+      "url": "https://www.mlb.com/news/al-kaline-top-moments",
+      "date": "2026-12-19T05:05:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "The best baseball players born on Dec. 19",
+      "url": "https://www.mlb.com/news/baseball-birthdays-for-december-19",
+      "date": "2026-12-19T05:00:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Pujols, Yadi, Magglio, Encarnación, Baerga inducted into Latin Baseball HOF",
+      "url": "https://www.mlb.com/news/latin-baseball-hall-of-fame-inducts-five-new-members",
+      "date": "2026-12-19T04:34:29+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Poll: Approximately How Long Have You Been Reading MLB Trade Rumors?",
+      "url": "https://www.mlbtraderumors.com/2026/12/poll-approximately-how-long-have-you-been-reading-mlb-trade-rumors.html",
+      "date": "2026-12-19T03:59:05+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Reds Sign Three Players To Minor League Deals",
+      "url": "https://www.mlbtraderumors.com/2026/12/reds-sign-three-players-to-minor-league-deals.html",
+      "date": "2026-12-19T03:13:07+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -45,15 +90,6 @@
       "title": "MLB Mailbag: Detmers, Orioles, Braves, Jax, McClanahan",
       "url": "https://www.mlbtraderumors.com/2026/12/mlb-mailbag-detmers-orioles-braves-jax-mcclanahan.html",
       "date": "2026-12-18T21:45:04+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Poll: Approximately How Long Have You Been Reading MLB Trade Rumors?",
-      "url": "https://www.mlbtraderumors.com/2026/12/poll-approximately-how-long-have-you-been-reading-mlb-trade-rumors.html",
-      "date": "2026-12-18T20:25:05+00:00"
     },
     {
       "league": "MLB",
@@ -345,15 +381,6 @@
     },
     {
       "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Tigers Agree To Minor League Deals With Dylan Moore, Joey Estes",
-      "url": "https://www.mlbtraderumors.com/2026/12/tigers-agree-to-minor-league-deals-with-dylan-moore-joey-estes.html",
-      "date": "2026-12-17T23:18:29+00:00"
-    },
-    {
-      "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
@@ -369,15 +396,6 @@
       "title": "MLB, MLBPA hold second meeting since lockout",
       "url": "https://www.mlb.com/news/mlb-mlbpa-hold-second-meeting-since-lockout",
       "date": "2026-12-17T18:39:26+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "The best baseball players born on Dec. 18",
-      "url": "https://www.mlb.com/news/baseball-birthdays-for-december-18",
-      "date": "2026-12-17T13:08:00+00:00"
     },
     {
       "league": "KBO",
@@ -438,15 +456,6 @@
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
-      "title": "The Man: Chase Utley's top 10 moments",
-      "url": "https://www.mlb.com/news/chase-utley-top-career-moments",
-      "date": "2026-12-17T02:32:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
       "title": "The youngest ranked pitching prospect in each farm system",
       "url": "https://www.mlb.com/news/youngest-ranked-pitching-prospect-on-each-team-2026",
       "date": "2026-12-17T00:23:15+00:00"
@@ -459,15 +468,6 @@
       "title": "Onion? Yep, you're saying it right -- just ask his basketball broadcast partner",
       "url": "https://www.mlb.com/news/connor-onion-on-unique-last-name-bill-raftery",
       "date": "2026-12-16T21:02:16+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Onion shares 3 key reasons for decision to join White Sox booth",
-      "url": "https://www.mlb.com/news/connor-onion-on-joining-white-sox-broadcast",
-      "date": "2026-12-16T19:51:48+00:00"
     },
     {
       "league": "MLB",
