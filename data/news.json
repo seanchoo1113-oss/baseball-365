@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-20T04:56:06.870131+00:00",
+  "updated": "2026-12-20T07:16:25.340771+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "The best baseball players born on Dec. 20",
+      "url": "https://www.mlb.com/news/baseball-birthdays-for-december-20",
+      "date": "2026-12-20T05:05:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Carlos Correa Feeling “100 Percent” In Recovery From Ankle Surgery",
+      "url": "https://www.mlbtraderumors.com/2026/12/carlos-correa-feeling-100-percent-in-recovery-from-ankle-surgery.html",
+      "date": "2026-12-20T04:59:21+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -153,15 +171,6 @@
       "title": "Marlins Sign Tucker Davidson, Logan Driscoll To Minor League Contracts",
       "url": "https://www.mlbtraderumors.com/2026/12/marlins-sign-tucker-davidson-logan-driscoll-to-minor-league-contracts.html",
       "date": "2026-12-19T19:35:38+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Carlos Correa Feeling “100 Percent” In Recovery From Ankle Surgery",
-      "url": "https://www.mlbtraderumors.com/2026/12/carlos-correa-feeling-100-percent-in-recovery-from-ankle-surgery.html",
-      "date": "2026-12-19T17:44:21+00:00"
     },
     {
       "league": "MLB",
@@ -434,15 +443,6 @@
       "date": "2026-12-18T01:31:34+00:00"
     },
     {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Mets' Kids Holiday Party features gifts, cheer and some familiar faces",
-      "url": "https://www.mlb.com/news/mets-host-2026-kids-holiday-party",
-      "date": "2026-12-18T00:26:14+00:00"
-    },
-    {
       "league": "KBO",
       "source": "Google 뉴스 검색",
       "publisher": "뉴스핌",
@@ -535,6 +535,15 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "머니투데이",
+      "kind": "언론 보도 모음",
+      "title": "[포토]'함께 아마야구 꿈의 구장을 만들어가요!' 허구연 KBO 총재 - 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSYmRmTFQyNy02cnhXRXRGU3kzZGJaQzEweDM5RTQ4dDVaUFBOVWVTT0twem01ZFBsTGlXLXFQVC1lVE1SSGNTT2Y2Z2hfT0VIaHpKSHpaeE5PQjhLelh2YWVUNTZiR2g0a0HSAW9BVV95cUxQN0t3Q3hqSF92SU53SG1ub2JWVFhvY3FqMFowU1JkVnl2MWdsZzJtSWtGM3kwN3JxdmlFaWN4NTZEQm9PSHQtNzlyeDdJRWlFNmlwTmRHT1JZenVHaE1MQmRFUTQtanNWeWczeG1OTmc?oc=5",
+      "date": "2026-12-15T09:10:24+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "Chosunbiz",
       "kind": "언론 보도 모음",
       "title": "[사진]'2026 야구·소프트볼인의 밤' 축사하는 KBO - Chosunbiz",
@@ -567,15 +576,6 @@
       "title": "NPB 방출 후 독립야구 MVP, 이젠 KBO 도전하는 SSG 아쿼 이와시타 “난치병 극복하고 142구 완봉승,... - 스포츠경향",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBdllVUWc3Zng0Z1ZyZFE0Z0ZjYmp6ZjlyT3U3SXNSSDVNdmFGWEIzRVFLUkFNcVZWTG1PNnBWdFNlN2FrVzV4VnRiUG82cGhaUlB5dFkyREZZVkcta0HSAWNBVV95cUxNZUIxU1hvcF9nOVNoY1ZvRS1DLU91Smw4d1ZjSElaRkhlVHByd0kyU3ltQU9MY1c0MnJQdW9nVjRTSWswaXZLekY4aWVZVTJTWDN4MlllQ243Mk01R3I5cHJNbnc?oc=5",
       "date": "2026-12-15T05:37:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "뉴스핌",
-      "kind": "언론 보도 모음",
-      "title": "[프로야구] 김도영, 연봉 8억원 도장…이정후 넘어 KBO 6년차 최고액 - 뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5XMnFBdGVWdzNLQjNhTUFzWU1iM3ppdWFuanBQVHhaN1FETnNqS0o2Yjg4MElRdUhhYXd1RTc2MEN5aWE3QjQtYXpnQjliTzljN2phRGRwall5RTV1?oc=5",
-      "date": "2026-12-13T05:55:00+00:00"
     },
     {
       "league": "MLB",
