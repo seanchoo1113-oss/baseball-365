@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-20T21:08:50.049664+00:00",
+  "updated": "2026-12-20T22:59:16.320239+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Latest On Angels’ Front Office Search",
+      "url": "https://www.mlbtraderumors.com/2026/12/latest-on-angels-front-office-search.html",
+      "date": "2026-12-20T21:10:58+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -234,15 +243,6 @@
       "title": "When Griffey hit the warehouse and stole the Derby show",
       "url": "https://www.mlb.com/news/ken-griffey-jr-1993-home-run-derby-warehouse",
       "date": "2026-12-19T16:44:01+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Mets Re-Sign Cristian Pache To Minor League Deal",
-      "url": "https://www.mlbtraderumors.com/2026/12/mets-re-sign-cristian-pache-to-minor-league-deal.html",
-      "date": "2026-12-19T16:02:28+00:00"
     },
     {
       "league": "MLB",
