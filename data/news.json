@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-20T01:17:25.344810+00:00",
+  "updated": "2026-12-20T02:57:08.132720+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Rockies Sign Jack Little To Minor League Deal",
+      "url": "https://www.mlbtraderumors.com/2026/12/rockies-sign-jack-little-to-minor-league-deal.html",
+      "date": "2026-12-20T01:53:22+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "The best Minor League promos of 2026 -- one from every organization",
+      "url": "https://www.mlb.com/news/best-minor-league-promos-from-every-farm-system-in-2026",
+      "date": "2026-12-20T00:45:17+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -207,15 +225,6 @@
       "title": "Athletics Announce Coaching Staff",
       "url": "https://www.mlbtraderumors.com/2026/12/athletics-announce-coaching-staff.html",
       "date": "2026-12-18T22:45:14+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "MLB Mailbag: Detmers, Orioles, Braves, Jax, McClanahan",
-      "url": "https://www.mlbtraderumors.com/2026/12/mlb-mailbag-detmers-orioles-braves-jax-mcclanahan.html",
-      "date": "2026-12-18T21:45:04+00:00"
     },
     {
       "league": "MLB",
@@ -486,15 +495,6 @@
       "title": "소년원에 나타난 KBO 총재와 홈런왕…야구로 새로운 인생 응원한다, 전국 10개 소년원 지원 - 머니투데이",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZSlhuVEItbXhPdUxqd0g2X2RiQzAwN3oydTdmM0kwTkdUclJvQXVoekRfTTZEdk5MdDZBNTRJVVNpRHdXNHRYNWxiYnpWQnduZXlmSzRSdFVVYWlUaEZDc1phTW56OTJWUEHSAW9BVV95cUxPTF9mcV81RlJkczhNcWFRMVFyLWhzUkM2RXhkVVJqb2lVRTBHUG1HTmo4RThTdUpwU1ZkOUFZU2tDb0tGQW4wN1pqT1paNGh1cHpJSzZyNWtiUVB2N2Vwbkh4Z2h5Skd0ak81ZE1fVEU?oc=5",
       "date": "2026-12-17T03:40:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "The youngest ranked pitching prospect in each farm system",
-      "url": "https://www.mlb.com/news/youngest-ranked-pitching-prospect-on-each-team-2026",
-      "date": "2026-12-17T00:23:15+00:00"
     },
     {
       "league": "KBO",
