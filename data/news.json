@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-20T14:59:44.767170+00:00",
+  "updated": "2026-12-20T17:17:00.851099+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Astros Sign CD Pelham To Minor League Deal",
+      "url": "https://www.mlbtraderumors.com/2026/12/astros-sign-cd-pelham-to-minor-league-deal.html",
+      "date": "2026-12-20T15:24:37+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -243,15 +252,6 @@
       "title": "Poll: Approximately How Long Have You Been Reading MLB Trade Rumors?",
       "url": "https://www.mlbtraderumors.com/2026/12/poll-approximately-how-long-have-you-been-reading-mlb-trade-rumors.html",
       "date": "2026-12-19T03:59:05+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Reds Sign Three Players To Minor League Deals",
-      "url": "https://www.mlbtraderumors.com/2026/12/reds-sign-three-players-to-minor-league-deals.html",
-      "date": "2026-12-19T03:13:07+00:00"
     },
     {
       "league": "MLB",
