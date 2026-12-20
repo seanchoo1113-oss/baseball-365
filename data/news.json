@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-20T17:17:00.851099+00:00",
+  "updated": "2026-12-20T19:04:01.283098+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Tigers, Pablo Reyes Agree To Minor League Deal",
+      "url": "https://www.mlbtraderumors.com/2026/12/tigers-pablo-reyes-agree-to-minor-league-deal.html",
+      "date": "2026-12-20T18:07:40+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "This Day In Transactions History: The Evan Longoria Trade",
+      "url": "https://www.mlbtraderumors.com/2026/12/this-day-in-transactions-history-the-evan-longoria-trade.html",
+      "date": "2026-12-20T17:26:05+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -228,30 +246,12 @@
     },
     {
       "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "The Opener: Moore, Reds, Astros",
-      "url": "https://www.mlbtraderumors.com/2026/12/the-opener-moore-reds-astros.html",
-      "date": "2026-12-19T14:28:10+00:00"
-    },
-    {
-      "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
       "title": "Pujols, Yadi, Magglio, Encarnación, Baerga inducted into Latin Baseball HOF",
       "url": "https://www.mlb.com/news/latin-baseball-hall-of-fame-inducts-five-new-members",
       "date": "2026-12-19T04:34:29+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Poll: Approximately How Long Have You Been Reading MLB Trade Rumors?",
-      "url": "https://www.mlbtraderumors.com/2026/12/poll-approximately-how-long-have-you-been-reading-mlb-trade-rumors.html",
-      "date": "2026-12-19T03:59:05+00:00"
     },
     {
       "league": "MLB",
