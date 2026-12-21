@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-21T05:18:19.269858+00:00",
+  "updated": "2026-12-21T07:44:14.265210+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "The best baseball players born on Dec. 21",
+      "url": "https://www.mlb.com/news/baseball-birthdays-for-december-21",
+      "date": "2026-12-21T05:00:00+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -186,7 +195,7 @@
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
-      "title": "The Top 10 records that define baseball",
+      "title": "250 for 250: Top 10 records that define baseball",
       "url": "https://www.mlb.com/news/top-records-that-define-baseball",
       "date": "2026-12-20T04:15:00+00:00"
     },
@@ -261,15 +270,6 @@
       "title": "Every holiday season, the Racing Presidents don their ballet shoes",
       "url": "https://www.mlb.com/news/nationals-racing-presidents-dance-in-the-nutcracker",
       "date": "2026-12-19T20:31:05+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Looking back at Webb's 'Maddux' from Cy-winning '06 season",
-      "url": "https://www.mlb.com/news/brandon-webb-maddux-shutout-vs-cardinals",
-      "date": "2026-12-19T17:20:47+00:00"
     },
     {
       "league": "MLB",
@@ -587,5 +587,10 @@
       "date": "2026-12-02T05:30:00+00:00"
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "source": "MLB Trade Rumors",
+      "message": "HTTP Error 403: Forbidden"
+    }
+  ]
 }
