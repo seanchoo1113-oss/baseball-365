@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-21T15:07:56.054941+00:00",
+  "updated": "2026-12-21T17:02:57.797834+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "KBO’s NC Dinos Sign Edouard Julien, Jason Alexander",
+      "url": "https://www.mlbtraderumors.com/2026/12/edouard-julien-jason-alexander-sign-korea-kbo-nc-dinos.html",
+      "date": "2026-12-21T16:45:05+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "The best second baseman in every team's history",
+      "url": "https://www.mlb.com/news/best-all-time-second-baseman-for-every-mlb-team",
+      "date": "2026-12-21T15:51:00+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -81,15 +99,6 @@
       "title": "Ranking the top playoff heroes on the 2027 Hall of Fame ballot",
       "url": "https://www.mlb.com/news/top-playoff-performers-on-2027-mlb-hall-of-fame-ballot",
       "date": "2026-12-21T02:46:25+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "The best second baseman in every team's history",
-      "url": "https://www.mlb.com/news/best-all-time-second-baseman-for-every-mlb-team",
-      "date": "2026-12-21T02:45:00+00:00"
     },
     {
       "league": "MLB",
@@ -243,15 +252,6 @@
       "title": "This trade for a Double-A righty changed the Braves' organization forever",
       "url": "https://www.mlb.com/news/john-smoltz-trade-to-braves-from-tigers",
       "date": "2026-12-20T03:56:41+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Cubs To Sign Cooper Hummel To Minor League Deal",
-      "url": "https://www.mlbtraderumors.com/2026/12/cubs-to-sign-cooper-hummel-to-minor-league-deal.html",
-      "date": "2026-12-20T03:14:38+00:00"
     },
     {
       "league": "MLB",
@@ -490,6 +490,15 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "서울신문",
+      "kind": "언론 보도 모음",
+      "title": "KBO, 바이오메카닉스 기반 육성시설 ‘넥스트 레벨 랩’ 구축...일본 넥스트 베이스와 업무협약 - 서울신문",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBveEFIdFpaZTFaUUZlOVJ5VmZleEhEbHpCV0p5bHJHOG9hWWxQVW15MnlldnhxYnJZSC00dTNkWjk4UFN1UUNwR1VRTml4UkFpdXE4b0hTMjhOelAxVlMtZk5IbHBDQ2xrTGUzMDBzTXpIQnpzOHQ4Sg?oc=5",
+      "date": "2026-12-17T07:02:20+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "이데일리",
       "kind": "언론 보도 모음",
       "title": "투구 폼·스윙 분석해 맞춤 훈련… KBO, 기장에 ‘야구 실험실’ 연다 - 이데일리",
@@ -531,15 +540,6 @@
       "title": "KBO 리그, 프로야구 연봉킹 구단은 어디? - 대전일보",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0yM2U5NjkxRVB1YXd0Z2d3OFc1WWwtOHRIT2dTWUlOMXFKekVweUI1V1V3Wnl3OUhTTndvRG1HNm1QUWg3aWdCZGNwRTZ5Q2FHVGcyajBMZDdLRDdCSzZ1d3M1ZEpfVmhYMzZEZk5Kc9IBc0FVX3lxTE8xeWVMTGtNY1NqWXNxaER2R3F3MlpRNVdtTmxkY0cwbVpqcXRhdC04Z3pMTkF0YndPSlFaMlJTTWFhOG5ldE5iTnJlNUxUSnhzR1BVandRUTNBS0ZMQnZpT3YyTWowTVVyek1BQmpPR3hrQjQ?oc=5",
       "date": "2026-12-15T11:42:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "머니투데이",
-      "kind": "언론 보도 모음",
-      "title": "[포토]'함께 아마야구 꿈의 구장을 만들어가요!' 허구연 KBO 총재 - 머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSYmRmTFQyNy02cnhXRXRGU3kzZGJaQzEweDM5RTQ4dDVaUFBOVWVTT0twem01ZFBsTGlXLXFQVC1lVE1SSGNTT2Y2Z2hfT0VIaHpKSHpaeE5PQjhLelh2YWVUNTZiR2g0a0HSAW9BVV95cUxQN0t3Q3hqSF92SU53SG1ub2JWVFhvY3FqMFowU1JkVnl2MWdsZzJtSWtGM3kwN3JxdmlFaWN4NTZEQm9PSHQtNzlyeDdJRWlFNmlwTmRHT1JZenVHaE1MQmRFUTQtanNWeWczeG1OTmc?oc=5",
-      "date": "2026-12-15T09:10:24+00:00"
     },
     {
       "league": "KBO",
