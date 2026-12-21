@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-21T20:58:09.408807+00:00",
+  "updated": "2026-12-21T22:55:16.162330+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Chris Bassitt On Pace Of MLB/MLBPA Negotiations",
+      "url": "https://www.mlbtraderumors.com/2026/12/chris-bassitt-mlbpa-negotiate-daily-spring-training.html",
+      "date": "2026-12-21T22:15:04+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Retired players talk post-playing transition during mental health panel",
+      "url": "https://www.mlb.com/news/j-p-arencibia-kevin-pillar-travis-snider-mental-health-panel",
+      "date": "2026-12-21T22:14:28+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB.com",
@@ -15,7 +33,7 @@
       "source": "MLB Trade Rumors",
       "publisher": "MLB Trade Rumors",
       "kind": "이적시장 보도",
-      "title": "Trade Rumors Front Office Subscriber Chat, Today 3pm CT",
+      "title": "Trade Rumors Front Office Subscriber Chat Transcript",
       "url": "https://www.mlbtraderumors.com/2026/12/trade-rumors-front-office-subscriber-chat-today-3pm-ct-33.html",
       "date": "2026-12-21T20:08:20+00:00"
     },
@@ -228,15 +246,6 @@
     },
     {
       "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "This Day In Transactions History: The Evan Longoria Trade",
-      "url": "https://www.mlbtraderumors.com/2026/12/this-day-in-transactions-history-the-evan-longoria-trade.html",
-      "date": "2026-12-20T17:26:05+00:00"
-    },
-    {
-      "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
@@ -380,15 +389,6 @@
       "date": "2026-12-18T15:02:25+00:00"
     },
     {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Broglio-for-Brock will always hold a special place in Cards lore",
-      "url": "https://www.mlb.com/news/lou-brock-for-ernie-broglio-historic-deal",
-      "date": "2026-12-18T14:16:02+00:00"
-    },
-    {
       "league": "KBO",
       "source": "Google 뉴스 검색",
       "publisher": "한국일보",
@@ -409,20 +409,20 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "동아일보",
+      "kind": "언론 보도 모음",
+      "title": "2027 프로야구, 역대 가장 이른 3월20일 개막…류지현 감독, 친정 LG와 격돌 - 동아일보",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA0OHpLUXlOa2dXUVJsZG1ETUZrUmZqeDFXaERSQ0xHaXR4Q1VyVnFDUjMzUzNSVHFydXlpMDdMRWh2b2RJNURTeTFUQkNENkpHVG9YOG5nQWc3TEZzN0RvV0lKRWo0eC1WWDctSHd2ZTMxV3Jm0gFmQVVfeXFMTU5xR2dsdEstWEwxVEg0TGlVdUJyS0ZoNF95ZlRLaXAtcjdKekwwVkZRTzRjdjA4X01aOThlOEJHSkVXMFBQcUpMT195OW9pSXZTVGxfVDFGTmVnZzFzeUJtU0hnRzd3?oc=5",
+      "date": "2026-12-18T05:28:15+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "톱스타뉴스",
       "kind": "언론 보도 모음",
       "title": "KBO, 2027 프로야구 3월 20일 역대 최조기 개막…정규시즌 720경기 편성 - 톱스타뉴스",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9nMTNmb0JPYTM5OVB5Mkt4bWFUQ0kzSHVDRjZITlYtSGF3LWJZbVhRY2hkODlrT0ZaQmQzVF9Ud3d0bWJpLVBEczR2RHVZek1SOTMteGlJNW41dnlRSXJPUllRQnJmVVFEQ3E3TE9IMWdDZw?oc=5",
       "date": "2026-12-18T05:20:04+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "뉴스핌",
-      "kind": "언론 보도 모음",
-      "title": "[AI그래픽] 2027 KBO리그 개막 및 정규리그 일정 발표 - 뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB0c0pWSHhFZWlXRU1Ob1FzOVZxQ0MwU0NVeXhRcjh5d1hXRVNibXFzT1FiZnM2aTgzeHJwOVNsMkYwenRRSzIzWjg0ZDM4M1l0YzRMUXZWUFVHNnIt?oc=5",
-      "date": "2026-12-18T05:06:00+00:00"
     },
     {
       "league": "KBO",
@@ -463,20 +463,20 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "머니투데이",
-      "kind": "언론 보도 모음",
-      "title": "KBO, 2027년 비디오 판독센터 운영 대행사 공개 입찰... 잠실야구장 이전 시스템 구축 포함 - 머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PS05FRWhvbWRhcFZzdjZ6SC1ONUM5QVBiRHduNkxyVl9yYm9jRGRiQ0tyMTBwcmxfYjJxX3RtTEZPWEZGOVhNNG1MMDVqSzZld25hNEFTVUllclhRTWNucEtWYndlTFdmRGfSAW9BVV95cUxOMFN5WGpob2lqdkN3SEtPX1NvZ2FPRnpBR21wbEY2cHR4ME1yTUlMNkhMZlBGeDB1bTQxYU56Rjk4M1I3eld1UmRUcEFIVlZYb19kT0h2WXlGSVZkVnNiTkZrY0FtVEU3R3hQTl9lSFE?oc=5",
-      "date": "2026-12-17T08:03:53+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "전남일보|진일보",
       "kind": "언론 보도 모음",
       "title": "KBO, 일본 넥스트 베이스와 손잡고 과학적 선수 육성 나선다 - 전남일보|진일보",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaSFVtS3NjNXQtajA4MWZjWE5GcFU0WENqSTJ1SXNJWnpnSXo5cEVzN0wzOXpNUHktc183cmRZU29qQzkwUWxaUHZ2SUdQY3FmeXFYeXAyZ3g0RlJKaU5pTWNRWjQ4RWN2d2w2bWs0Yw?oc=5",
       "date": "2026-12-17T07:32:41+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "연합뉴스",
+      "kind": "언론 보도 모음",
+      "title": "KBO, 일본 넥스트베이스와 트레이닝센터 구축·운영 업무협약 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2UC1SZ2owMTlrZ1llcUxuYWtYUkNLR3JLeGN0R3VaZ3hPdEdueDdjQWhSSjV5dUtmdldoTmZkeFh4cnpwMl9MZGtzeGI4V0JWRm5YM2ZNNmJ3dVnSAWBBVV95cUxQVVpObHhEdFFvUkI2WlpROWtJMks4MXNabWZDYW04MHZNUkNva0hYWXRzTFZjaFRWeDNOM0ZjWWVFQkFENDBLaGd4NUNwcW1QZmNwWkU5NG9BYzBQLUhHN1I?oc=5",
+      "date": "2026-12-17T06:07:28+00:00"
     },
     {
       "league": "KBO",
@@ -504,15 +504,6 @@
       "title": "\"야구 말고 다른 일도 하는데…\" KBO 최초! 한화 방출 투수 제2의 인생, 이탈리아 야구 기적 이어간다 - 머니투데이",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wTzVKcjgyWHVXbjFReHZheUI4Wk9iMzQ2b29DakZVN2UydjMwQWFQQ3VGbFBXR1JWejVtZ2RxSUZuVVJOczdodS1seVhFYzFCWmFRLWw5bV8yS2ZuQy1xMFJianlERjJETWfSAW9BVV95cUxOblZ4RkpqNXRFMVBWOVZ6MGFHcTlMRk1ZYU1MUVVMMzZpUE5fS2RaQm9HYlVkUG5IU29MaTU1b1NGM0FmRlhpcGNtV0NtN29pUmpzVmxpbjYxbHBKY2tpQjdQTGhpdURmMG5WR3Bud28?oc=5",
       "date": "2026-12-16T16:17:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "시사IN",
-      "kind": "언론 보도 모음",
-      "title": "롯데 34년 무관, 각본 같은 승리··· 2026 KBO 올해의 장면들 [경기장의 안과 밖] - 시사IN",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XNldnUVRBemRIN3ZiWS14bG1NRjRQU2J3b3dUNDdabl9JZTA1RUx1NU82RFF1NmJDN2tTX29pMlo0cDV1dHFUUXBVMG5MX2t0dlBiM0UxdU5LRWk1QS1VM0hOaTdOUkx2a1E?oc=5",
-      "date": "2026-12-16T08:00:00+00:00"
     },
     {
       "league": "KBO",
@@ -558,6 +549,15 @@
       "title": "[사진]'2026 야구·소프트볼인의 밤' 축사하는 KBO - 머니투데이",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jWXgxMnZxZVZnNmRGZGxRWHpKdkd5SmZNaVI3dDliWW96Vk5fcWE2UjZYc2ZYeTZQZmN5MkEwT3dzVExTU2NiWVdkVVlKWGROMzFCVndCbFozSGVXUTN0WnB1OU44N0ZlQXfSAW9BVV95cUxPSFQwTGJNWHl5VHJ2RWNZQ1JzVjVHTjhvaDZCMWM5YVZ5UnZXcF9aNndUZTJRZ3NQd0tYTTZhdlZpdWQwLXJPc3ZlUWZOdFk0X3dZN3huUUlobDg4cDF0Ykd4X3pPcVdGbHFfbWw4Ymc?oc=5",
       "date": "2026-12-15T09:07:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "KBS 뉴스",
+      "kind": "언론 보도 모음",
+      "title": "프로야구 전 구단 ‘샐러리캡’ 준수…키움은 48억으로 최하위 - KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Cc0pBQjFLSnNKeXpjNS1OcVZhcGlGdENkeDJzQjREeTlmVFJ4REhWbnNQMmUyVWVnODJ4LWVGU0N5ZWI5WXhEeDl2RV9YaTJsY1lJU0MwWU1xM2c?oc=5",
+      "date": "2026-12-15T08:18:00+00:00"
     },
     {
       "league": "KBO",
