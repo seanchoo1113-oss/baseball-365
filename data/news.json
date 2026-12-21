@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-21T13:25:31.250817+00:00",
+  "updated": "2026-12-21T15:07:56.054941+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "The Opener: Angels GM Search, Player Chat, Correa",
+      "url": "https://www.mlbtraderumors.com/2026/12/the-opener-angels-gm-search-player-chat-correa.html",
+      "date": "2026-12-21T15:05:06+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "한스경제",
+      "kind": "언론 보도 모음",
+      "title": "프로야구 KT, 좌완 박성웅 영입… 울산 웨일즈 1호 KBO행 - 한스경제",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9IOWJTaF9XRFZCNDhTbjFobnlJZ1I5bWRPSHEyNXZ1NTNxNTlsQjdtNkNpTktxZHdJQmV4VlpQSHU3MUdGMkpkbUIwRVZVblUtZmxZRmZnbWNaNmFZUFFqbzFKcHVjVm54QlpZ0gFvQVVfeXFMTjhlclRUWFVsNlEzOUJZRTJTM29qZXcwZ2RJeDBJS1g3eDhwU0hhNDd4VkNsTzNzY3ZNNDU4UTNCSGhxb29IMVpyem1GQ2hTRE5JSXVtSlhyWWxSMFRZVEg1OG9IT215RVhyM18zcWt3?oc=5",
+      "date": "2026-12-21T11:43:13+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB.com",
@@ -18,6 +36,15 @@
       "title": "Angels Interested In Dodgers AGM Billy Gasparino For Front Office Vacancy",
       "url": "https://www.mlbtraderumors.com/2026/12/angels-interested-in-dodgers-agm-billy-gasparino-for-front-office-vacancy.html",
       "date": "2026-12-21T04:59:21+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "연합뉴스",
+      "kind": "언론 보도 모음",
+      "title": "4년 만에 지갑 연 키움…KBO 순위 뒤흔들까 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5VMVFpUjdYc3pWQnJCZlhVa2lXYjlpdmNRMldhRFowVVBSRVFhaGM4YTRoTEZCQzV0NFRhWWdLeEV5QmJnT3dmcG8zSkduaFBXZkJKRGZMMy1RZUN3Mi0xctIBYEFVX3lxTE5VMVFpUjdYc3pWQnJCZlhVa2lXYjlpdmNRMldhRFowVVBSRVFhaGM4YTRoTEZCQzV0NFRhWWdLeEV5QmJnT3dmcG8zSkduaFBXZkJKRGZMMy1RZUN3Mi0xcg?oc=5",
+      "date": "2026-12-21T04:21:20+00:00"
     },
     {
       "league": "MLB",
@@ -225,15 +252,6 @@
       "title": "Cubs To Sign Cooper Hummel To Minor League Deal",
       "url": "https://www.mlbtraderumors.com/2026/12/cubs-to-sign-cooper-hummel-to-minor-league-deal.html",
       "date": "2026-12-20T03:14:38+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Rockies Sign Jack Little To Minor League Deal",
-      "url": "https://www.mlbtraderumors.com/2026/12/rockies-sign-jack-little-to-minor-league-deal.html",
-      "date": "2026-12-20T01:53:22+00:00"
     },
     {
       "league": "MLB",
@@ -472,15 +490,6 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "서울신문",
-      "kind": "언론 보도 모음",
-      "title": "KBO, 바이오메카닉스 기반 육성시설 ‘넥스트 레벨 랩’ 구축...일본 넥스트 베이스와 업무협약 - 서울신문",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBveEFIdFpaZTFaUUZlOVJ5VmZleEhEbHpCV0p5bHJHOG9hWWxQVW15MnlldnhxYnJZSC00dTNkWjk4UFN1UUNwR1VRTml4UkFpdXE4b0hTMjhOelAxVlMtZk5IbHBDQ2xrTGUzMDBzTXpIQnpzOHQ4Sg?oc=5",
-      "date": "2026-12-17T07:02:20+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "이데일리",
       "kind": "언론 보도 모음",
       "title": "투구 폼·스윙 분석해 맞춤 훈련… KBO, 기장에 ‘야구 실험실’ 연다 - 이데일리",
@@ -504,15 +513,6 @@
       "title": "\"야구 말고 다른 일도 하는데…\" KBO 최초! 한화 방출 투수 제2의 인생, 이탈리아 야구 기적 이어간다 - 머니투데이",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wTzVKcjgyWHVXbjFReHZheUI4Wk9iMzQ2b29DakZVN2UydjMwQWFQQ3VGbFBXR1JWejVtZ2RxSUZuVVJOczdodS1seVhFYzFCWmFRLWw5bV8yS2ZuQy1xMFJianlERjJETWfSAW9BVV95cUxOblZ4RkpqNXRFMVBWOVZ6MGFHcTlMRk1ZYU1MUVVMMzZpUE5fS2RaQm9HYlVkUG5IU29MaTU1b1NGM0FmRlhpcGNtV0NtN29pUmpzVmxpbjYxbHBKY2tpQjdQTGhpdURmMG5WR3Bud28?oc=5",
       "date": "2026-12-16T16:17:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "시사IN",
-      "kind": "언론 보도 모음",
-      "title": "롯데 34년 무관, 각본 같은 승리··· 2026 KBO 올해의 장면들 [경기장의 안과 밖] - 시사IN",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XNldnUVRBemRIN3ZiWS14bG1NRjRQU2J3b3dUNDdabl9JZTA1RUx1NU82RFF1NmJDN2tTX29pMlo0cDV1dHFUUXBVMG5MX2t0dlBiM0UxdU5LRWk1QS1VM0hOaTdOUkx2a1E?oc=5",
-      "date": "2026-12-16T08:00:00+00:00"
     },
     {
       "league": "KBO",
