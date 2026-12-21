@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-21T03:08:14.279982+00:00",
+  "updated": "2026-12-21T05:18:19.269858+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Angels Interested In Dodgers AGM Billy Gasparino For Front Office Vacancy",
+      "url": "https://www.mlbtraderumors.com/2026/12/angels-interested-in-dodgers-agm-billy-gasparino-for-front-office-vacancy.html",
+      "date": "2026-12-21T04:59:21+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Red Sox Add Andy Schatzley To Coaching Staff",
+      "url": "https://www.mlbtraderumors.com/2026/12/red-sox-to-add-andy-schatzley-to-coaching-staff.html",
+      "date": "2026-12-21T03:57:31+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "MLBTR Chat Transcript",
+      "url": "https://www.mlbtraderumors.com/2026/12/mlbtr-live-chat-931.html",
+      "date": "2026-12-21T03:09:10+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB.com",
@@ -45,15 +72,6 @@
       "title": "Walter Johnson's greatest game brought Washington its first title",
       "url": "https://www.mlb.com/news/walter-johnson-on-the-best-game-of-his-career",
       "date": "2026-12-21T02:42:35+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "MLBTR Live Chat",
-      "url": "https://www.mlbtraderumors.com/2026/12/mlbtr-live-chat-931.html",
-      "date": "2026-12-21T01:05:10+00:00"
     },
     {
       "league": "MLB",
@@ -219,30 +237,12 @@
     },
     {
       "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Latest On The Cardinals’ Catching Depth",
-      "url": "https://www.mlbtraderumors.com/2026/12/latest-on-the-cardinals-catching-depth.html",
-      "date": "2026-12-20T00:13:47+00:00"
-    },
-    {
-      "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
       "title": "When the great Ted Williams managed Rangers in their inaugural season",
       "url": "https://www.mlb.com/news/ted-williams-washington-senators-texas-rangers-manager",
       "date": "2026-12-19T22:22:32+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Mets To Hire Andreina Salas For Front Office Role",
-      "url": "https://www.mlbtraderumors.com/2026/12/mets-to-hire-andreina-salas-for-front-office-role.html",
-      "date": "2026-12-19T22:21:11+00:00"
     },
     {
       "league": "KBO",
@@ -436,15 +436,6 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "조선일보",
-      "kind": "언론 보도 모음",
-      "title": "2027 프로야구 일정 떴다! 3월 20일 개막→어린이날 잠실 라이벌전·삼성-롯데 사직 맞대결 [오피셜] - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObnN0VEhaNHpfeUozRWtaRFNGWTVFbGJnZDVDZUNFRDVhcDFyRndLTldmRTZoVVlQakNsbnNWUzFCYllyWmhFSFlJMUlFbWJ2MDN0OGNxUVYtYUoxQ2dyOENINFFOQk1WWFFHRDFUczUyNEhUVmJIdnhGY3pRYXc1c0NYWQ?oc=5",
-      "date": "2026-12-18T04:06:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "뉴스핌",
       "kind": "언론 보도 모음",
       "title": "[프로야구] KBO, 서울소년원에 티볼세트 기부…학생들의 안정적 사회 복귀 지원 - 뉴스핌",
@@ -468,6 +459,15 @@
       "title": "KBO, 일본 넥스트 베이스와 손잡고 과학적 선수 육성 나선다 - 한국연예스포츠신문",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16YmNQUnFaYWYtN0t5U3pCSXl2aFZhbHNicERVeUkxQnNzdnN4bkNiLXBpS3lvaUdKemVxOHVJR3VJbVNUYjk4YUtfREMzQmE2cTdQZFAzM0p4UG1Xb01wUzFnS1lqRVh3MEE?oc=5",
       "date": "2026-12-17T08:15:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "머니투데이",
+      "kind": "언론 보도 모음",
+      "title": "KBO, 2027년 비디오 판독센터 운영 대행사 공개 입찰... 잠실야구장 이전 시스템 구축 포함 - 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PS05FRWhvbWRhcFZzdjZ6SC1ONUM5QVBiRHduNkxyVl9yYm9jRGRiQ0tyMTBwcmxfYjJxX3RtTEZPWEZGOVhNNG1MMDVqSzZld25hNEFTVUllclhRTWNucEtWYndlTFdmRGfSAW9BVV95cUxOMFN5WGpob2lqdkN3SEtPX1NvZ2FPRnpBR21wbEY2cHR4ME1yTUlMNkhMZlBGeDB1bTQxYU56Rjk4M1I3eld1UmRUcEFIVlZYb19kT0h2WXlGSVZkVnNiTkZrY0FtVEU3R3hQTl9lSFE?oc=5",
+      "date": "2026-12-17T08:03:53+00:00"
     },
     {
       "league": "KBO",
