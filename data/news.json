@@ -1,12 +1,39 @@
 {
-  "updated": "2026-12-21T19:09:24.859140+00:00",
+  "updated": "2026-12-21T20:58:09.408807+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "These 7 farm systems improved the most in 2026",
+      "url": "https://www.mlb.com/news/mlb-most-improved-farm-systems-2026",
+      "date": "2026-12-21T20:24:00+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
       "publisher": "MLB Trade Rumors",
       "kind": "이적시장 보도",
-      "title": "Live Chat With Former MLB Pitcher Dennis Sarfate",
+      "title": "Trade Rumors Front Office Subscriber Chat, Today 3pm CT",
+      "url": "https://www.mlbtraderumors.com/2026/12/trade-rumors-front-office-subscriber-chat-today-3pm-ct-33.html",
+      "date": "2026-12-21T20:08:20+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Phillies, Brian Keller Agree To Minor League Deal",
+      "url": "https://www.mlbtraderumors.com/2026/12/phillies-brian-keller-agree-to-minor-league-deal.html",
+      "date": "2026-12-21T20:04:36+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Read The Transcript Of Our Live Chat With Former MLB Pitcher Dennis Sarfate",
       "url": "https://www.mlbtraderumors.com/2026/12/live-chat-with-former-mlb-pitcher-dennis-sarfate.html",
       "date": "2026-12-21T18:56:18+00:00"
     },
@@ -210,24 +237,6 @@
     },
     {
       "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Astros Sign CD Pelham To Minor League Deal",
-      "url": "https://www.mlbtraderumors.com/2026/12/astros-sign-cd-pelham-to-minor-league-deal.html",
-      "date": "2026-12-20T15:24:37+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "The Opener: Correa, Meyer, U.S. Congress",
-      "url": "https://www.mlbtraderumors.com/2026/12/the-opener-correa-meyer-u-s-congress.html",
-      "date": "2026-12-20T14:20:33+00:00"
-    },
-    {
-      "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
@@ -351,15 +360,6 @@
       "title": "Murphy discusses all things Springsteen on E Street Radio",
       "url": "https://www.mlb.com/news/brewers-manager-pat-murphy-on-e-street-radio",
       "date": "2026-12-18T17:20:59+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Choo's wild, and victorious, flock of seagulls moment",
-      "url": "https://www.mlb.com/news/shin-soo-choo-2009-walk-off-single-seagulls",
-      "date": "2026-12-18T17:15:52+00:00"
     },
     {
       "league": "MLB",
