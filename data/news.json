@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T11:00:13.300569+00:00",
+  "updated": "2026-12-22T13:22:12.584811+00:00",
   "items": [
     {
       "league": "MLB",
@@ -281,6 +281,15 @@
       "date": "2026-12-20T10:47:00+00:00"
     },
     {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "국제신문",
+      "kind": "언론 보도 모음",
+      "title": "2027 프로야구 개막일, 역대 가장 이른 3월 20일 - 국제신문",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORVFjRlVybEFXczl1UUc5djlheEhoQU5WSTdSVkJMeHMwRzBrcVhvYlJlV3U2MkNSam9QZ2NVNEt0VGw0OVczN1ZoZXBuSUgxUDFuQ0dxcXlTdVlObl8wM1RBMzA3cXVGd0N1Y01tZ3ZPSzNGc19IN0hBbzB6Tk9DOTQxd1J2RW5VbmxpaE9R?oc=5",
+      "date": "2026-12-20T10:44:00+00:00"
+    },
+    {
       "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
@@ -454,11 +463,11 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "조선일보",
+      "publisher": "금강일보",
       "kind": "언론 보도 모음",
-      "title": "2027 프로야구 일정 떴다! 3월 20일 개막→어린이날 잠실 라이벌전·삼성-롯데 사직 맞대결 [오피셜] - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObnN0VEhaNHpfeUozRWtaRFNGWTVFbGJnZDVDZUNFRDVhcDFyRndLTldmRTZoVVlQakNsbnNWUzFCYllyWmhFSFlJMUlFbWJ2MDN0OGNxUVYtYUoxQ2dyOENINFFOQk1WWFFHRDFUczUyNEhUVmJIdnhGY3pRYXc1c0NYWQ?oc=5",
-      "date": "2026-12-18T04:06:00+00:00"
+      "title": "KBO, 2027 프로야구 정규시즌 일정 공개… 우리 팀은 언제? - 금강일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBORGUtMi16M090LXAzRFEzUHVxbVBnTC0wV250VjJtcWRpOGprdkdMQTAwU05LNzZnRDI5ZFBycUFXLVZwaGwzcHhLd21HelZoeXRsSTN5OThUUHN6Z0ZPSFRELVN2b0FoTGc?oc=5",
+      "date": "2026-12-18T04:23:05+00:00"
     },
     {
       "league": "KBO",
@@ -558,15 +567,6 @@
       "title": "KBO 프로야구·유명 가수 공연 티켓 매크로로 싹쓸이…2억대 부당이득 - 매일신문",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE80VUNzUlZJSGdzcXdLNWhWUFJkVGRaZ0JTZHFvWGRfVWxDTmhnUklmRC0wYzJPR2xMdFdoOVdrbklXMjB1cV9PSTZtZmNVSEFYaHZmQ3dTQzB6WjNqRmFOWF9B?oc=5",
       "date": "2026-12-16T00:28:50+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "대전일보",
-      "kind": "언론 보도 모음",
-      "title": "KBO 리그, 프로야구 연봉킹 구단은 어디? - 대전일보",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0yM2U5NjkxRVB1YXd0Z2d3OFc1WWwtOHRIT2dTWUlOMXFKekVweUI1V1V3Wnl3OUhTTndvRG1HNm1QUWg3aWdCZGNwRTZ5Q2FHVGcyajBMZDdLRDdCSzZ1d3M1ZEpfVmhYMzZEZk5Kc9IBc0FVX3lxTE8xeWVMTGtNY1NqWXNxaER2R3F3MlpRNVdtTmxkY0cwbVpqcXRhdC04Z3pMTkF0YndPSlFaMlJTTWFhOG5ldE5iTnJlNUxUSnhzR1BVandRUTNBS0ZMQnZpT3YyTWowTVVyek1BQmpPR3hrQjQ?oc=5",
-      "date": "2026-12-15T11:42:00+00:00"
     },
     {
       "league": "MLB",
