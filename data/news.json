@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-22T13:22:12.584811+00:00",
+  "updated": "2026-12-22T15:05:19.901390+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "The Opener: Labor Negotiations, Player Chat, Ozuna",
+      "url": "https://www.mlbtraderumors.com/2026/12/the-opener-labor-negotiations-player-chat-ozuna.html",
+      "date": "2026-12-22T14:46:18+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "The story behind one of the unlikeliest 3-HR games in MLB history",
+      "url": "https://www.mlb.com/news/bill-mueller-grand-slams-both-sides-of-the-plate-red-sox",
+      "date": "2026-12-22T14:39:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "The Top 10 moments of Carlton's career",
+      "url": "https://www.mlb.com/news/steve-carlton-top-moments-of-career",
+      "date": "2026-12-22T14:19:00+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB.com",
@@ -263,15 +290,6 @@
       "date": "2026-12-20T23:55:00+00:00"
     },
     {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Twins Notes: Bauers, Lowe, France",
-      "url": "https://www.mlbtraderumors.com/2026/12/twins-notes-bauers-lowe-france.html",
-      "date": "2026-12-20T23:04:29+00:00"
-    },
-    {
       "league": "KBO",
       "source": "Google 뉴스 검색",
       "publisher": "연합뉴스",
@@ -384,15 +402,6 @@
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
-      "title": "Murphy discusses all things Springsteen on E Street Radio",
-      "url": "https://www.mlb.com/news/brewers-manager-pat-murphy-on-e-street-radio",
-      "date": "2026-12-18T17:20:59+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
       "title": "These are the 9 weirdest stats, games and plays from the 2026 Minor League season",
       "url": "https://www.mlb.com/news/crooked-numbers-weirdest-moments-from-2026-minor-league-season",
       "date": "2026-12-18T15:02:25+00:00"
@@ -463,11 +472,11 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "금강일보",
+      "publisher": "이투데이",
       "kind": "언론 보도 모음",
-      "title": "KBO, 2027 프로야구 정규시즌 일정 공개… 우리 팀은 언제? - 금강일보",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBORGUtMi16M090LXAzRFEzUHVxbVBnTC0wV250VjJtcWRpOGprdkdMQTAwU05LNzZnRDI5ZFBycUFXLVZwaGwzcHhLd21HelZoeXRsSTN5OThUUHN6Z0ZPSFRELVN2b0FoTGc?oc=5",
-      "date": "2026-12-18T04:23:05+00:00"
+      "title": "2027 프로야구 3월 20일 개막⋯정규시즌 경기 일정은? - 이투데이",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hdkw0eEl0WVNxbzJsUGY1TU1nVmhEUnFsVHlQaEJFTkdKa25zSkJLbXh5THV6ejhXS2VYN1k2alduUEk4alg5OS02WjJVc1lvSS04WQ?oc=5",
+      "date": "2026-12-18T04:24:00+00:00"
     },
     {
       "league": "KBO",
@@ -576,15 +585,6 @@
       "title": "Play Daily Walkoff: Trivia about your favorite team, 7 days a week",
       "url": "https://www.mlb.com/news/daily-walkoff-trivia-about-your-favorite-team",
       "date": "2026-12-02T05:30:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "The Top 10 moments of Carlton's career",
-      "url": "https://www.mlb.com/news/steve-carlton-top-moments-of-career",
-      "date": "2023-12-22T05:00:00+00:00"
     }
   ],
   "errors": []
