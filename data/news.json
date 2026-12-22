@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-22T20:59:14.662823+00:00",
+  "updated": "2026-12-22T22:52:33.818106+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Phillies Hire Joey Wendle For Player Development Role",
+      "url": "https://www.mlbtraderumors.com/2026/12/phillies-hire-joey-wendle-for-player-development-role.html",
+      "date": "2026-12-22T21:35:14+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -228,15 +237,6 @@
     },
     {
       "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "The Opener: Angels GM Search, Player Chat, Correa",
-      "url": "https://www.mlbtraderumors.com/2026/12/the-opener-angels-gm-search-player-chat-correa.html",
-      "date": "2026-12-21T15:05:06+00:00"
-    },
-    {
-      "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
@@ -252,6 +252,15 @@
       "title": "프로야구 KT, 좌완 박성웅 영입… 울산 웨일즈 1호 KBO행 - 한스경제",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9IOWJTaF9XRFZCNDhTbjFobnlJZ1I5bWRPSHEyNXZ1NTNxNTlsQjdtNkNpTktxZHdJQmV4VlpQSHU3MUdGMkpkbUIwRVZVblUtZmxZRmZnbWNaNmFZUFFqbzFKcHVjVm54QlpZ0gFvQVVfeXFMTjhlclRUWFVsNlEzOUJZRTJTM29qZXcwZ2RJeDBJS1g3eDhwU0hhNDd4VkNsTzNzY3ZNNDU4UTNCSGhxb29IMVpyem1GQ2hTRE5JSXVtSlhyWWxSMFRZVEg1OG9IT215RVhyM18zcWt3?oc=5",
       "date": "2026-12-21T11:43:13+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "연합뉴스",
+      "kind": "언론 보도 모음",
+      "title": "4년 만에 지갑 연 키움…KBO 순위 뒤흔들까 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5VMVFpUjdYc3pWQnJCZlhVa2lXYjlpdmNRMldhRFowVVBSRVFhaGM4YTRoTEZCQzV0NFRhWWdLeEV5QmJnT3dmcG8zSkduaFBXZkJKRGZMMy1RZUN3Mi0xctIBYEFVX3lxTE5VMVFpUjdYc3pWQnJCZlhVa2lXYjlpdmNRMldhRFowVVBSRVFhaGM4YTRoTEZCQzV0NFRhWWdLeEV5QmJnT3dmcG8zSkduaFBXZkJKRGZMMy1RZUN3Mi0xcg?oc=5",
+      "date": "2026-12-21T04:21:20+00:00"
     },
     {
       "league": "MLB",
@@ -468,15 +477,6 @@
       "title": "[프로야구] 2027시즌 KBO 내년 3월 20일 대구·수원·광주·잠실·문학 개막전 - 뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBIM0tMdVlOSUFDa3M3Zlk2VW5fUXUxVTRjalZjbnF3dDdOclRQRzdpdl9ydTZpT2VYX3VNYzVQOTJWc01YT0NUVGd5eVNPZVZSM2U3ZHRra2hMd3BS?oc=5",
       "date": "2026-12-18T04:42:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "이투데이",
-      "kind": "언론 보도 모음",
-      "title": "2027 프로야구 3월 20일 개막⋯정규시즌 경기 일정은? - 이투데이",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hdkw0eEl0WVNxbzJsUGY1TU1nVmhEUnFsVHlQaEJFTkdKa25zSkJLbXh5THV6ejhXS2VYN1k2alduUEk4alg5OS02WjJVc1lvSS04WQ?oc=5",
-      "date": "2026-12-18T04:24:00+00:00"
     },
     {
       "league": "KBO",
