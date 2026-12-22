@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-22T17:06:09.423946+00:00",
+  "updated": "2026-12-22T19:13:43.990089+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Live Chat With Former MLB Pitcher Stephen Fife",
+      "url": "https://www.mlbtraderumors.com/2026/12/live-chat-with-former-mlb-pitcher-stephen-fife.html",
+      "date": "2026-12-22T17:55:08+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "NPB’s Hanshin Tigers Sign Matt Wallner",
+      "url": "https://www.mlbtraderumors.com/2026/12/matt-wallner-twins-signs-npb-japan-hanshin-tigers.html",
+      "date": "2026-12-22T17:46:15+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB.com",
@@ -237,24 +255,6 @@
     },
     {
       "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Red Sox Add Andy Schatzley To Coaching Staff",
-      "url": "https://www.mlbtraderumors.com/2026/12/red-sox-to-add-andy-schatzley-to-coaching-staff.html",
-      "date": "2026-12-21T03:57:31+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "MLBTR Chat Transcript",
-      "url": "https://www.mlbtraderumors.com/2026/12/mlbtr-live-chat-931.html",
-      "date": "2026-12-21T03:09:10+00:00"
-    },
-    {
-      "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
@@ -306,15 +306,6 @@
       "title": "[스포츠10대뉴스] ⑤구자욱, 전격 SSG 이적…200억 건너뛴 프로야구 FA 300억 시대 - 연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yS3k3MjJheTRueEFxTTFCNExuNXRkOGw1Wkl4NUtDUVR6U29IYkhHT1hNWXFyZXhoRC1KblpHVmIxZjJfRjEyMkxOWDVWRXl3UTlDbTFZMEY1OXPSAWBBVV95cUxQc1FFS3lnYy1GTkMwakNUQTBPMzFFbC1DQlY3M0ExMWNPZG12TFdRY3JBNTFZczRmN2ZjSkhLVkxocnN2R0t1eVRuNGFVMmM2UTVGUGxkN0wtYkpCbzllUHY?oc=5",
       "date": "2026-12-20T10:47:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "국제신문",
-      "kind": "언론 보도 모음",
-      "title": "2027 프로야구 개막일, 역대 가장 이른 3월 20일 - 국제신문",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORVFjRlVybEFXczl1UUc5djlheEhoQU5WSTdSVkJMeHMwRzBrcVhvYlJlV3U2MkNSam9QZ2NVNEt0VGw0OVczN1ZoZXBuSUgxUDFuQ0dxcXlTdVlObl8wM1RBMzA3cXVGd0N1Y01tZ3ZPSzNGc19IN0hBbzB6Tk9DOTQxd1J2RW5VbmxpaE9R?oc=5",
-      "date": "2026-12-20T10:44:00+00:00"
     },
     {
       "league": "MLB",
@@ -445,6 +436,15 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "연합뉴스TV",
+      "kind": "언론 보도 모음",
+      "title": "2027 프로야구 3월 20일 개막…6월부터 주말 경기 오후 6시 시작 - 연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5NcWF4UGZ3cDlXZ0NnUzc5Yi1sdEhNaF81RVpkWF9ha2hjUHJPSnYtTDU0RmVkZXJhaTRwMHdVS01PU0NzOXhDazgzVW1JN0NldjJaMGF5LVk4SDJZbnd0VWFBeFVZQlk?oc=5",
+      "date": "2026-12-18T05:12:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "연합뉴스",
       "kind": "언론 보도 모음",
       "title": "46돌 맞는 2027 프로야구, 역대 가장 이른 3월 20일 개막 - 연합뉴스",
@@ -477,15 +477,6 @@
       "title": "2027 프로야구 3월 20일 개막⋯정규시즌 경기 일정은? - 이투데이",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hdkw0eEl0WVNxbzJsUGY1TU1nVmhEUnFsVHlQaEJFTkdKa25zSkJLbXh5THV6ejhXS2VYN1k2alduUEk4alg5OS02WjJVc1lvSS04WQ?oc=5",
       "date": "2026-12-18T04:24:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "금강일보",
-      "kind": "언론 보도 모음",
-      "title": "KBO, 2027 프로야구 정규시즌 일정 공개… 우리 팀은 언제? - 금강일보",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBORGUtMi16M090LXAzRFEzUHVxbVBnTC0wV250VjJtcWRpOGprdkdMQTAwU05LNzZnRDI5ZFBycUFXLVZwaGwzcHhLd21HelZoeXRsSTN5OThUUHN6Z0ZPSFRELVN2b0FoTGc?oc=5",
-      "date": "2026-12-18T04:23:05+00:00"
     },
     {
       "league": "KBO",
@@ -531,6 +522,15 @@
       "title": "KBO, 일본 넥스트 베이스와 손잡고 과학적 선수 육성 나선다 - 전남일보|진일보",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaSFVtS3NjNXQtajA4MWZjWE5GcFU0WENqSTJ1SXNJWnpnSXo5cEVzN0wzOXpNUHktc183cmRZU29qQzkwUWxaUHZ2SUdQY3FmeXFYeXAyZ3g0RlJKaU5pTWNRWjQ4RWN2d2w2bWs0Yw?oc=5",
       "date": "2026-12-17T07:32:41+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "연합뉴스",
+      "kind": "언론 보도 모음",
+      "title": "KBO, 일본 넥스트베이스와 트레이닝센터 구축·운영 업무협약 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2UC1SZ2owMTlrZ1llcUxuYWtYUkNLR3JLeGN0R3VaZ3hPdEdueDdjQWhSSjV5dUtmdldoTmZkeFh4cnpwMl9MZGtzeGI4V0JWRm5YM2ZNNmJ3dVnSAWBBVV95cUxQVVpObHhEdFFvUkI2WlpROWtJMks4MXNabWZDYW04MHZNUkNva0hYWXRzTFZjaFRWeDNOM0ZjWWVFQkFENDBLaGd4NUNwcW1QZmNwWkU5NG9BYzBQLUhHN1I?oc=5",
+      "date": "2026-12-17T06:07:28+00:00"
     },
     {
       "league": "KBO",
