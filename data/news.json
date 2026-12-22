@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T07:30:33.519288+00:00",
+  "updated": "2026-12-22T09:06:27.864459+00:00",
   "items": [
     {
       "league": "MLB",
@@ -272,6 +272,15 @@
       "date": "2026-12-20T23:04:29+00:00"
     },
     {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "연합뉴스",
+      "kind": "언론 보도 모음",
+      "title": "[스포츠10대뉴스] ⑤구자욱, 전격 SSG 이적…200억 건너뛴 프로야구 FA 300억 시대 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yS3k3MjJheTRueEFxTTFCNExuNXRkOGw1Wkl4NUtDUVR6U29IYkhHT1hNWXFyZXhoRC1KblpHVmIxZjJfRjEyMkxOWDVWRXl3UTlDbTFZMEY1OXPSAWBBVV95cUxQc1FFS3lnYy1GTkMwakNUQTBPMzFFbC1DQlY3M0ExMWNPZG12TFdRY3JBNTFZczRmN2ZjSkhLVkxocnN2R0t1eVRuNGFVMmM2UTVGUGxkN0wtYkpCbzllUHY?oc=5",
+      "date": "2026-12-20T10:47:00+00:00"
+    },
+    {
       "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
@@ -400,15 +409,6 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "동아일보",
-      "kind": "언론 보도 모음",
-      "title": "2027 프로야구, 역대 가장 이른 3월20일 개막…류지현 감독, 친정 LG와 격돌 - 동아일보",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA0OHpLUXlOa2dXUVJsZG1ETUZrUmZqeDFXaERSQ0xHaXR4Q1VyVnFDUjMzUzNSVHFydXlpMDdMRWh2b2RJNURTeTFUQkNENkpHVG9YOG5nQWc3TEZzN0RvV0lKRWo0eC1WWDctSHd2ZTMxV3Jm0gFmQVVfeXFMTU5xR2dsdEstWEwxVEg0TGlVdUJyS0ZoNF95ZlRLaXAtcjdKekwwVkZRTzRjdjA4X01aOThlOEJHSkVXMFBQcUpMT195OW9pSXZTVGxfVDFGTmVnZzFzeUJtU0hnRzd3?oc=5",
-      "date": "2026-12-18T05:28:15+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "톱스타뉴스",
       "kind": "언론 보도 모음",
       "title": "KBO, 2027 프로야구 3월 20일 역대 최조기 개막…정규시즌 720경기 편성 - 톱스타뉴스",
@@ -501,6 +501,15 @@
       "source": "Google 뉴스 검색",
       "publisher": "머니투데이",
       "kind": "언론 보도 모음",
+      "title": "소년원에 나타난 KBO 총재와 홈런왕…야구로 새로운 인생 응원한다, 전국 10개 소년원 지원 - 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZSlhuVEItbXhPdUxqd0g2X2RiQzAwN3oydTdmM0kwTkdUclJvQXVoekRfTTZEdk5MdDZBNTRJVVNpRHdXNHRYNWxiYnpWQnduZXlmSzRSdFVVYWlUaEZDc1phTW56OTJWUEHSAW9BVV95cUxPTF9mcV81RlJkczhNcWFRMVFyLWhzUkM2RXhkVVJqb2lVRTBHUG1HTmo4RThTdUpwU1ZkOUFZU2tDb0tGQW4wN1pqT1paNGh1cHpJSzZyNWtiUVB2N2Vwbkh4Z2h5Skd0ak81ZE1fVEU?oc=5",
+      "date": "2026-12-17T03:40:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "머니투데이",
+      "kind": "언론 보도 모음",
       "title": "\"야구 말고 다른 일도 하는데…\" KBO 최초! 한화 방출 투수 제2의 인생, 이탈리아 야구 기적 이어간다 - 머니투데이",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wTzVKcjgyWHVXbjFReHZheUI4Wk9iMzQ2b29DakZVN2UydjMwQWFQQ3VGbFBXR1JWejVtZ2RxSUZuVVJOczdodS1seVhFYzFCWmFRLWw5bV8yS2ZuQy1xMFJianlERjJETWfSAW9BVV95cUxOblZ4RkpqNXRFMVBWOVZ6MGFHcTlMRk1ZYU1MUVVMMzZpUE5fS2RaQm9HYlVkUG5IU29MaTU1b1NGM0FmRlhpcGNtV0NtN29pUmpzVmxpbjYxbHBKY2tpQjdQTGhpdURmMG5WR3Bud28?oc=5",
       "date": "2026-12-16T16:17:00+00:00"
@@ -535,6 +544,15 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "연합뉴스",
+      "kind": "언론 보도 모음",
+      "title": "김건 이영민타격상·이영복 지도자상…야구·소프트볼인의 밤 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03LS1UVGlwckJIZXhTNndQTDJYY0hFWHp1QnA4VFRnSElWTVNnRjhOeHg3WXRlSzBXNXdhVlkwRHRUcEI2M1BCR0dzeXNYZElvRF9aRHRtTThkT2PSAWBBVV95cUxOZ3NHNWhBcVZndzJhblRkWTBhMTFuTkxvYmNMRjB3M0JqWEZkMFdud0NEV3FzeWM5Ykh6Qmdrd0d0ZlcydTBjOHR3SEVLWENQcmNiQ2lfaGdKV2hFOGVxQlg?oc=5",
+      "date": "2026-12-15T09:51:13+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "Chosunbiz",
       "kind": "언론 보도 모음",
       "title": "[사진]'2026 야구·소프트볼인의 밤' 축사하는 KBO - Chosunbiz",
@@ -544,29 +562,11 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "KBS 뉴스",
+      "publisher": "머니투데이",
       "kind": "언론 보도 모음",
-      "title": "프로야구 전 구단 ‘샐러리캡’ 준수…키움은 48억으로 최하위 - KBS 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Cc0pBQjFLSnNKeXpjNS1OcVZhcGlGdENkeDJzQjREeTlmVFJ4REhWbnNQMmUyVWVnODJ4LWVGU0N5ZWI5WXhEeDl2RV9YaTJsY1lJU0MwWU1xM2c?oc=5",
-      "date": "2026-12-15T08:18:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "남도일보",
-      "kind": "언론 보도 모음",
-      "title": "야구장 밖에서도 ‘홈런’…이범호 KIA 감독, KBO 골프대회 우승 - 남도일보",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPMkh2eS1CVnNRNXc0SVRxX1hMaFZpcXZOUHBodjQzTU1ycE8zRnFFYzJkWUFDb185UGg1b2ZQWHE3dHc2cFFtRzIxejdSMkhMcEpBVElORHRobTBvMkpVYjNCekhfbEJiNmZ6d9IBcEFVX3lxTE5KMmEwX2Yzb3ZpVzJOMU8wOEprN3h4dFdZRktmX2RXUHBEQ1d0emFDcndZcFFZRjFnZEE2b0t6N1hNLXM2SEd3QjVMUDY0U3FOTEd1b1g1ejBEMXo0VGkyQXotNmRjVzRVZno1Y0tGeGI?oc=5",
-      "date": "2026-12-15T08:00:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "연합뉴스",
-      "kind": "언론 보도 모음",
-      "title": "프로야구 LG, 연봉 상위 40명에 137억원 지출 1위…키움 최하위 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WdXNyODdsT3huWWZ4MzV0UmljN0lnNmdMYjh2XzFoQ2VObW5aUFI2T293bEo0cGFpa05pUlNBRjNENXR6dEtpMThFcEhlaEtXXzh5YkllVXpUZ3fSAWBBVV95cUxOUnJjRm50RGhCdE9vZ3VDUzdnckQ4RHJtN1V3a3VBVTJKbXYyUVZFcmtkcU4wQmZlZ2psTnNkUjQ3MGtsMnVSVjVQYy1pMUpnelVycWZOYkxteTNGSGxndzU?oc=5",
-      "date": "2026-12-15T07:43:07+00:00"
+      "title": "[사진]'2026 야구·소프트볼인의 밤' 축사하는 KBO - 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jWXgxMnZxZVZnNmRGZGxRWHpKdkd5SmZNaVI3dDliWW96Vk5fcWE2UjZYc2ZYeTZQZmN5MkEwT3dzVExTU2NiWVdkVVlKWGROMzFCVndCbFozSGVXUTN0WnB1OU44N0ZlQXfSAW9BVV95cUxPSFQwTGJNWHl5VHJ2RWNZQ1JzVjVHTjhvaDZCMWM5YVZ5UnZXcF9aNndUZTJRZ3NQd0tYTTZhdlZpdWQwLXJPc3ZlUWZOdFk0X3dZN3huUUlobDg4cDF0Ykd4X3pPcVdGbHFfbWw4Ymc?oc=5",
+      "date": "2026-12-15T09:07:00+00:00"
     },
     {
       "league": "MLB",
