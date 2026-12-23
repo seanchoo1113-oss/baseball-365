@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-23T20:58:00.876762+00:00",
+  "updated": "2026-12-23T22:55:26.790767+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Liam Hicks Can Break the Mold for the Rays",
+      "url": "https://www.mlbtraderumors.com/2026/12/liam-hicks-can-break-the-mold-for-the-rays.html",
+      "date": "2026-12-23T22:45:04+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Reds hire Wittgren as assistant pitching coach",
+      "url": "https://www.mlb.com/news/nick-wittgren-hired-as-reds-assistant-pitching-coach",
+      "date": "2026-12-23T21:45:54+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -9,6 +27,15 @@
       "title": "Poll: Which City Should MLB Expand To Next?",
       "url": "https://www.mlbtraderumors.com/2026/12/poll-which-city-should-mlb-expand-to-next.html",
       "date": "2026-12-23T20:50:15+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "These are the most popular Minor Leaguers in each state",
+      "url": "https://www.mlb.com/news/most-popular-minor-league-players-in-each-state-2026",
+      "date": "2026-12-23T20:30:00+00:00"
     },
     {
       "league": "MLB",
@@ -263,13 +290,13 @@
       "date": "2026-12-22T12:01:00+00:00"
     },
     {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Poll: Does MLB Have A Competitive Balance Problem?",
-      "url": "https://www.mlbtraderumors.com/2026/12/poll-does-mlb-have-competitive-balance-problem.html",
-      "date": "2026-12-22T03:59:33+00:00"
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "머니투데이",
+      "kind": "언론 보도 모음",
+      "title": "여자야구 선수→기록원→피치클락 운영도 해봤는데... 여성 야구팬은 '왜' 10년 만에 KBO 심판학교 다시 찾았나 [인터뷰] - 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NVWpxeXJVRkFhdjFVS28teDI3RmxDQVdUaUpXZWtLeW9QbnlRdmpEZzNRVHU4VHdhR2hzbjE1c2h1VVE4TkRxNkdiM1VKV284cjRrUk1ocmpGNFRLM3BIekxvU0hjbU9XTFHSAW9BVV95cUxOeEIxMl9ZMnl4RzZWN2d6MUl0NWFNcGNnR3hIVUt3SlY3TlJvZDdtS0FZdXF0bHFoeXVwdFplT1Vla1ZDVHRmeExZd1NuSkt1LVlOSWpqS05BZlFSRzNURmlMVVNmSWRJeVh0SWRtWTQ?oc=5",
+      "date": "2026-12-22T03:31:00+00:00"
     },
     {
       "league": "MLB",
@@ -393,15 +420,6 @@
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
-      "title": "Walter Johnson's greatest game brought Washington its first title",
-      "url": "https://www.mlb.com/news/walter-johnson-on-the-best-game-of-his-career",
-      "date": "2026-12-21T02:42:35+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
       "title": "2026 by the numbers: The Year in Prospects",
       "url": "https://www.mlb.com/news/mlb-pipeline-2026-by-the-numbers",
       "date": "2026-12-20T23:55:00+00:00"
@@ -414,24 +432,6 @@
       "title": "[스포츠10대뉴스] ⑤구자욱, 전격 SSG 이적…200억 건너뛴 프로야구 FA 300억 시대 - 연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yS3k3MjJheTRueEFxTTFCNExuNXRkOGw1Wkl4NUtDUVR6U29IYkhHT1hNWXFyZXhoRC1KblpHVmIxZjJfRjEyMkxOWDVWRXl3UTlDbTFZMEY1OXPSAWBBVV95cUxQc1FFS3lnYy1GTkMwakNUQTBPMzFFbC1DQlY3M0ExMWNPZG12TFdRY3JBNTFZczRmN2ZjSkhLVkxocnN2R0t1eVRuNGFVMmM2UTVGUGxkN0wtYkpCbzllUHY?oc=5",
       "date": "2026-12-20T10:47:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "국제신문",
-      "kind": "언론 보도 모음",
-      "title": "2027 프로야구 개막일, 역대 가장 이른 3월 20일 - 국제신문",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORVFjRlVybEFXczl1UUc5djlheEhoQU5WSTdSVkJMeHMwRzBrcVhvYlJlV3U2MkNSam9QZ2NVNEt0VGw0OVczN1ZoZXBuSUgxUDFuQ0dxcXlTdVlObl8wM1RBMzA3cXVGd0N1Y01tZ3ZPSzNGc19IN0hBbzB6Tk9DOTQxd1J2RW5VbmxpaE9R?oc=5",
-      "date": "2026-12-20T10:44:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "250 for 250: Top 10 records that define baseball",
-      "url": "https://www.mlb.com/news/top-records-that-define-baseball",
-      "date": "2026-12-20T04:15:00+00:00"
     },
     {
       "league": "KBO",
