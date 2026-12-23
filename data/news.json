@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-23T09:06:47.907531+00:00",
+  "updated": "2026-12-23T11:00:46.217390+00:00",
   "items": [
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "연합뉴스TV",
+      "kind": "언론 보도 모음",
+      "title": "NC, 김주원과 10년 310억 비FA 다년 계약…KBO 역대 최대 - 연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SUGxIR1owNEJybWplNWlLbmc1SmtnNHMzYkhMdVhYYlNpak1TYWF6SUcxTlJ2Q29PWXdvWTRWNmxHekk0REZTWHZHNEVEVGJCYTF5UHJjS1RCUW5aazRWT0tzS3ZCMVU?oc=5",
+      "date": "2026-12-23T09:31:00+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB.com",
@@ -459,15 +468,6 @@
       "title": "46돌 맞는 2027 프로야구, 역대 가장 이른 3월 20일 개막 - 연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TQnF4aWNGMWZ4NDkxZXA5eGw4eWo5c2VLWEZTcV9HZ2RneXlGRm1QcEJ1WUdoVXFzV0gtZ3p2ZnJjRVVwX043dnRRWW9sV0NKYnRCMVJIWTlsVTTSAWBBVV95cUxNVUpnT3c2Qm5rdmlIMjBsSWowZGM4R1pwYWdvZDRzSkp2YTRNUEw1UkZtU3pyaHJCVjVIZExHTHZjRWRfVkF5aXJEMFJnX1JzSFR2S3ZqMjBFQnV1LUpNVEg?oc=5",
       "date": "2026-12-18T05:07:30+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "뉴스핌",
-      "kind": "언론 보도 모음",
-      "title": "[AI그래픽] 2027 KBO리그 개막 및 정규리그 일정 발표 - 뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB0c0pWSHhFZWlXRU1Ob1FzOVZxQ0MwU0NVeXhRcjh5d1hXRVNibXFzT1FiZnM2aTgzeHJwOVNsMkYwenRRSzIzWjg0ZDM4M1l0YzRMUXZWUFVHNnIt?oc=5",
-      "date": "2026-12-18T05:06:00+00:00"
     },
     {
       "league": "KBO",
