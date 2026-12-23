@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T07:30:21.469267+00:00",
+  "updated": "2026-12-23T09:06:47.907531+00:00",
   "items": [
     {
       "league": "MLB",
@@ -362,15 +362,6 @@
       "date": "2026-12-20T10:47:00+00:00"
     },
     {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "경남신문",
-      "kind": "언론 보도 모음",
-      "title": "2027 프로야구, 3월 20일 ‘플레이볼’ - 경남신문",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBBYUphRjNBWWt4bUNnNFRXUE1TUXFfSGZQaDNZdG1ZMGtWRTVZNXgydWd4WlJyM2RsX2M5SGFFbVFoUE9aWmlSclZxX3BtYm9aeEJlbmd1TlBTUTNxWVpuRWdtc3JTWVJSNElv?oc=5",
-      "date": "2026-12-20T09:51:50+00:00"
-    },
-    {
       "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
@@ -474,6 +465,15 @@
       "source": "Google 뉴스 검색",
       "publisher": "뉴스핌",
       "kind": "언론 보도 모음",
+      "title": "[AI그래픽] 2027 KBO리그 개막 및 정규리그 일정 발표 - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB0c0pWSHhFZWlXRU1Ob1FzOVZxQ0MwU0NVeXhRcjh5d1hXRVNibXFzT1FiZnM2aTgzeHJwOVNsMkYwenRRSzIzWjg0ZDM4M1l0YzRMUXZWUFVHNnIt?oc=5",
+      "date": "2026-12-18T05:06:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "뉴스핌",
+      "kind": "언론 보도 모음",
       "title": "[프로야구] 2027시즌 KBO 내년 3월 20일 대구·수원·광주·잠실·문학 개막전 - 뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBIM0tMdVlOSUFDa3M3Zlk2VW5fUXUxVTRjalZjbnF3dDdOclRQRzdpdl9ydTZpT2VYX3VNYzVQOTJWc01YT0NUVGd5eVNPZVZSM2U3ZHRra2hMd3BS?oc=5",
       "date": "2026-12-18T04:42:00+00:00"
@@ -564,18 +564,18 @@
       "source": "Google 뉴스 검색",
       "publisher": "머니투데이",
       "kind": "언론 보도 모음",
-      "title": "\"야구 말고 다른 일도 하는데…\" KBO 최초! 한화 방출 투수 제2의 인생, 이탈리아 야구 기적 이어간다 - 머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wTzVKcjgyWHVXbjFReHZheUI4Wk9iMzQ2b29DakZVN2UydjMwQWFQQ3VGbFBXR1JWejVtZ2RxSUZuVVJOczdodS1seVhFYzFCWmFRLWw5bV8yS2ZuQy1xMFJianlERjJETWfSAW9BVV95cUxOblZ4RkpqNXRFMVBWOVZ6MGFHcTlMRk1ZYU1MUVVMMzZpUE5fS2RaQm9HYlVkUG5IU29MaTU1b1NGM0FmRlhpcGNtV0NtN29pUmpzVmxpbjYxbHBKY2tpQjdQTGhpdURmMG5WR3Bud28?oc=5",
-      "date": "2026-12-16T16:17:00+00:00"
+      "title": "소년원에 나타난 KBO 총재와 홈런왕…야구로 새로운 인생 응원한다, 전국 10개 소년원 지원 - 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZSlhuVEItbXhPdUxqd0g2X2RiQzAwN3oydTdmM0kwTkdUclJvQXVoekRfTTZEdk5MdDZBNTRJVVNpRHdXNHRYNWxiYnpWQnduZXlmSzRSdFVVYWlUaEZDc1phTW56OTJWUEHSAW9BVV95cUxPTF9mcV81RlJkczhNcWFRMVFyLWhzUkM2RXhkVVJqb2lVRTBHUG1HTmo4RThTdUpwU1ZkOUFZU2tDb0tGQW4wN1pqT1paNGh1cHpJSzZyNWtiUVB2N2Vwbkh4Z2h5Skd0ak81ZE1fVEU?oc=5",
+      "date": "2026-12-17T03:40:00+00:00"
     },
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "시사IN",
+      "publisher": "머니투데이",
       "kind": "언론 보도 모음",
-      "title": "롯데 34년 무관, 각본 같은 승리··· 2026 KBO 올해의 장면들 [경기장의 안과 밖] - 시사IN",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XNldnUVRBemRIN3ZiWS14bG1NRjRQU2J3b3dUNDdabl9JZTA1RUx1NU82RFF1NmJDN2tTX29pMlo0cDV1dHFUUXBVMG5MX2t0dlBiM0UxdU5LRWk1QS1VM0hOaTdOUkx2a1E?oc=5",
-      "date": "2026-12-16T08:00:00+00:00"
+      "title": "\"야구 말고 다른 일도 하는데…\" KBO 최초! 한화 방출 투수 제2의 인생, 이탈리아 야구 기적 이어간다 - 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wTzVKcjgyWHVXbjFReHZheUI4Wk9iMzQ2b29DakZVN2UydjMwQWFQQ3VGbFBXR1JWejVtZ2RxSUZuVVJOczdodS1seVhFYzFCWmFRLWw5bV8yS2ZuQy1xMFJianlERjJETWfSAW9BVV95cUxOblZ4RkpqNXRFMVBWOVZ6MGFHcTlMRk1ZYU1MUVVMMzZpUE5fS2RaQm9HYlVkUG5IU29MaTU1b1NGM0FmRlhpcGNtV0NtN29pUmpzVmxpbjYxbHBKY2tpQjdQTGhpdURmMG5WR3Bud28?oc=5",
+      "date": "2026-12-16T16:17:00+00:00"
     },
     {
       "league": "MLB",
