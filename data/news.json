@@ -1,6 +1,96 @@
 {
-  "updated": "2026-12-24T03:06:59.522931+00:00",
+  "updated": "2026-12-24T05:10:59.905537+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "These are the most popular Minor Leaguers in each state",
+      "url": "https://www.mlb.com/news/most-popular-minor-league-players-in-each-state-2026",
+      "date": "2026-12-24T05:04:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "The at-bat that took 85 minutes",
+      "url": "https://www.mlb.com/news/longest-at-bat-ever",
+      "date": "2026-12-24T05:04:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Best baseball players born on Christmas Eve",
+      "url": "https://www.mlb.com/news/baseball-birthdays-for-christmas-eve-december-24",
+      "date": "2026-12-24T05:00:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "The Maine Christmas tree farmer who played a pivotal role in discovering Jackie Robinson",
+      "url": "https://www.mlb.com/news/clyde-sukeforth-scouted-jackie-robinson-roberto-clemente",
+      "date": "2026-12-24T04:33:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "전남투데이",
+      "kind": "언론 보도 모음",
+      "title": "KBO 허구연 총재, 위성곤 제주도지사와 제주 야구 발전 방안 논의 - 전남투데이",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5BSzRINjR4WTJtbnlwTzlaYTBoVnNmQTFFU0Y5aDVKSEo1Qm5MYkJwWjk2ay1NdEMtVXFJc2RrX21XQXN2V0xneGYybFl4cnVYZGZfZVZZdlZMZElpUzk0bnJGbw?oc=5",
+      "date": "2026-12-24T04:10:26+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Poll: Which City Should MLB Expand To Next?",
+      "url": "https://www.mlbtraderumors.com/2026/12/poll-which-city-should-mlb-expand-to-next.html",
+      "date": "2026-12-24T03:59:15+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "This Date In Transactions History: The Daulton Varsho Trade",
+      "url": "https://www.mlbtraderumors.com/2026/12/this-date-in-transactions-history-the-daulton-varsho-trade.html",
+      "date": "2026-12-24T03:15:02+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "한스경제",
+      "kind": "언론 보도 모음",
+      "title": "허구연 KBO 총재, 위성곤 도지사 만나 제주 야구 인프라 논의 - 한스경제",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uUVp0Y05KUzI4ZEFqVlhNcG5oMVF4ZnNRRExkUlpmblBKbjJFT3lJQVJ5ZGlodWltbTdOQjQyNUhCNWM5VHRMdEVycWJOLXhDYW41Ym9nTU5EdS1xRGN4V2o1RkVvajM3Umd2N9IBb0FVX3lxTE1jY2ExUm9XSzNrdU03WFBLZzliTkd4d3ZoaFZ6S3JxTmlJWXJKc0FZdGJnZHRLdWZSTEJvOUtZaDVfQ1NSaHZTRHhnZTh3Ym5TTTMtUy1uNmhLV3pSQ2JxYWhZU0xSVGZwZzZ1VVF0SQ?oc=5",
+      "date": "2026-12-24T02:39:05+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "The All-Holiday team of your dreams",
+      "url": "https://www.mlb.com/news/baseball-players-with-holiday-names",
+      "date": "2026-12-24T02:27:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "4 reasons Buehrle deserves to be in Hall of Fame",
+      "url": "https://www.mlb.com/news/mark-buehrle-hall-of-fame-case",
+      "date": "2026-12-24T02:22:00+00:00"
+    },
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
@@ -78,24 +168,6 @@
       "source": "MLB Trade Rumors",
       "publisher": "MLB Trade Rumors",
       "kind": "이적시장 보도",
-      "title": "Poll: Which City Should MLB Expand To Next?",
-      "url": "https://www.mlbtraderumors.com/2026/12/poll-which-city-should-mlb-expand-to-next.html",
-      "date": "2026-12-23T20:50:15+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "These are the most popular Minor Leaguers in each state",
-      "url": "https://www.mlb.com/news/most-popular-minor-league-players-in-each-state-2026",
-      "date": "2026-12-23T20:30:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
       "title": "Read The Transcript Of Our Live Chat With Former MLB Pitcher Pat Ahearne",
       "url": "https://www.mlbtraderumors.com/2026/12/live-chat-with-former-mlb-pitcher-pat-ahearne.html",
       "date": "2026-12-23T18:55:43+00:00"
@@ -155,15 +227,6 @@
       "date": "2026-12-23T09:31:00+00:00"
     },
     {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "조선일보",
-      "kind": "언론 보도 모음",
-      "title": "박진만 vs 마쓰이 맞대결이라니…‘KBO 챔피언’ 삼성, 日 명문 요미우리와 격돌 - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVWp5SEtQaTUtdGlRX3lxZnBJTjJReElHbWlfTVFrVGtELXlUcGpUc0xGRHNITWtkRlR0LXdtMHBXSVZFUHpLcXBSZDIzVC1ZMU9hR1BleHZHT2pWbkF5YnRtbU5pM1d3YTBQUV9sSEt0Z3ZLMEZpbS0yOVRFY3E2SEVmOA?oc=5",
-      "date": "2026-12-23T08:09:42+00:00"
-    },
-    {
       "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
@@ -171,15 +234,6 @@
       "title": "4 reasons why King Félix belongs in the Hall of Fame",
       "url": "https://www.mlb.com/news/felix-hernandez-s-hall-of-fame-case",
       "date": "2026-12-23T05:07:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "The best baseball players born on Dec. 23",
-      "url": "https://www.mlb.com/news/baseball-birthdays-for-december-23",
-      "date": "2026-12-23T05:00:00+00:00"
     },
     {
       "league": "MLB",
@@ -282,15 +336,6 @@
     },
     {
       "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Read The Transcript Of Our Live Chat With Former MLB Pitcher Stephen Fife",
-      "url": "https://www.mlbtraderumors.com/2026/12/live-chat-with-former-mlb-pitcher-stephen-fife.html",
-      "date": "2026-12-22T17:55:08+00:00"
-    },
-    {
-      "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
@@ -375,15 +420,6 @@
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
-      "title": "The best second baseman in every team's history",
-      "url": "https://www.mlb.com/news/best-all-time-second-baseman-for-every-mlb-team",
-      "date": "2026-12-21T15:51:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
       "title": "Wonder what Ebbets Field would look like today? Here’s one take",
       "url": "https://www.mlb.com/news/mlb-and-marvel-bring-ebbets-field-to-life-in-avengers-doomsday",
       "date": "2026-12-21T14:57:16+00:00"
@@ -402,36 +438,9 @@
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
-      "title": "Former players open up about mental health in MLB Network special",
-      "url": "https://www.mlb.com/news/mlb-network-in-the-open-mental-health-special",
-      "date": "2026-12-21T02:49:20+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
       "title": "Ranking the top playoff heroes on the 2027 Hall of Fame ballot",
       "url": "https://www.mlb.com/news/top-playoff-performers-on-2027-mlb-hall-of-fame-ballot",
       "date": "2026-12-21T02:46:25+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "250 for 250: Top 10 rivalries",
-      "url": "https://www.mlb.com/news/top-rivalries-in-baseball-history",
-      "date": "2026-12-21T02:45:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "2026 by the numbers: The Year in Prospects",
-      "url": "https://www.mlb.com/news/mlb-pipeline-2026-by-the-numbers",
-      "date": "2026-12-20T23:55:00+00:00"
     },
     {
       "league": "KBO",
@@ -486,15 +495,6 @@
       "title": "46돌 맞는 2027 프로야구, 역대 가장 이른 3월 20일 개막 - 연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TQnF4aWNGMWZ4NDkxZXA5eGw4eWo5c2VLWEZTcV9HZ2RneXlGRm1QcEJ1WUdoVXFzV0gtZ3p2ZnJjRVVwX043dnRRWW9sV0NKYnRCMVJIWTlsVTTSAWBBVV95cUxNVUpnT3c2Qm5rdmlIMjBsSWowZGM4R1pwYWdvZDRzSkp2YTRNUEw1UkZtU3pyaHJCVjVIZExHTHZjRWRfVkF5aXJEMFJnX1JzSFR2S3ZqMjBFQnV1LUpNVEg?oc=5",
       "date": "2026-12-18T05:07:30+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "뉴스핌",
-      "kind": "언론 보도 모음",
-      "title": "[AI그래픽] 2027 KBO리그 개막 및 정규리그 일정 발표 - 뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB0c0pWSHhFZWlXRU1Ob1FzOVZxQ0MwU0NVeXhRcjh5d1hXRVNibXFzT1FiZnM2aTgzeHJwOVNsMkYwenRRSzIzWjg0ZDM4M1l0YzRMUXZWUFVHNnIt?oc=5",
-      "date": "2026-12-18T05:06:00+00:00"
     },
     {
       "league": "KBO",
