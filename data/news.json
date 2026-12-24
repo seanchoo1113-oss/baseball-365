@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-24T19:07:17.715414+00:00",
+  "updated": "2026-12-24T20:57:08.833812+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Reds sign 3 pitchers to Minor League deals",
+      "url": "https://www.mlb.com/news/reds-sign-pitchers-to-minor-league-contracts",
+      "date": "2026-12-24T20:34:30+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Poll: Do You Enjoy Watching Position Players Pitch?",
+      "url": "https://www.mlbtraderumors.com/2026/12/poll-do-you-enjoy-watching-position-players-pitch.html",
+      "date": "2026-12-24T19:45:06+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -63,15 +81,6 @@
       "title": "KBO·제주도, 야구 인프라 확충 논의…실내야구장 포함 전지훈련장 조성 검토 - BBS불교방송",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3LTY3cEhDRkZqaWJZYS15S19NaTRDLTlMbFl5bTlERnVRR2dRNHlRV2VwODZZZjF5bUhQTUthdXJRcU9xX3RoY0RIZE5VWkY1RVpRQk1mY0xKSHZEcnBRSU1kZ01HTWxVdWpZ?oc=5",
       "date": "2026-12-24T06:02:38+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "조선일보",
-      "kind": "언론 보도 모음",
-      "title": "KBO 트레이닝 센터 데이터 시스템 연동 및 구축 - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcm9hWksxd2dDdWZ0ZS1sSVdlbjU1eTlRTWYwbE5jMmR6ZWExUkFvWHFRc2hMYTNJekFDdHBIVXh0cVo2ZURuRFFEWUc3TmkzQUVkcnBEZ1dOUlB1c0JtZkJpakNkR2JweFZuMjZibzhsUGx6YjJocXJLQVl6UnRpTk1tOA?oc=5",
-      "date": "2026-12-24T05:33:00+00:00"
     },
     {
       "league": "MLB",
@@ -371,15 +380,6 @@
       "date": "2026-12-23T03:14:35+00:00"
     },
     {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Austin Cox Signs With NPB’s Yokohama DeNA BayStars",
-      "url": "https://www.mlbtraderumors.com/2026/12/austin-cox-signs-with-npbs-yokohama-dena-baystars.html",
-      "date": "2026-12-23T01:25:58+00:00"
-    },
-    {
       "league": "KBO",
       "source": "Google 뉴스 검색",
       "publisher": "머니투데이",
@@ -450,15 +450,6 @@
       "title": "'제주서 서울로, 울산서 부부가 함께' KBO 심판학교의 뜨거운 겨울, 62세 야구팬은 왜 영하 1℃ 강추위에도 운동장으로 향했나 - 머니투데이",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ablVsQ3NTZ3RYMjVqY1R5SWhCRnVPejF2NnoyM1FsRjg1a2JlcTZzdHJrRnQ5aV9Pd2JNaGhERkF1M0I5Z0tqYWo4T0FteGZ6ZmhSdm1Jc1ZkZGdEdHYyU1B3N3lkX3JIUkHSAW9BVV95cUxNbEd3N3Z6ZnZkdDcxZmdjMTVmak1CV1BFcDFnVUV0T1JnQTBlak1nZk1LU1F1RFdEX0FVNFFndzVwa0k3VFVzbmRFUERyY3lKLTNzTDJnX3Z3dlVJbFZYTUVQQ1lXVmw1dF9UZ0JZTVk?oc=5",
       "date": "2026-12-22T02:01:40+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Retired players talk post-playing transition during mental health panel",
-      "url": "https://www.mlb.com/news/j-p-arencibia-kevin-pillar-travis-snider-mental-health-panel",
-      "date": "2026-12-21T22:14:28+00:00"
     },
     {
       "league": "MLB",
@@ -540,6 +531,15 @@
       "title": "‘3월 20일 출발’ 2027시즌 프로야구, 역대 가장 빠른 개막전 열린다 - KBS 뉴스",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE90aFFpcHBfT3dHaGxVU21lTmR4WVU2bDA3MURJLTNQQ2F2RmtjU18zMHltMHdsUWZhSWNYcnpNWEllLTM4ajBxamljQzRkR3RvQlRWd20xd1prbVB0dHZWZVpMamhTZw?oc=5",
       "date": "2026-12-18T05:53:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "동아일보",
+      "kind": "언론 보도 모음",
+      "title": "2027 프로야구, 역대 가장 이른 3월20일 개막…류지현 감독, 친정 LG와 격돌 - 동아일보",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA0OHpLUXlOa2dXUVJsZG1ETUZrUmZqeDFXaERSQ0xHaXR4Q1VyVnFDUjMzUzNSVHFydXlpMDdMRWh2b2RJNURTeTFUQkNENkpHVG9YOG5nQWc3TEZzN0RvV0lKRWo0eC1WWDctSHd2ZTMxV3Jm0gFmQVVfeXFMTU5xR2dsdEstWEwxVEg0TGlVdUJyS0ZoNF95ZlRLaXAtcjdKekwwVkZRTzRjdjA4X01aOThlOEJHSkVXMFBQcUpMT195OW9pSXZTVGxfVDFGTmVnZzFzeUJtU0hnRzd3?oc=5",
+      "date": "2026-12-18T05:28:15+00:00"
     },
     {
       "league": "KBO",
