@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T07:29:55.880624+00:00",
+  "updated": "2026-12-24T09:08:28.486113+00:00",
   "items": [
     {
       "league": "KBO",
@@ -7,8 +7,17 @@
       "publisher": "세계일보",
       "kind": "언론 보도 모음",
       "title": "KBO, 제주 야구 인프라 확충 나선다… 데이터 기반 선수 육성 추진 - 세계일보",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1fZEhrdWdUSnd1XzVnUVg1TTZSRUxNbVJlX3lpSlpFZWhHM215NjlUbjdiV0laemRIUmp6NF9SQ2gxV1M2ZUxhWktrc2g0SktQUG9yTThGX2E?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1QVk5TNVVBV2FLRWhVYTk5Q0EwRkxjZjlBY0VqRkRBMHgxVlRnMkVMcjI3a2RrRUFUVVFvYWVybDczbVphRUJRMENQNnBoWHpYX0k4Wg?oc=5",
       "date": "2026-12-24T06:43:05+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "경인매일",
+      "kind": "언론 보도 모음",
+      "title": "한국 프로야구 레전드 조계현 KBO 전력강화위원장, 더함장터 나눔 기부 동참 - 경인매일",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE05ZzZOYlhmWHhBSVdvZndBYW1oT1lGdm1ZX05jVTdRb05IVFFYTExKZ1ZjNHpONzhRbUl5TmdpR09pSGRPYWtOQmZ1MVhzNjRwQ0o4R2l4OWI4WWRMbXk0UGw2S2oyMnNp?oc=5",
+      "date": "2026-12-24T06:42:58+00:00"
     },
     {
       "league": "KBO",
@@ -18,6 +27,15 @@
       "title": "KBO·제주도, 야구 인프라 확충 논의…실내야구장 포함 전지훈련장 조성 검토 - BBS불교방송",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3LTY3cEhDRkZqaWJZYS15S19NaTRDLTlMbFl5bTlERnVRR2dRNHlRV2VwODZZZjF5bUhQTUthdXJRcU9xX3RoY0RIZE5VWkY1RVpRQk1mY0xKSHZEcnBRSU1kZ01HTWxVdWpZ?oc=5",
       "date": "2026-12-24T06:02:38+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "조선일보",
+      "kind": "언론 보도 모음",
+      "title": "KBO 트레이닝 센터 데이터 시스템 연동 및 구축 - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcm9hWksxd2dDdWZ0ZS1sSVdlbjU1eTlRTWYwbE5jMmR6ZWExUkFvWHFRc2hMYTNJekFDdHBIVXh0cVo2ZURuRFFEWUc3TmkzQUVkcnBEZ1dOUlB1c0JtZkJpakNkR2JweFZuMjZibzhsUGx6YjJocXJLQVl6UnRpTk1tOA?oc=5",
+      "date": "2026-12-24T05:31:00+00:00"
     },
     {
       "league": "MLB",
@@ -117,15 +135,6 @@
       "title": "4 reasons Buehrle deserves to be in Hall of Fame",
       "url": "https://www.mlb.com/news/mark-buehrle-hall-of-fame-case",
       "date": "2026-12-24T02:22:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "스타뉴스",
-      "kind": "언론 보도 모음",
-      "title": "1300만 관중 시대, 좋은 심판은 저절로 나오지 않는다... 한국야구의 또 다른 미래 키우는 KBO 심판학교 - 스타뉴스",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NLTN3Z3ltQ21pZEJmZnB4YzhfbENUaVVkVU85LTdjSklSUGZFTEgtRzJRV0lwblFZbWRPZ0wxNHVVRjhWb2FaemFYOTdmekFPdk9uNHlMRjdLTklwdVVicGlVYzdBdkZUT3hqeHlkb0tzd2F5bXc?oc=5",
-      "date": "2026-12-24T02:01:00+00:00"
     },
     {
       "league": "KBO",
@@ -452,6 +461,15 @@
       "date": "2026-12-21T14:57:16+00:00"
     },
     {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "연합뉴스",
+      "kind": "언론 보도 모음",
+      "title": "4년 만에 지갑 연 키움…KBO 순위 뒤흔들까 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5VMVFpUjdYc3pWQnJCZlhVa2lXYjlpdmNRMldhRFowVVBSRVFhaGM4YTRoTEZCQzV0NFRhWWdLeEV5QmJnT3dmcG8zSkduaFBXZkJKRGZMMy1RZUN3Mi0xctIBYEFVX3lxTE5VMVFpUjdYc3pWQnJCZlhVa2lXYjlpdmNRMldhRFowVVBSRVFhaGM4YTRoTEZCQzV0NFRhWWdLeEV5QmJnT3dmcG8zSkduaFBXZkJKRGZMMy1RZUN3Mi0xcg?oc=5",
+      "date": "2026-12-21T04:21:20+00:00"
+    },
+    {
       "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
@@ -508,15 +526,6 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "KBS 뉴스",
-      "kind": "언론 보도 모음",
-      "title": "‘3월 20일 출발’ 2027시즌 프로야구, 역대 가장 빠른 개막전 열린다 - KBS 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE90aFFpcHBfT3dHaGxVU21lTmR4WVU2bDA3MURJLTNQQ2F2RmtjU18zMHltMHdsUWZhSWNYcnpNWEllLTM4ajBxamljQzRkR3RvQlRWd20xd1prbVB0dHZWZVpMamhTZw?oc=5",
-      "date": "2026-12-18T05:53:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "연합뉴스",
       "kind": "언론 보도 모음",
       "title": "46돌 맞는 2027 프로야구, 역대 가장 이른 3월 20일 개막 - 연합뉴스",
@@ -567,15 +576,6 @@
       "title": "[프로야구] KBO, 일본 넥스트 베이스와 업무협약…스포츠 과학 기반 선수 육성 - 뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBrUU4tMVU3bWVKM0N4X0puLWZFRkZaNV9WazY2dGJjamUyMjA0dU5UUTlyYWNUajlVX0JVUklVbnk2T3hJV3FQZDZ6WFE2ZV95STAxQW15VXBNcldK?oc=5",
       "date": "2026-12-17T10:07:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "전남일보|진일보",
-      "kind": "언론 보도 모음",
-      "title": "KBO, 일본 넥스트 베이스와 손잡고 과학적 선수 육성 나선다 - 전남일보|진일보",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaSFVtS3NjNXQtajA4MWZjWE5GcFU0WENqSTJ1SXNJWnpnSXo5cEVzN0wzOXpNUHktc183cmRZU29qQzkwUWxaUHZ2SUdQY3FmeXFYeXAyZ3g0RlJKaU5pTWNRWjQ4RWN2d2w2bWs0Yw?oc=5",
-      "date": "2026-12-17T07:32:41+00:00"
     },
     {
       "league": "MLB",
