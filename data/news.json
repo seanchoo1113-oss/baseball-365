@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T11:08:50.245655+00:00",
+  "updated": "2026-12-24T13:21:48.193895+00:00",
   "items": [
     {
       "league": "KBO",
@@ -35,7 +35,7 @@
       "kind": "언론 보도 모음",
       "title": "KBO 트레이닝 센터 데이터 시스템 연동 및 구축 - 조선일보",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcm9hWksxd2dDdWZ0ZS1sSVdlbjU1eTlRTWYwbE5jMmR6ZWExUkFvWHFRc2hMYTNJekFDdHBIVXh0cVo2ZURuRFFEWUc3TmkzQUVkcnBEZ1dOUlB1c0JtZkJpakNkR2JweFZuMjZibzhsUGx6YjJocXJLQVl6UnRpTk1tOA?oc=5",
-      "date": "2026-12-24T05:31:00+00:00"
+      "date": "2026-12-24T05:33:00+00:00"
     },
     {
       "league": "MLB",
@@ -106,7 +106,7 @@
       "publisher": "한스경제",
       "kind": "언론 보도 모음",
       "title": "허구연 KBO 총재, 위성곤 도지사 만나 제주 야구 인프라 논의 - 한스경제",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uUVp0Y05KUzI4ZEFqVlhNcG5oMVF4ZnNRRExkUlpmblBKbjJFT3lJQVJ5ZGlodWltbTdOQjQyNUhCNWM5VHRMdEVycWJOLXhDYW41Ym9nTU5EdS1xRGN4V2o1RkVvajM3Umd2N9IBb0FVX3lxTE1jY2ExUm9XSzNrdU03WFBLZzliTkd4d3ZoaFZ6S3JxTmlJWXJKc0FZdGJnZHRLdWZSTEJvOUtZaDVfQ1NSaHZTRHhnZTh3Ym5TTTMtUy1uNmhLV3pSQ2JxYWhZU0xSVGZwZzZ1VVF0SQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE42Q19wNG9hWjAyS0lITnJPZlplczNieTZhZWFvZG4yV3IxSUxTZ0dZSU9QZTFjdFN5bEs1QTJYaFVKYzFqSnlKWDE4dHBKUjA0SnlfT29GNDFOVWtrWXZ0a21VYU96Ylc1NHNJ0gFvQVVfeXFMTWNjYTFSb1dLM2t1TTdYUEtnOWJOR3h3dmhoVnpLcnFOaUlZckpzQVl0YmdkdEt1ZlJMQm85S1loNV9DU1JodlNEeGdlOHdiblNNMy1TLW42aEtXelJDYnFhaFlTTFJUZnBnNnVVUXRJ?oc=5",
       "date": "2026-12-24T02:39:05+00:00"
     },
     {
@@ -126,15 +126,6 @@
       "title": "4 reasons Buehrle deserves to be in Hall of Fame",
       "url": "https://www.mlb.com/news/mark-buehrle-hall-of-fame-case",
       "date": "2026-12-24T02:22:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "스타뉴스",
-      "kind": "언론 보도 모음",
-      "title": "1300만 관중 시대, 좋은 심판은 저절로 나오지 않는다... 한국야구의 또 다른 미래 키우는 KBO 심판학교 - 스타뉴스",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NLTN3Z3ltQ21pZEJmZnB4YzhfbENUaVVkVU85LTdjSklSUGZFTEgtRzJRV0lwblFZbWRPZ0wxNHVVRjhWb2FaemFYOTdmekFPdk9uNHlMRjdLTklwdVVicGlVYzdBdkZUT3hqeHlkb0tzd2F5bXc?oc=5",
-      "date": "2026-12-24T02:01:00+00:00"
     },
     {
       "league": "KBO",
@@ -522,6 +513,15 @@
       "title": "2027 프로야구 3월 20일 개막…잠실 대체구장 첫 경기는 한화-LG - 포커스타임즈",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tbHJZWGh3TUNjX0pLbFF2ZE5oUEJWY0lqNFRKOUVzeTFZZmhlVW1xX084aXNGZWZLOHF4SWFvSHVOOEYyZk85OXpKc3UzdTVBWWxSWmd0ZjE?oc=5",
       "date": "2026-12-18T06:39:59+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "KBS 뉴스",
+      "kind": "언론 보도 모음",
+      "title": "‘3월 20일 출발’ 2027시즌 프로야구, 역대 가장 빠른 개막전 열린다 - KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE90aFFpcHBfT3dHaGxVU21lTmR4WVU2bDA3MURJLTNQQ2F2RmtjU18zMHltMHdsUWZhSWNYcnpNWEllLTM4ajBxamljQzRkR3RvQlRWd20xd1prbVB0dHZWZVpMamhTZw?oc=5",
+      "date": "2026-12-18T05:53:00+00:00"
     },
     {
       "league": "KBO",
