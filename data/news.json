@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-24T20:57:08.833812+00:00",
+  "updated": "2026-12-24T22:58:06.606015+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Phillies Sign Lou Trivino, Josh Simpson To Minors Contracts",
+      "url": "https://www.mlbtraderumors.com/2026/12/phillies-sign-lou-trivino-josh-simpson-to-minors-contracts.html",
+      "date": "2026-12-24T22:36:08+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Bobby Shantz Passes Away",
+      "url": "https://www.mlbtraderumors.com/2026/12/bobby-shantz-passes-away.html",
+      "date": "2026-12-24T21:18:09+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB.com",
@@ -360,24 +378,6 @@
       "title": "250 for 250: Top 10 in-stadium traditions",
       "url": "https://www.mlb.com/news/top-in-stadium-traditions-in-baseball-history",
       "date": "2026-12-23T04:24:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Michael Lorenzen Signs With KBO’s KT Wiz",
-      "url": "https://www.mlbtraderumors.com/2026/12/michael-lorenzen-signs-kbo-korea-kt-wiz.html",
-      "date": "2026-12-23T03:59:14+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "White Sox To Add Nick Otte To Coaching Staff",
-      "url": "https://www.mlbtraderumors.com/2026/12/white-sox-to-add-nick-otte-to-coaching-staff.html",
-      "date": "2026-12-23T03:14:35+00:00"
     },
     {
       "league": "KBO",
