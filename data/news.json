@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-24T01:27:10.357821+00:00",
+  "updated": "2026-12-24T03:06:59.522931+00:00",
   "items": [
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "스타뉴스",
+      "kind": "언론 보도 모음",
+      "title": "1300만 관중 시대, 좋은 심판은 저절로 나오지 않는다... 한국야구의 또 다른 미래 키우는 KBO 심판학교 - 스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NLTN3Z3ltQ21pZEJmZnB4YzhfbENUaVVkVU85LTdjSklSUGZFTEgtRzJRV0lwblFZbWRPZ0wxNHVVRjhWb2FaemFYOTdmekFPdk9uNHlMRjdLTklwdVVicGlVYzdBdkZUT3hqeHlkb0tzd2F5bXc?oc=5",
+      "date": "2026-12-24T02:01:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "스포츠조선",
+      "kind": "언론 보도 모음",
+      "title": "KBO, 위성곤 제주도지사와 제주 야구 발전 방안 논의 - 스포츠조선",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA4czk0ZGlYNGtmY3FjNnVlQzluSEVvM0tCblEwSGpMUjJSMWJjSmV3b1RvajJvZXhWMDBvd3FyTTFxeE95X05LcmxibUxhcUV1eEdLSFh5R3JEQXdBcHp4dGp6UktYd0tucWJMRjZZVV9Wd0MxWkxlMEM1Ujh5Zw?oc=5",
+      "date": "2026-12-24T01:21:31+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -299,15 +317,6 @@
       "date": "2026-12-22T14:19:00+00:00"
     },
     {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "강원일보",
-      "kind": "언론 보도 모음",
-      "title": "강원일보 리틀야구 MVP·강릉고 안방마님, 고교야구 최고 영예 - 강원일보",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3RzNDaEhQNjlnaWhPcXVCUzJCdW9SaW0yWE51bHFrNi1rNVFrV29QMTIyRUo3Tk54Y2NlOU5ncDJPWVFOeGVjR2Z1NGcyVW1hdmkxNUt2aFlDTkU?oc=5",
-      "date": "2026-12-22T12:01:00+00:00"
-    },
-    {
       "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
@@ -369,15 +378,6 @@
       "title": "The best second baseman in every team's history",
       "url": "https://www.mlb.com/news/best-all-time-second-baseman-for-every-mlb-team",
       "date": "2026-12-21T15:51:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "경상일보",
-      "kind": "언론 보도 모음",
-      "title": "박성웅, kt 유니폼 입는다…울산웨일즈 첫 KBO 이적 - 경상일보",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5nc3VpY1ZNbTNpbENuR0hQYW9WdjBGemlsYWpZTkxFcUhsUHZ1SDNHblQtSmFiNVVqQXFyeXJ1RHduY1VOQjY3WGtpLTJWNjl2S0tKM1p2bG5TZUFFWURkRlZocnVlRW1COHJLVg?oc=5",
-      "date": "2026-12-21T15:00:03+00:00"
     },
     {
       "league": "MLB",
