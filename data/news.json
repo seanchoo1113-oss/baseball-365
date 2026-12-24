@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T09:08:28.486113+00:00",
+  "updated": "2026-12-24T11:08:50.245655+00:00",
   "items": [
     {
       "league": "KBO",
@@ -76,15 +76,6 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "전남투데이",
-      "kind": "언론 보도 모음",
-      "title": "KBO 허구연 총재, 위성곤 제주도지사와 제주 야구 발전 방안 논의 - 전남투데이",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5BSzRINjR4WTJtbnlwTzlaYTBoVnNmQTFFU0Y5aDVKSEo1Qm5MYkJwWjk2ay1NdEMtVXFJc2RrX21XQXN2V0xneGYybFl4cnVYZGZfZVZZdlZMZElpUzk0bnJGbw?oc=5",
-      "date": "2026-12-24T04:10:26+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "https://www.newsgb.co.kr/",
       "kind": "언론 보도 모음",
       "title": "KBO 허구연 총재, 위성곤 제주도지사와 제주 야구 발전 방안 논의 - https://www.newsgb.co.kr/",
@@ -135,6 +126,15 @@
       "title": "4 reasons Buehrle deserves to be in Hall of Fame",
       "url": "https://www.mlb.com/news/mark-buehrle-hall-of-fame-case",
       "date": "2026-12-24T02:22:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "스타뉴스",
+      "kind": "언론 보도 모음",
+      "title": "1300만 관중 시대, 좋은 심판은 저절로 나오지 않는다... 한국야구의 또 다른 미래 키우는 KBO 심판학교 - 스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NLTN3Z3ltQ21pZEJmZnB4YzhfbENUaVVkVU85LTdjSklSUGZFTEgtRzJRV0lwblFZbWRPZ0wxNHVVRjhWb2FaemFYOTdmekFPdk9uNHlMRjdLTklwdVVicGlVYzdBdkZUT3hqeHlkb0tzd2F5bXc?oc=5",
+      "date": "2026-12-24T02:01:00+00:00"
     },
     {
       "league": "KBO",
@@ -261,6 +261,15 @@
       "title": "NC, 김주원과 10년 310억 비FA 다년 계약…KBO 역대 최대 - 연합뉴스TV",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SUGxIR1owNEJybWplNWlLbmc1SmtnNHMzYkhMdVhYYlNpak1TYWF6SUcxTlJ2Q29PWXdvWTRWNmxHekk0REZTWHZHNEVEVGJCYTF5UHJjS1RCUW5aazRWT0tzS3ZCMVU?oc=5",
       "date": "2026-12-23T09:31:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "조선일보",
+      "kind": "언론 보도 모음",
+      "title": "박진만 vs 마쓰이 맞대결이라니…‘KBO 챔피언’ 삼성, 日 명문 요미우리와 격돌 - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVWp5SEtQaTUtdGlRX3lxZnBJTjJReElHbWlfTVFrVGtELXlUcGpUc0xGRHNITWtkRlR0LXdtMHBXSVZFUHpLcXBSZDIzVC1ZMU9hR1BleHZHT2pWbkF5YnRtbU5pM1d3YTBQUV9sSEt0Z3ZLMEZpbS0yOVRFY3E2SEVmOA?oc=5",
+      "date": "2026-12-23T08:09:42+00:00"
     },
     {
       "league": "MLB",
@@ -499,15 +508,6 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "주간조선",
-      "kind": "언론 보도 모음",
-      "title": "일본 규약 베끼던 KBO, 이젠 일본이 배우러 온다 - 주간조선",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wQ1V6dXpMVUNMS0kwWUY1S1dvT3dlYlJfRy1QWlBFSkFidVJhcDlpRTN1cmU1aXhoMGlXeFRzd1dYSDA2eUl6MFR6b2I3UkxvTnNNazFCekZ3STZqbUpVSFFubGNCeHVEdEQw?oc=5",
-      "date": "2026-12-18T19:00:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "한국일보",
       "kind": "언론 보도 모음",
       "title": "정부·KBO·프로야구 10개 구단, 내년 초 '폐기물 감축' 협의체 꾸린다 [최다 관중의 그림자, 야구장 폐기물] - 한국일보",
@@ -522,6 +522,15 @@
       "title": "2027 프로야구 3월 20일 개막…잠실 대체구장 첫 경기는 한화-LG - 포커스타임즈",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tbHJZWGh3TUNjX0pLbFF2ZE5oUEJWY0lqNFRKOUVzeTFZZmhlVW1xX084aXNGZWZLOHF4SWFvSHVOOEYyZk85OXpKc3UzdTVBWWxSWmd0ZjE?oc=5",
       "date": "2026-12-18T06:39:59+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "동아일보",
+      "kind": "언론 보도 모음",
+      "title": "2027 프로야구, 역대 가장 이른 3월20일 개막…류지현 감독, 친정 LG와 격돌 - 동아일보",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA0OHpLUXlOa2dXUVJsZG1ETUZrUmZqeDFXaERSQ0xHaXR4Q1VyVnFDUjMzUzNSVHFydXlpMDdMRWh2b2RJNURTeTFUQkNENkpHVG9YOG5nQWc3TEZzN0RvV0lKRWo0eC1WWDctSHd2ZTMxV3Jm0gFmQVVfeXFMTU5xR2dsdEstWEwxVEg0TGlVdUJyS0ZoNF95ZlRLaXAtcjdKekwwVkZRTzRjdjA4X01aOThlOEJHSkVXMFBQcUpMT195OW9pSXZTVGxfVDFGTmVnZzFzeUJtU0hnRzd3?oc=5",
+      "date": "2026-12-18T05:28:15+00:00"
     },
     {
       "league": "KBO",
@@ -567,15 +576,6 @@
       "title": "[프로야구] KBO, 서울소년원에 티볼세트 기부…학생들의 안정적 사회 복귀 지원 - 뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9UYzU5UG1mNkxISjJBeGQ2QURDVnd1WVRhQ001MDhQTlZJWnUxS0ZqRTlZN01EOTVQckV0N0s0NGdLd3Q3U2NsQm9iQ0VENE1ZNTA3WjBpakxpd3NL?oc=5",
       "date": "2026-12-18T00:24:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "뉴스핌",
-      "kind": "언론 보도 모음",
-      "title": "[프로야구] KBO, 일본 넥스트 베이스와 업무협약…스포츠 과학 기반 선수 육성 - 뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBrUU4tMVU3bWVKM0N4X0puLWZFRkZaNV9WazY2dGJjamUyMjA0dU5UUTlyYWNUajlVX0JVUklVbnk2T3hJV3FQZDZ6WFE2ZV95STAxQW15VXBNcldK?oc=5",
-      "date": "2026-12-17T10:07:00+00:00"
     },
     {
       "league": "MLB",
