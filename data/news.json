@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-24T05:10:59.905537+00:00",
+  "updated": "2026-12-24T07:29:55.880624+00:00",
   "items": [
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "세계일보",
+      "kind": "언론 보도 모음",
+      "title": "KBO, 제주 야구 인프라 확충 나선다… 데이터 기반 선수 육성 추진 - 세계일보",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1fZEhrdWdUSnd1XzVnUVg1TTZSRUxNbVJlX3lpSlpFZWhHM215NjlUbjdiV0laemRIUmp6NF9SQ2gxV1M2ZUxhWktrc2g0SktQUG9yTThGX2E?oc=5",
+      "date": "2026-12-24T06:43:05+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "BBS불교방송",
+      "kind": "언론 보도 모음",
+      "title": "KBO·제주도, 야구 인프라 확충 논의…실내야구장 포함 전지훈련장 조성 검토 - BBS불교방송",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3LTY3cEhDRkZqaWJZYS15S19NaTRDLTlMbFl5bTlERnVRR2dRNHlRV2VwODZZZjF5bUhQTUthdXJRcU9xX3RoY0RIZE5VWkY1RVpRQk1mY0xKSHZEcnBRSU1kZ01HTWxVdWpZ?oc=5",
+      "date": "2026-12-24T06:02:38+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB.com",
@@ -45,6 +63,15 @@
       "title": "KBO 허구연 총재, 위성곤 제주도지사와 제주 야구 발전 방안 논의 - 전남투데이",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5BSzRINjR4WTJtbnlwTzlaYTBoVnNmQTFFU0Y5aDVKSEo1Qm5MYkJwWjk2ay1NdEMtVXFJc2RrX21XQXN2V0xneGYybFl4cnVYZGZfZVZZdlZMZElpUzk0bnJGbw?oc=5",
       "date": "2026-12-24T04:10:26+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "https://www.newsgb.co.kr/",
+      "kind": "언론 보도 모음",
+      "title": "KBO 허구연 총재, 위성곤 제주도지사와 제주 야구 발전 방안 논의 - https://www.newsgb.co.kr/",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Hay1kbVN0eWlQb2tRcmJRRUhiYkZ5T1BKZi1mZ1JxckZPa1BnMTlKel9teEVYbnp5UHlHYjVMemlTbFgteDVJM29RU1R6RHJJcFQxNFl0UnhXZ016cEhlTQ?oc=5",
+      "date": "2026-12-24T04:10:08+00:00"
     },
     {
       "league": "MLB",
@@ -425,15 +452,6 @@
       "date": "2026-12-21T14:57:16+00:00"
     },
     {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "연합뉴스",
-      "kind": "언론 보도 모음",
-      "title": "4년 만에 지갑 연 키움…KBO 순위 뒤흔들까 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5VMVFpUjdYc3pWQnJCZlhVa2lXYjlpdmNRMldhRFowVVBSRVFhaGM4YTRoTEZCQzV0NFRhWWdLeEV5QmJnT3dmcG8zSkduaFBXZkJKRGZMMy1RZUN3Mi0xctIBYEFVX3lxTE5VMVFpUjdYc3pWQnJCZlhVa2lXYjlpdmNRMldhRFowVVBSRVFhaGM4YTRoTEZCQzV0NFRhWWdLeEV5QmJnT3dmcG8zSkduaFBXZkJKRGZMMy1RZUN3Mi0xcg?oc=5",
-      "date": "2026-12-21T04:21:20+00:00"
-    },
-    {
       "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
@@ -486,6 +504,15 @@
       "title": "2027 프로야구 3월 20일 개막…잠실 대체구장 첫 경기는 한화-LG - 포커스타임즈",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tbHJZWGh3TUNjX0pLbFF2ZE5oUEJWY0lqNFRKOUVzeTFZZmhlVW1xX084aXNGZWZLOHF4SWFvSHVOOEYyZk85OXpKc3UzdTVBWWxSWmd0ZjE?oc=5",
       "date": "2026-12-18T06:39:59+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "KBS 뉴스",
+      "kind": "언론 보도 모음",
+      "title": "‘3월 20일 출발’ 2027시즌 프로야구, 역대 가장 빠른 개막전 열린다 - KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE90aFFpcHBfT3dHaGxVU21lTmR4WVU2bDA3MURJLTNQQ2F2RmtjU18zMHltMHdsUWZhSWNYcnpNWEllLTM4ajBxamljQzRkR3RvQlRWd20xd1prbVB0dHZWZVpMamhTZw?oc=5",
+      "date": "2026-12-18T05:53:00+00:00"
     },
     {
       "league": "KBO",
@@ -544,38 +571,11 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "한국연예스포츠신문",
-      "kind": "언론 보도 모음",
-      "title": "KBO, 일본 넥스트 베이스와 손잡고 과학적 선수 육성 나선다 - 한국연예스포츠신문",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16YmNQUnFaYWYtN0t5U3pCSXl2aFZhbHNicERVeUkxQnNzdnN4bkNiLXBpS3lvaUdKemVxOHVJR3VJbVNUYjk4YUtfREMzQmE2cTdQZFAzM0p4UG1Xb01wUzFnS1lqRVh3MEE?oc=5",
-      "date": "2026-12-17T08:15:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "전남일보|진일보",
       "kind": "언론 보도 모음",
       "title": "KBO, 일본 넥스트 베이스와 손잡고 과학적 선수 육성 나선다 - 전남일보|진일보",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaSFVtS3NjNXQtajA4MWZjWE5GcFU0WENqSTJ1SXNJWnpnSXo5cEVzN0wzOXpNUHktc183cmRZU29qQzkwUWxaUHZ2SUdQY3FmeXFYeXAyZ3g0RlJKaU5pTWNRWjQ4RWN2d2w2bWs0Yw?oc=5",
       "date": "2026-12-17T07:32:41+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "연합뉴스",
-      "kind": "언론 보도 모음",
-      "title": "KBO, 일본 넥스트베이스와 트레이닝센터 구축·운영 업무협약 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2UC1SZ2owMTlrZ1llcUxuYWtYUkNLR3JLeGN0R3VaZ3hPdEdueDdjQWhSSjV5dUtmdldoTmZkeFh4cnpwMl9MZGtzeGI4V0JWRm5YM2ZNNmJ3dVnSAWBBVV95cUxQVVpObHhEdFFvUkI2WlpROWtJMks4MXNabWZDYW04MHZNUkNva0hYWXRzTFZjaFRWeDNOM0ZjWWVFQkFENDBLaGd4NUNwcW1QZmNwWkU5NG9BYzBQLUhHN1I?oc=5",
-      "date": "2026-12-17T06:07:28+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "이데일리",
-      "kind": "언론 보도 모음",
-      "title": "투구 폼·스윙 분석해 맞춤 훈련… KBO, 기장에 ‘야구 실험실’ 연다 - 이데일리",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNGRiVzFRaGROY3Fad3NDbC1sSEFiSk8tdHdBMS01eW43OE5mR01OMzd2YTZCS3B4bThDM1J1ZTVSdlNRVFNGcV96cy01LXB0OEU5VXJHYmFvSzZrbndQOVpDNy02UVNGSGRGd1hkcnp3dGs5bDhtR3FnZnhoQUh6Uw?oc=5",
-      "date": "2026-12-17T05:49:49+00:00"
     },
     {
       "league": "MLB",
