@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-24T17:03:15.514967+00:00",
+  "updated": "2026-12-24T19:07:17.715414+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Tomoyuki Sugano Signs With NPB’s Yomiuri Giants",
+      "url": "https://www.mlbtraderumors.com/2026/12/tomoyuki-sugano-signs-with-npbs-yomiuri-giants.html",
+      "date": "2026-12-24T18:25:31+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -133,7 +142,7 @@
       "publisher": "한스경제",
       "kind": "언론 보도 모음",
       "title": "허구연 KBO 총재, 위성곤 도지사 만나 제주 야구 인프라 논의 - 한스경제",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uUVp0Y05KUzI4ZEFqVlhNcG5oMVF4ZnNRRExkUlpmblBKbjJFT3lJQVJ5ZGlodWltbTdOQjQyNUhCNWM5VHRMdEVycWJOLXhDYW41Ym9nTU5EdS1xRGN4V2o1RkVvajM3Umd2N9IBb0FVX3lxTE1jY2ExUm9XSzNrdU03WFBLZzliTkd4d3ZoaFZ6S3JxTmlJWXJKc0FZdGJnZHRLdWZSTEJvOUtZaDVfQ1NSaHZTRHhnZTh3Ym5TTTMtUy1uNmhLV3pSQ2JxYWhZU0xSVGZwZzZ1VVF0SQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE42Q19wNG9hWjAyS0lITnJPZlplczNieTZhZWFvZG4yV3IxSUxTZ0dZSU9QZTFjdFN5bEs1QTJYaFVKYzFqSnlKWDE4dHBKUjA0SnlfT29GNDFOVWtrWXZ0a21VYU96Ylc1NHNJ0gFvQVVfeXFMTWNjYTFSb1dLM2t1TTdYUEtnOWJOR3h3dmhoVnpLcnFOaUlZckpzQVl0YmdkdEt1ZlJMQm85S1loNV9DU1JodlNEeGdlOHdiblNNMy1TLW42aEtXelJDYnFhaFlTTFJUZnBnNnVVUXRJ?oc=5",
       "date": "2026-12-24T02:39:05+00:00"
     },
     {
@@ -369,15 +378,6 @@
       "title": "Austin Cox Signs With NPB’s Yokohama DeNA BayStars",
       "url": "https://www.mlbtraderumors.com/2026/12/austin-cox-signs-with-npbs-yokohama-dena-baystars.html",
       "date": "2026-12-23T01:25:58+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Cubs Sign Cody Bolton To Minor League Deal",
-      "url": "https://www.mlbtraderumors.com/2026/12/cubs-sign-cody-bolton-to-minor-league-deal.html",
-      "date": "2026-12-22T23:28:14+00:00"
     },
     {
       "league": "KBO",
