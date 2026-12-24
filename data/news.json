@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-24T15:04:26.978901+00:00",
+  "updated": "2026-12-24T17:03:15.514967+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Cardinals Sign James Outman To Minors Deal",
+      "url": "https://www.mlbtraderumors.com/2026/12/cardinals-sign-james-outman-to-minors-deal.html",
+      "date": "2026-12-24T16:55:22+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Every MLB team's most recent no-hitter",
+      "url": "https://www.mlb.com/news/every-mlb-team-s-last-no-hitter-c276325568",
+      "date": "2026-12-24T16:18:00+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -115,7 +133,7 @@
       "publisher": "한스경제",
       "kind": "언론 보도 모음",
       "title": "허구연 KBO 총재, 위성곤 도지사 만나 제주 야구 인프라 논의 - 한스경제",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE42Q19wNG9hWjAyS0lITnJPZlplczNieTZhZWFvZG4yV3IxSUxTZ0dZSU9QZTFjdFN5bEs1QTJYaFVKYzFqSnlKWDE4dHBKUjA0SnlfT29GNDFOVWtrWXZ0a21VYU96Ylc1NHNJ0gFvQVVfeXFMTWNjYTFSb1dLM2t1TTdYUEtnOWJOR3h3dmhoVnpLcnFOaUlZckpzQVl0YmdkdEt1ZlJMQm85S1loNV9DU1JodlNEeGdlOHdiblNNMy1TLW42aEtXelJDYnFhaFlTTFJUZnBnNnVVUXRJ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uUVp0Y05KUzI4ZEFqVlhNcG5oMVF4ZnNRRExkUlpmblBKbjJFT3lJQVJ5ZGlodWltbTdOQjQyNUhCNWM5VHRMdEVycWJOLXhDYW41Ym9nTU5EdS1xRGN4V2o1RkVvajM3Umd2N9IBb0FVX3lxTE1jY2ExUm9XSzNrdU03WFBLZzliTkd4d3ZoaFZ6S3JxTmlJWXJKc0FZdGJnZHRLdWZSTEJvOUtZaDVfQ1NSaHZTRHhnZTh3Ym5TTTMtUy1uNmhLV3pSQ2JxYWhZU0xSVGZwZzZ1VVF0SQ?oc=5",
       "date": "2026-12-24T02:39:05+00:00"
     },
     {
@@ -372,15 +390,6 @@
     },
     {
       "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Phillies Hire Joey Wendle For Player Development Role",
-      "url": "https://www.mlbtraderumors.com/2026/12/phillies-hire-joey-wendle-for-player-development-role.html",
-      "date": "2026-12-22T21:35:14+00:00"
-    },
-    {
-      "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
@@ -576,15 +585,6 @@
       "title": "Play Daily Walkoff: Trivia about your favorite team, 7 days a week",
       "url": "https://www.mlb.com/news/daily-walkoff-trivia-about-your-favorite-team",
       "date": "2026-12-02T05:30:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Every MLB team's most recent no-hitter",
-      "url": "https://www.mlb.com/news/every-mlb-team-s-last-no-hitter-c276325568",
-      "date": "2026-11-04T21:30:00+00:00"
     }
   ],
   "errors": []
