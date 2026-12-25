@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-25T20:55:06.329667+00:00",
+  "updated": "2026-12-25T22:52:52.057583+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "The Largest MLB Contracts By AAV",
+      "url": "https://www.mlbtraderumors.com/2026/12/the-largest-mlb-contracts-by-aav.html",
+      "date": "2026-12-25T22:00:28+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -229,6 +238,15 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "경인매일",
+      "kind": "언론 보도 모음",
+      "title": "한국 프로야구 레전드 조계현 KBO 전력강화위원장, 더함장터 나눔 기부 동참 - 경인매일",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE05ZzZOYlhmWHhBSVdvZndBYW1oT1lGdm1ZX05jVTdRb05IVFFYTExKZ1ZjNHpONzhRbUl5TmdpR09pSGRPYWtOQmZ1MVhzNjRwQ0o4R2l4OWI4WWRMbXk0UGw2S2oyMnNp?oc=5",
+      "date": "2026-12-24T06:42:58+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "BBS불교방송",
       "kind": "언론 보도 모음",
       "title": "KBO·제주도, 야구 인프라 확충 논의…실내야구장 포함 전지훈련장 조성 검토 - BBS불교방송",
@@ -281,15 +299,6 @@
       "date": "2026-12-24T04:10:08+00:00"
     },
     {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "와이뉴스",
-      "kind": "언론 보도 모음",
-      "title": "KBO 허구연 총재, 위성곤 제주도지사와 제주 야구 발전 방안 논의 - 와이뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5SbDhjeWxySDF5WDh6MVRlWHVZSUZnUnROdGN2YmFSaWJYbHNGalZqbXFLUVNzTUgxRmdMVVpmMjkzTDdBVFk3ZHJQbGs1eERRY0dXdERpX29ELXM5MHIzb25EMA?oc=5",
-      "date": "2026-12-24T04:10:05+00:00"
-    },
-    {
       "league": "MLB",
       "source": "MLB Trade Rumors",
       "publisher": "MLB Trade Rumors",
@@ -306,15 +315,6 @@
       "title": "동국제약, 야구 시즌 맞아 '마데카 패치 KBO 에디션' 2종 출시 - 약업닷컴",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQb0ZpMTZIdk5tYms1RWVkendvRFQ5R1luN2prdW9QQUtzNmhmQ1NRbEkyMGpUOGFvS0kxRXBjMTFvUWFEVVYtOGNyOWhvMWpRTzd6a2swbEVmVG9vTS00eVJndUdMREloTUQ3WTZpVWZxYklmRkFnc2lFdXM4MU9fQWZSdWd5a2ZBR3hrSnF5VEV6Vm0xd3pDa0k2TkpVdw?oc=5",
       "date": "2026-12-24T03:34:29+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "This Date In Transactions History: The Daulton Varsho Trade",
-      "url": "https://www.mlbtraderumors.com/2026/12/this-date-in-transactions-history-the-daulton-varsho-trade.html",
-      "date": "2026-12-24T03:15:02+00:00"
     },
     {
       "league": "KBO",
@@ -434,6 +434,15 @@
       "date": "2026-12-23T08:09:42+00:00"
     },
     {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "전남일보|진일보",
+      "kind": "언론 보도 모음",
+      "title": "NC 김주원, 10년 총액 310억원 계약…KBO 역대 최대 규모 - 전남일보|진일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA2enVzcEg5d2ZzdGdVeHdLWFNsOXlrVG5EV3psNWNMc1FEdWZXN2Ixa05DOVo2UkpWRmE2M3Nad3J4bEU1czJhdW1rVGszWkI0Q0t5NjlFM1QyWTVKTU5aS3YtVk81ZjRZdTNZOVIxSQ?oc=5",
+      "date": "2026-12-23T07:03:55+00:00"
+    },
+    {
       "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
@@ -531,15 +540,6 @@
       "title": "'제주서 서울로, 울산서 부부가 함께' KBO 심판학교의 뜨거운 겨울, 62세 야구팬은 왜 영하 1℃ 강추위에도 운동장으로 향했나 - 머니투데이",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ablVsQ3NTZ3RYMjVqY1R5SWhCRnVPejF2NnoyM1FsRjg1a2JlcTZzdHJrRnQ5aV9Pd2JNaGhERkF1M0I5Z0tqYWo4T0FteGZ6ZmhSdm1Jc1ZkZGdEdHYyU1B3N3lkX3JIUkHSAW9BVV95cUxNbEd3N3Z6ZnZkdDcxZmdjMTVmak1CV1BFcDFnVUV0T1JnQTBlak1nZk1LU1F1RFdEX0FVNFFndzVwa0k3VFVzbmRFUERyY3lKLTNzTDJnX3Z3dlVJbFZYTUVQQ1lXVmw1dF9UZ0JZTVk?oc=5",
       "date": "2026-12-22T02:01:40+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "연합뉴스",
-      "kind": "언론 보도 모음",
-      "title": "4년 만에 지갑 연 키움…KBO 순위 뒤흔들까 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5VMVFpUjdYc3pWQnJCZlhVa2lXYjlpdmNRMldhRFowVVBSRVFhaGM4YTRoTEZCQzV0NFRhWWdLeEV5QmJnT3dmcG8zSkduaFBXZkJKRGZMMy1RZUN3Mi0xctIBYEFVX3lxTE5VMVFpUjdYc3pWQnJCZlhVa2lXYjlpdmNRMldhRFowVVBSRVFhaGM4YTRoTEZCQzV0NFRhWWdLeEV5QmJnT3dmcG8zSkduaFBXZkJKRGZMMy1RZUN3Mi0xcg?oc=5",
-      "date": "2026-12-21T04:21:20+00:00"
     },
     {
       "league": "KBO",
