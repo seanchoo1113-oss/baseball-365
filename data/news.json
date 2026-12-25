@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T13:13:13.977727+00:00",
+  "updated": "2026-12-25T14:58:47.229009+00:00",
   "items": [
     {
       "league": "MLB",
@@ -9,6 +9,15 @@
       "title": "Rickey: The ultimate Christmas gift",
       "url": "https://www.mlb.com/news/rickey-henderson-ultimate-christmas-gift",
       "date": "2026-12-26T05:00:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Poll: What’s Your Favorite Baseball Movie?",
+      "url": "https://www.mlbtraderumors.com/2026/12/poll-whats-your-favorite-baseball-movie.html",
+      "date": "2026-12-25T14:00:25+00:00"
     },
     {
       "league": "KBO",
@@ -369,15 +378,6 @@
       "title": "Reds hire Wittgren as assistant pitching coach",
       "url": "https://www.mlb.com/news/nick-wittgren-hired-as-reds-assistant-pitching-coach",
       "date": "2026-12-23T21:45:54+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Read The Transcript Of Our Live Chat With Former MLB Pitcher Pat Ahearne",
-      "url": "https://www.mlbtraderumors.com/2026/12/live-chat-with-former-mlb-pitcher-pat-ahearne.html",
-      "date": "2026-12-23T18:55:43+00:00"
     },
     {
       "league": "MLB",
