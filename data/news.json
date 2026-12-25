@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-25T16:57:22.455610+00:00",
+  "updated": "2026-12-25T19:03:06.321405+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "The Largest Contracts In MLB History",
+      "url": "https://www.mlbtraderumors.com/2026/12/mlb-largest-contracts-2.html",
+      "date": "2026-12-25T18:30:51+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB.com",
@@ -9,6 +18,15 @@
       "title": "Rickey: The ultimate Christmas gift",
       "url": "https://www.mlb.com/news/rickey-henderson-ultimate-christmas-gift",
       "date": "2026-12-25T16:26:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "2026-27 MLB Free Agents",
+      "url": "https://www.mlbtraderumors.com/2026/12/2026-27-mlb-free-agents.html",
+      "date": "2026-12-25T16:00:32+00:00"
     },
     {
       "league": "MLB",
@@ -99,15 +117,6 @@
       "title": "KBO’s Hanwha Eagles Sign Stuart Fairchild",
       "url": "https://www.mlbtraderumors.com/2026/12/kbos-hanwha-eagles-sign-stuart-fairchild.html",
       "date": "2026-12-25T03:08:23+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "머니투데이",
-      "kind": "언론 보도 모음",
-      "title": "1300만 관중 시대, 좋은 심판은 저절로 나오지 않는다... 한국야구의 또 다른 미래 키우는 KBO 심판학교 - 머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DQUdkNmJ2azBqMDB5OC1wUTkxcF9KUXpHWGtoM1dhSWRtOWRHZE1iOFhRZXdELXdxV0NBai1qbE42UkZoOVc0dGYzbWlGemdObTBhQ3pkVXRVelNMUWp6QUEzdVJrX2d5V3fSAW9BVV95cUxOdGpxbktKQnFmelBoRHJMTjFHc3lmUUtBRk10ZUpNenZnZ2lVREdaTndEWkVwQi1zVWFxNTZuNjVMOWd5SGdLdnlFelgtQ3UtX2FzaEhadE4zSTdGaTlmbWgzZVgzYWFLZTVZR1lHaTA?oc=5",
-      "date": "2026-12-25T03:03:22+00:00"
     },
     {
       "league": "MLB",
@@ -207,15 +216,6 @@
       "title": "KBO, 제주 야구 인프라 확충 나선다… 데이터 기반 선수 육성 추진 - 세계일보",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1QVk5TNVVBV2FLRWhVYTk5Q0EwRkxjZjlBY0VqRkRBMHgxVlRnMkVMcjI3a2RrRUFUVVFvYWVybDczbVphRUJRMENQNnBoWHpYX0k4Wg?oc=5",
       "date": "2026-12-24T06:43:05+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "경인매일",
-      "kind": "언론 보도 모음",
-      "title": "한국 프로야구 레전드 조계현 KBO 전력강화위원장, 더함장터 나눔 기부 동참 - 경인매일",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE05ZzZOYlhmWHhBSVdvZndBYW1oT1lGdm1ZX05jVTdRb05IVFFYTExKZ1ZjNHpONzhRbUl5TmdpR09pSGRPYWtOQmZ1MVhzNjRwQ0o4R2l4OWI4WWRMbXk0UGw2S2oyMnNp?oc=5",
-      "date": "2026-12-24T06:42:58+00:00"
     },
     {
       "league": "KBO",
@@ -328,6 +328,15 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "머니투데이",
+      "kind": "언론 보도 모음",
+      "title": "1300만 관중 시대, 좋은 심판은 저절로 나오지 않는다... 한국야구의 또 다른 미래 키우는 KBO 심판학교 - 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DQUdkNmJ2azBqMDB5OC1wUTkxcF9KUXpHWGtoM1dhSWRtOWRHZE1iOFhRZXdELXdxV0NBai1qbE42UkZoOVc0dGYzbWlGemdObTBhQ3pkVXRVelNMUWp6QUEzdVJrX2d5V3fSAW9BVV95cUxOdGpxbktKQnFmelBoRHJMTjFHc3lmUUtBRk10ZUpNenZnZ2lVREdaTndEWkVwQi1zVWFxNTZuNjVMOWd5SGdLdnlFelgtQ3UtX2FzaEhadE4zSTdGaTlmbWgzZVgzYWFLZTVZR1lHaTA?oc=5",
+      "date": "2026-12-24T02:01:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "스포츠조선",
       "kind": "언론 보도 모음",
       "title": "KBO, 위성곤 제주도지사와 제주 야구 발전 방안 논의 - 스포츠조선",
@@ -363,24 +372,6 @@
     },
     {
       "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Manfred To Congress: MLB Has Been Operating At A Loss For Seven Years",
-      "url": "https://www.mlbtraderumors.com/2026/12/manfred-to-congress-mlb-has-been-operating-at-a-loss-for-seven-years.html",
-      "date": "2026-12-23T23:34:23+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Liam Hicks Can Break the Mold for the Rays",
-      "url": "https://www.mlbtraderumors.com/2026/12/liam-hicks-can-break-the-mold-for-the-rays.html",
-      "date": "2026-12-23T22:45:04+00:00"
-    },
-    {
-      "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
@@ -405,6 +396,15 @@
       "title": "MLB response to Congressional inquiry regarding lockout",
       "url": "https://www.mlb.com/news/mlb-response-to-congressional-inquiry-regarding-lockout",
       "date": "2026-12-23T17:04:30+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "조선일보",
+      "kind": "언론 보도 모음",
+      "title": "2할6푼 타자한테 310억원… 프로야구 몸값 인플레이션 - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYWxZX1NVbmhFLU5ITHVrdG8xOTBUejM4amhIb203RHZ1cmFuUW1MOGc4RzNXa1A1SkhxTTgwbHRZOVE3Z0c2M2FHeXNqWC1LYkZiRW5EcEcySTdzUjlHT0ZmMXV1VGswVWdUcnRGcUdHN2piUllPYXlvVjNCcVFudXBSVQ?oc=5",
+      "date": "2026-12-23T15:47:11+00:00"
     },
     {
       "league": "KBO",
@@ -488,6 +488,15 @@
       "date": "2026-12-22T15:41:28+00:00"
     },
     {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "강원일보",
+      "kind": "언론 보도 모음",
+      "title": "강원일보 리틀야구 MVP·강릉고 안방마님, 고교야구 최고 영예 - 강원일보",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3RzNDaEhQNjlnaWhPcXVCUzJCdW9SaW0yWE51bHFrNi1rNVFrV29QMTIyRUo3Tk54Y2NlOU5ncDJPWVFOeGVjR2Z1NGcyVW1hdmkxNUt2aFlDTkU?oc=5",
+      "date": "2026-12-22T12:01:00+00:00"
+    },
+    {
       "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
@@ -567,15 +576,6 @@
       "title": "[프로야구 몸값 300억 시대] 부익부 빈익빈… 축구, 배구보다 낮은 평균 연봉 - 한국일보",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE54OE0wWXJlWWZCXzExWmpQNGhsNnVBZXpjYUpKS0NVZDNPY3EzSE9yQUZOZ1hpRVhUcVQ1Rm5rOHVETTd3OXBYTVU4UnBpbXRUN241SDBiSm1mb21vM1B2SWh1TXVhenNBeWRSb3V30gFzQVVfeXFMTnE1WFphVll0ZVhqZjdmM3VfbU1RLTRESXdhNWNQTjdOQmpNY20ybzc2LVk5TUNvbHhnU1JTWXZuTWdUQTJQZllJYm82dnVyS0VLckxnVFdyTzZMSkFhSFlCRkFOX3YxTmtDTDM1UXdFemlmTQ?oc=5",
       "date": "2026-12-18T19:30:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "주간조선",
-      "kind": "언론 보도 모음",
-      "title": "일본 규약 베끼던 KBO, 이젠 일본이 배우러 온다 - 주간조선",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wQ1V6dXpMVUNMS0kwWUY1S1dvT3dlYlJfRy1QWlBFSkFidVJhcDlpRTN1cmU1aXhoMGlXeFRzd1dYSDA2eUl6MFR6b2I3UkxvTnNNazFCekZ3STZqbUpVSFFubGNCeHVEdEQw?oc=5",
-      "date": "2026-12-18T19:00:00+00:00"
     },
     {
       "league": "MLB",
