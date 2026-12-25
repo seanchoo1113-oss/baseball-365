@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T09:03:54.581578+00:00",
+  "updated": "2026-12-25T10:59:16.044444+00:00",
   "items": [
     {
       "league": "MLB",
@@ -479,15 +479,6 @@
       "date": "2026-12-22T15:41:28+00:00"
     },
     {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "강원일보",
-      "kind": "언론 보도 모음",
-      "title": "강원일보 리틀야구 MVP·강릉고 안방마님, 고교야구 최고 영예 - 강원일보",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3RzNDaEhQNjlnaWhPcXVCUzJCdW9SaW0yWE51bHFrNi1rNVFrV29QMTIyRUo3Tk54Y2NlOU5ncDJPWVFOeGVjR2Z1NGcyVW1hdmkxNUt2aFlDTkU?oc=5",
-      "date": "2026-12-22T12:01:00+00:00"
-    },
-    {
       "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
@@ -540,6 +531,15 @@
       "title": "2027 프로야구 개막일, 역대 가장 이른 3월 20일 - 국제신문",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORVFjRlVybEFXczl1UUc5djlheEhoQU5WSTdSVkJMeHMwRzBrcVhvYlJlV3U2MkNSam9QZ2NVNEt0VGw0OVczN1ZoZXBuSUgxUDFuQ0dxcXlTdVlObl8wM1RBMzA3cXVGd0N1Y01tZ3ZPSzNGc19IN0hBbzB6Tk9DOTQxd1J2RW5VbmxpaE9R?oc=5",
       "date": "2026-12-20T10:44:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "부산일보",
+      "kind": "언론 보도 모음",
+      "title": "내년 3월 20일 인천서 롯데 ‘이동욱호’ 출항 - 부산일보",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5vcWNTUkhSeHNGeDg3aFlfN0E2V3p2LU9RSEkxLVVfZWRkeWJEbEFOVXJaSnBOaUNsMmNQYl9UVzFUS2JRNFAtX3hWaTQ5N0x6QnJwMFhzME9HN2MzcnBDNF9JcHNQWklGZzlOcmE2WXdLSkMxOFRVRg?oc=5",
+      "date": "2026-12-20T08:59:57+00:00"
     },
     {
       "league": "KBO",
