@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T07:30:17.297342+00:00",
+  "updated": "2026-12-25T09:03:54.581578+00:00",
   "items": [
     {
       "league": "MLB",
@@ -479,6 +479,15 @@
       "date": "2026-12-22T15:41:28+00:00"
     },
     {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "강원일보",
+      "kind": "언론 보도 모음",
+      "title": "강원일보 리틀야구 MVP·강릉고 안방마님, 고교야구 최고 영예 - 강원일보",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3RzNDaEhQNjlnaWhPcXVCUzJCdW9SaW0yWE51bHFrNi1rNVFrV29QMTIyRUo3Tk54Y2NlOU5ncDJPWVFOeGVjR2Z1NGcyVW1hdmkxNUt2aFlDTkU?oc=5",
+      "date": "2026-12-22T12:01:00+00:00"
+    },
+    {
       "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
@@ -558,15 +567,6 @@
       "title": "일본 규약 베끼던 KBO, 이젠 일본이 배우러 온다 - 주간조선",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wQ1V6dXpMVUNMS0kwWUY1S1dvT3dlYlJfRy1QWlBFSkFidVJhcDlpRTN1cmU1aXhoMGlXeFRzd1dYSDA2eUl6MFR6b2I3UkxvTnNNazFCekZ3STZqbUpVSFFubGNCeHVEdEQw?oc=5",
       "date": "2026-12-18T19:00:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "한국일보",
-      "kind": "언론 보도 모음",
-      "title": "정부·KBO·프로야구 10개 구단, 내년 초 '폐기물 감축' 협의체 꾸린다 [최다 관중의 그림자, 야구장 폐기물] - 한국일보",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52dVhEXzc4Qm5KS2hQVHd0R2xTOXZPV2NqbXlUSWxVVXhTYUNKMUxtZGRvV2RRdkhpbjYtTC1vR0lxSFN3c2pLYmlwOWxaTHAyX2JzYUpYZ0J0RjhESmNQSkw2WTZXcHhhUV90cm5R0gFzQVVfeXFMTU02cEJZdmJ6NlpwZmZUZ19Sdzl6Q3JFaXFxbV9IckRxOWlEb2E2OGlXM05aQW5QR0pBMDJfRktrbjNaZHZDRlpDOXh3U0pZWThYeGN4YndvUEw2aHljVzVld1BHb0M3dG9PYzR2SDBNUnUzdw?oc=5",
-      "date": "2026-12-18T08:37:00+00:00"
     },
     {
       "league": "MLB",
