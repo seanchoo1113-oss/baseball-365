@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T05:13:28.925250+00:00",
+  "updated": "2026-12-25T07:30:17.297342+00:00",
   "items": [
     {
       "league": "MLB",
@@ -9,6 +9,24 @@
       "title": "Rickey: The ultimate Christmas gift",
       "url": "https://www.mlb.com/news/rickey-henderson-ultimate-christmas-gift",
       "date": "2026-12-26T05:00:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "스포츠월드",
+      "kind": "언론 보도 모음",
+      "title": "데이터로 키우는 한국 야구… KBO, 트레이닝 센터 시스템 구축 입찰 진행 - 스포츠월드",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwaThzbEJjUTlzQXdVNW9OTlVQb1J6R1Fja1FNRk1uR2FaSlFNSVpXbC16Rml4WlRoOE1LVUszbVFHZUxnTXJlWjhtV29pNXdHWnBSTjlwaGVfS09MV0taSFFB?oc=5",
+      "date": "2026-12-25T06:14:41+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "뉴스핌",
+      "kind": "언론 보도 모음",
+      "title": "[프로야구] 대만 현지 매체 \"페어차일드 KBO 진출, 테임스 같은 'MLB 역수출' 노린 것\" - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE50VmtBZVZiblRsMHFhRXFUN3hrVzdsVTRTWll6T21renV1WFNBZHNQV1BiMWxMOGxyS3h2QWZQM21SSi1DMzBHLW53VXY4eldtaklSZHl6S2JFbWZy?oc=5",
+      "date": "2026-12-25T06:11:00+00:00"
     },
     {
       "league": "MLB",
@@ -27,6 +45,15 @@
       "title": "Shohei Ohtani Discusses 2026 Season, Plans To Remain As Two-Way Player",
       "url": "https://www.mlbtraderumors.com/2026/12/shohei-ohtani-discusses-2026-season-plans-to-remain-as-two-way-player.html",
       "date": "2026-12-25T04:06:04+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "위키트리",
+      "kind": "언론 보도 모음",
+      "title": "허구연 KBO 총재, 제주서 실내야구장 전지훈련장 논의…규모·예산·착공 시기는 미정 - 위키트리",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iTGFaeWRlTmVqeHViT1NtR3k2TUs0ZWhfNlJEejBXZ2c2NnBjVVNvOWh1NVdPS2VZS0xMR1RTR25weHc3Zk9kWmt0a0lKRHRpQnJtQnZB?oc=5",
+      "date": "2026-12-25T04:02:00+00:00"
     },
     {
       "league": "MLB",
@@ -234,6 +261,15 @@
       "title": "Poll: Which City Should MLB Expand To Next?",
       "url": "https://www.mlbtraderumors.com/2026/12/poll-which-city-should-mlb-expand-to-next.html",
       "date": "2026-12-24T03:59:15+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "약업닷컴",
+      "kind": "언론 보도 모음",
+      "title": "동국제약, 야구 시즌 맞아 '마데카 패치 KBO 에디션' 2종 출시 - 약업닷컴",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQb0ZpMTZIdk5tYms1RWVkendvRFQ5R1luN2prdW9QQUtzNmhmQ1NRbEkyMGpUOGFvS0kxRXBjMTFvUWFEVVYtOGNyOWhvMWpRTzd6a2swbEVmVG9vTS00eVJndUdMREloTUQ3WTZpVWZxYklmRkFnc2lFdXM4MU9fQWZSdWd5a2ZBR3hrSnF5VEV6Vm0xd3pDa0k2TkpVdw?oc=5",
+      "date": "2026-12-24T03:34:29+00:00"
     },
     {
       "league": "MLB",
@@ -472,15 +508,6 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "https://www.asportstv.kr/",
-      "kind": "언론 보도 모음",
-      "title": "[AS 초점] 8일 당겨진 개막, 11월엔 올림픽 예선… KBO리그 '체력 전쟁' 예고 - https://www.asportstv.kr/",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5nSkV5ckZFZ2FMM0NyejJHejBBbUtHVHIxR3gtMVZoQ29NU3UxeTMzNmJabmlRSEZma2ZpNzB2dEJUbFFkWjBqR0c0M0ZQM1Nyd0VHZGpyMzBxYWRaLUx4YXJOdG1xaVMt?oc=5",
-      "date": "2026-12-21T05:14:53+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "연합뉴스",
       "kind": "언론 보도 모음",
       "title": "4년 만에 지갑 연 키움…KBO 순위 뒤흔들까 - 연합뉴스",
@@ -540,33 +567,6 @@
       "title": "정부·KBO·프로야구 10개 구단, 내년 초 '폐기물 감축' 협의체 꾸린다 [최다 관중의 그림자, 야구장 폐기물] - 한국일보",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52dVhEXzc4Qm5KS2hQVHd0R2xTOXZPV2NqbXlUSWxVVXhTYUNKMUxtZGRvV2RRdkhpbjYtTC1vR0lxSFN3c2pLYmlwOWxaTHAyX2JzYUpYZ0J0RjhESmNQSkw2WTZXcHhhUV90cm5R0gFzQVVfeXFMTU02cEJZdmJ6NlpwZmZUZ19Sdzl6Q3JFaXFxbV9IckRxOWlEb2E2OGlXM05aQW5QR0pBMDJfRktrbjNaZHZDRlpDOXh3U0pZWThYeGN4YndvUEw2aHljVzVld1BHb0M3dG9PYzR2SDBNUnUzdw?oc=5",
       "date": "2026-12-18T08:37:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "포커스타임즈",
-      "kind": "언론 보도 모음",
-      "title": "2027 프로야구 3월 20일 개막…잠실 대체구장 첫 경기는 한화-LG - 포커스타임즈",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tbHJZWGh3TUNjX0pLbFF2ZE5oUEJWY0lqNFRKOUVzeTFZZmhlVW1xX084aXNGZWZLOHF4SWFvSHVOOEYyZk85OXpKc3UzdTVBWWxSWmd0ZjE?oc=5",
-      "date": "2026-12-18T06:39:59+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "동아일보",
-      "kind": "언론 보도 모음",
-      "title": "2027 프로야구, 역대 가장 이른 3월20일 개막…류지현 감독, 친정 LG와 격돌 - 동아일보",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA0OHpLUXlOa2dXUVJsZG1ETUZrUmZqeDFXaERSQ0xHaXR4Q1VyVnFDUjMzUzNSVHFydXlpMDdMRWh2b2RJNURTeTFUQkNENkpHVG9YOG5nQWc3TEZzN0RvV0lKRWo0eC1WWDctSHd2ZTMxV3Jm0gFmQVVfeXFMTU5xR2dsdEstWEwxVEg0TGlVdUJyS0ZoNF95ZlRLaXAtcjdKekwwVkZRTzRjdjA4X01aOThlOEJHSkVXMFBQcUpMT195OW9pSXZTVGxfVDFGTmVnZzFzeUJtU0hnRzd3?oc=5",
-      "date": "2026-12-18T05:28:15+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "톱스타뉴스",
-      "kind": "언론 보도 모음",
-      "title": "KBO, 2027 프로야구 3월 20일 역대 최조기 개막…정규시즌 720경기 편성 - 톱스타뉴스",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9nMTNmb0JPYTM5OVB5Mkt4bWFUQ0kzSHVDRjZITlYtSGF3LWJZbVhRY2hkODlrT0ZaQmQzVF9Ud3d0bWJpLVBEczR2RHVZek1SOTMteGlJNW41dnlRSXJPUllRQnJmVVFEQ3E3TE9IMWdDZw?oc=5",
-      "date": "2026-12-18T05:20:04+00:00"
     },
     {
       "league": "MLB",
