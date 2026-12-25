@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T14:58:47.229009+00:00",
+  "updated": "2026-12-25T16:57:22.455610+00:00",
   "items": [
     {
       "league": "MLB",
@@ -8,7 +8,16 @@
       "kind": "공식 매체",
       "title": "Rickey: The ultimate Christmas gift",
       "url": "https://www.mlb.com/news/rickey-henderson-ultimate-christmas-gift",
-      "date": "2026-12-26T05:00:00+00:00"
+      "date": "2026-12-25T16:26:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Best gift each team has ever received",
+      "url": "https://www.mlb.com/news/best-gift-for-every-mlb-team",
+      "date": "2026-12-25T15:00:00+00:00"
     },
     {
       "league": "MLB",
@@ -576,15 +585,6 @@
       "title": "Play Daily Walkoff: Trivia about your favorite team, 7 days a week",
       "url": "https://www.mlb.com/news/daily-walkoff-trivia-about-your-favorite-team",
       "date": "2026-12-02T05:30:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Best gift each team has ever received",
-      "url": "https://www.mlb.com/news/best-gift-for-every-mlb-team",
-      "date": "2023-12-25T05:00:00+00:00"
     }
   ],
   "errors": []
