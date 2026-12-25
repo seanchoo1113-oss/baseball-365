@@ -1,6 +1,69 @@
 {
-  "updated": "2026-12-25T03:06:35.132955+00:00",
+  "updated": "2026-12-25T05:13:28.925250+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Rickey: The ultimate Christmas gift",
+      "url": "https://www.mlb.com/news/rickey-henderson-ultimate-christmas-gift",
+      "date": "2026-12-26T05:00:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "The best baseball players born on Christmas",
+      "url": "https://www.mlb.com/news/baseball-birthdays-on-christmas-december-25",
+      "date": "2026-12-25T05:00:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Shohei Ohtani Discusses 2026 Season, Plans To Remain As Two-Way Player",
+      "url": "https://www.mlbtraderumors.com/2026/12/shohei-ohtani-discusses-2026-season-plans-to-remain-as-two-way-player.html",
+      "date": "2026-12-25T04:06:04+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Christy Mathewson in pictures",
+      "url": "https://www.mlb.com/news/christy-mathewson-in-pictures",
+      "date": "2026-12-25T04:01:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Here's one stat from each farm system that caught our eye in 2026",
+      "url": "https://www.mlb.com/news/best-prospect-stat-from-each-mlb-farm-system-2026",
+      "date": "2026-12-25T04:00:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "KBO’s Hanwha Eagles Sign Stuart Fairchild",
+      "url": "https://www.mlbtraderumors.com/2026/12/kbos-hanwha-eagles-sign-stuart-fairchild.html",
+      "date": "2026-12-25T03:08:23+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "머니투데이",
+      "kind": "언론 보도 모음",
+      "title": "1300만 관중 시대, 좋은 심판은 저절로 나오지 않는다... 한국야구의 또 다른 미래 키우는 KBO 심판학교 - 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DQUdkNmJ2azBqMDB5OC1wUTkxcF9KUXpHWGtoM1dhSWRtOWRHZE1iOFhRZXdELXdxV0NBai1qbE42UkZoOVc0dGYzbWlGemdObTBhQ3pkVXRVelNMUWp6QUEzdVJrX2d5V3fSAW9BVV95cUxOdGpxbktKQnFmelBoRHJMTjFHc3lmUUtBRk10ZUpNenZnZ2lVREdaTndEWkVwQi1zVWFxNTZuNjVMOWd5SGdLdnlFelgtQ3UtX2FzaEhadE4zSTdGaTlmbWgzZVgzYWFLZTVZR1lHaTA?oc=5",
+      "date": "2026-12-25T03:03:22+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -12,12 +75,12 @@
     },
     {
       "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Shohei Ohtani Discusses 2026 Season, Plans To Remain As Two-Way Player",
-      "url": "https://www.mlbtraderumors.com/2026/12/shohei-ohtani-discusses-2026-season-plans-to-remain-as-two-way-player.html",
-      "date": "2026-12-24T23:58:04+00:00"
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "The Maine Christmas tree farmer who played a pivotal role in discovering Jackie Robinson",
+      "url": "https://www.mlb.com/news/clyde-sukeforth-scouted-jackie-robinson-roberto-clemente",
+      "date": "2026-12-25T00:03:00+00:00"
     },
     {
       "league": "MLB",
@@ -72,15 +135,6 @@
       "title": "Cardinals Sign James Outman To Minors Deal",
       "url": "https://www.mlbtraderumors.com/2026/12/cardinals-sign-james-outman-to-minors-deal.html",
       "date": "2026-12-24T16:55:22+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "머니투데이",
-      "kind": "언론 보도 모음",
-      "title": "1300만 관중 시대, 좋은 심판은 저절로 나오지 않는다... 한국야구의 또 다른 미래 키우는 KBO 심판학교 - 머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DQUdkNmJ2azBqMDB5OC1wUTkxcF9KUXpHWGtoM1dhSWRtOWRHZE1iOFhRZXdELXdxV0NBai1qbE42UkZoOVc0dGYzbWlGemdObTBhQ3pkVXRVelNMUWp6QUEzdVJrX2d5V3fSAW9BVV95cUxOdGpxbktKQnFmelBoRHJMTjFHc3lmUUtBRk10ZUpNenZnZ2lVREdaTndEWkVwQi1zVWFxNTZuNjVMOWd5SGdLdnlFelgtQ3UtX2FzaEhadE4zSTdGaTlmbWgzZVgzYWFLZTVZR1lHaTA?oc=5",
-      "date": "2026-12-24T16:30:29+00:00"
     },
     {
       "league": "MLB",
@@ -153,15 +207,6 @@
       "title": "Best baseball players born on Christmas Eve",
       "url": "https://www.mlb.com/news/baseball-birthdays-for-christmas-eve-december-24",
       "date": "2026-12-24T05:00:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "The Maine Christmas tree farmer who played a pivotal role in discovering Jackie Robinson",
-      "url": "https://www.mlb.com/news/clyde-sukeforth-scouted-jackie-robinson-roberto-clemente",
-      "date": "2026-12-24T04:33:00+00:00"
     },
     {
       "league": "KBO",
@@ -300,15 +345,6 @@
     },
     {
       "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Red Sox Sign Aaron Civale",
-      "url": "https://www.mlbtraderumors.com/2026/12/red-sox-to-sign-aaron-civale.html",
-      "date": "2026-12-23T18:45:01+00:00"
-    },
-    {
-      "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
@@ -411,33 +447,6 @@
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
-      "title": "The story behind one of the unlikeliest 3-HR games in MLB history",
-      "url": "https://www.mlb.com/news/bill-mueller-grand-slams-both-sides-of-the-plate-red-sox",
-      "date": "2026-12-22T14:39:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "The Top 10 moments of Carlton's career",
-      "url": "https://www.mlb.com/news/steve-carlton-top-moments-of-career",
-      "date": "2026-12-22T14:19:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "How Chicago's 'Take Me Out to the Ballgame' tradition has stood the test of time",
-      "url": "https://www.mlb.com/news/why-cubs-fans-sing-take-me-out-to-the-ballgame",
-      "date": "2026-12-22T03:05:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
       "title": "250 for 250: Top 10 bigger-than-sports moments",
       "url": "https://www.mlb.com/news/top-bigger-than-sports-moments-in-baseball-history",
       "date": "2026-12-22T03:04:00+00:00"
@@ -461,22 +470,13 @@
       "date": "2026-12-22T02:01:40+00:00"
     },
     {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "7 farm systems that made the biggest strides in 2026",
-      "url": "https://www.mlb.com/news/mlb-most-improved-farm-systems-2026",
-      "date": "2026-12-21T20:24:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Wonder what Ebbets Field would look like today? Here’s one take",
-      "url": "https://www.mlb.com/news/mlb-and-marvel-bring-ebbets-field-to-life-in-avengers-doomsday",
-      "date": "2026-12-21T14:57:16+00:00"
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "https://www.asportstv.kr/",
+      "kind": "언론 보도 모음",
+      "title": "[AS 초점] 8일 당겨진 개막, 11월엔 올림픽 예선… KBO리그 '체력 전쟁' 예고 - https://www.asportstv.kr/",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5nSkV5ckZFZ2FMM0NyejJHejBBbUtHVHIxR3gtMVZoQ29NU3UxeTMzNmJabmlRSEZma2ZpNzB2dEJUbFFkWjBqR0c0M0ZQM1Nyd0VHZGpyMzBxYWRaLUx4YXJOdG1xaVMt?oc=5",
+      "date": "2026-12-21T05:14:53+00:00"
     },
     {
       "league": "KBO",
@@ -499,11 +499,29 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "국제신문",
+      "kind": "언론 보도 모음",
+      "title": "2027 프로야구 개막일, 역대 가장 이른 3월 20일 - 국제신문",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORVFjRlVybEFXczl1UUc5djlheEhoQU5WSTdSVkJMeHMwRzBrcVhvYlJlV3U2MkNSam9QZ2NVNEt0VGw0OVczN1ZoZXBuSUgxUDFuQ0dxcXlTdVlObl8wM1RBMzA3cXVGd0N1Y01tZ3ZPSzNGc19IN0hBbzB6Tk9DOTQxd1J2RW5VbmxpaE9R?oc=5",
+      "date": "2026-12-20T10:44:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "머니투데이",
       "kind": "언론 보도 모음",
       "title": "'왜' KBO는 꽁꽁 싸매나, MLB는 무료로 다 푸는데... 역대급 '1277만 흥행' 뛰어넘을 '韓 야구' 다음 단계는 [류선규의 비즈볼] - 머니투데이",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9admcwOUtqWnVERUM2dXdGeExCaDBJejhLc0xfN3JDV3hMVkRDVF9iUWdRSkFobEhBY0tzUjRPU3MzTVFPWTFQV0F0TG94WnRPdjVpdVdUQ1RPaDZlVjVFZ2RRWklSWjJoTGfSAW9BVV95cUxQaHZ0bGo2MG1KUE5HZlZ2Wlh5R2wyMFBNUTFwTTN0LTF6b3BTT29yV3FwdDJXaFpuQmVWLW9jSkpTTm5HYnNKZlI4V1ZlOHFRelUxVjJvV3N3T29qYnFjUEZxZVQ5UU1VRmoxWnpWNlU?oc=5",
       "date": "2026-12-19T21:48:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "한국일보",
+      "kind": "언론 보도 모음",
+      "title": "[프로야구 몸값 300억 시대] 부익부 빈익빈… 축구, 배구보다 낮은 평균 연봉 - 한국일보",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE54OE0wWXJlWWZCXzExWmpQNGhsNnVBZXpjYUpKS0NVZDNPY3EzSE9yQUZOZ1hpRVhUcVQ1Rm5rOHVETTd3OXBYTVU4UnBpbXRUN241SDBiSm1mb21vM1B2SWh1TXVhenNBeWRSb3V30gFzQVVfeXFMTnE1WFphVll0ZVhqZjdmM3VfbU1RLTRESXdhNWNQTjdOQmpNY20ybzc2LVk5TUNvbHhnU1JTWXZuTWdUQTJQZllJYm82dnVyS0VLckxnVFdyTzZMSkFhSFlCRkFOX3YxTmtDTDM1UXdFemlmTQ?oc=5",
+      "date": "2026-12-18T19:30:00+00:00"
     },
     {
       "league": "KBO",
@@ -535,15 +553,6 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "KBS 뉴스",
-      "kind": "언론 보도 모음",
-      "title": "‘3월 20일 출발’ 2027시즌 프로야구, 역대 가장 빠른 개막전 열린다 - KBS 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE90aFFpcHBfT3dHaGxVU21lTmR4WVU2bDA3MURJLTNQQ2F2RmtjU18zMHltMHdsUWZhSWNYcnpNWEllLTM4ajBxamljQzRkR3RvQlRWd20xd1prbVB0dHZWZVpMamhTZw?oc=5",
-      "date": "2026-12-18T05:53:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "동아일보",
       "kind": "언론 보도 모음",
       "title": "2027 프로야구, 역대 가장 이른 3월20일 개막…류지현 감독, 친정 LG와 격돌 - 동아일보",
@@ -553,29 +562,11 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "연합뉴스",
+      "publisher": "톱스타뉴스",
       "kind": "언론 보도 모음",
-      "title": "46돌 맞는 2027 프로야구, 역대 가장 이른 3월 20일 개막 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TQnF4aWNGMWZ4NDkxZXA5eGw4eWo5c2VLWEZTcV9HZ2RneXlGRm1QcEJ1WUdoVXFzV0gtZ3p2ZnJjRVVwX043dnRRWW9sV0NKYnRCMVJIWTlsVTTSAWBBVV95cUxNVUpnT3c2Qm5rdmlIMjBsSWowZGM4R1pwYWdvZDRzSkp2YTRNUEw1UkZtU3pyaHJCVjVIZExHTHZjRWRfVkF5aXJEMFJnX1JzSFR2S3ZqMjBFQnV1LUpNVEg?oc=5",
-      "date": "2026-12-18T05:07:30+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "뉴스핌",
-      "kind": "언론 보도 모음",
-      "title": "[프로야구] 2027시즌 KBO 내년 3월 20일 대구·수원·광주·잠실·문학 개막전 - 뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBIM0tMdVlOSUFDa3M3Zlk2VW5fUXUxVTRjalZjbnF3dDdOclRQRzdpdl9ydTZpT2VYX3VNYzVQOTJWc01YT0NUVGd5eVNPZVZSM2U3ZHRra2hMd3BS?oc=5",
-      "date": "2026-12-18T04:42:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "조선일보",
-      "kind": "언론 보도 모음",
-      "title": "2027 프로야구 일정 떴다! 3월 20일 개막→어린이날 잠실 라이벌전·삼성-롯데 사직 맞대결 [오피셜] - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObnN0VEhaNHpfeUozRWtaRFNGWTVFbGJnZDVDZUNFRDVhcDFyRndLTldmRTZoVVlQakNsbnNWUzFCYllyWmhFSFlJMUlFbWJ2MDN0OGNxUVYtYUoxQ2dyOENINFFOQk1WWFFHRDFUczUyNEhUVmJIdnhGY3pRYXc1c0NYWQ?oc=5",
-      "date": "2026-12-18T04:06:00+00:00"
+      "title": "KBO, 2027 프로야구 3월 20일 역대 최조기 개막…정규시즌 720경기 편성 - 톱스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9nMTNmb0JPYTM5OVB5Mkt4bWFUQ0kzSHVDRjZITlYtSGF3LWJZbVhRY2hkODlrT0ZaQmQzVF9Ud3d0bWJpLVBEczR2RHVZek1SOTMteGlJNW41dnlRSXJPUllRQnJmVVFEQ3E3TE9IMWdDZw?oc=5",
+      "date": "2026-12-18T05:20:04+00:00"
     },
     {
       "league": "MLB",
@@ -585,6 +576,15 @@
       "title": "Play Daily Walkoff: Trivia about your favorite team, 7 days a week",
       "url": "https://www.mlb.com/news/daily-walkoff-trivia-about-your-favorite-team",
       "date": "2026-12-02T05:30:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Best gift each team has ever received",
+      "url": "https://www.mlb.com/news/best-gift-for-every-mlb-team",
+      "date": "2023-12-25T05:00:00+00:00"
     }
   ],
   "errors": []
