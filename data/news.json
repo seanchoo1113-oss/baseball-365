@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-26T16:53:16.178769+00:00",
+  "updated": "2026-12-26T19:00:24.227140+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "NPB’s Hanshin Tigers Sign Patrick Wisdom",
+      "url": "https://www.mlbtraderumors.com/2026/12/npbs-hanshin-tigers-sign-patrick-wisdom.html",
+      "date": "2026-12-26T17:39:57+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -308,15 +317,6 @@
       "date": "2026-12-24T19:45:06+00:00"
     },
     {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Tomoyuki Sugano Signs With NPB’s Yomiuri Giants",
-      "url": "https://www.mlbtraderumors.com/2026/12/tomoyuki-sugano-signs-with-npbs-yomiuri-giants.html",
-      "date": "2026-12-24T18:25:31+00:00"
-    },
-    {
       "league": "KBO",
       "source": "Google 뉴스 검색",
       "publisher": "한국미디어뉴스",
@@ -535,15 +535,6 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "전자신문",
-      "kind": "언론 보도 모음",
-      "title": "구글과 한국야구위원회(KBO)의 2027 KBO 리그 공식 파트너십 체결 협약식이 25일 서울 강남구 야구회관빌딩에서 열렸다. 신경자 구글 아태지역 플랫폼 디바이스 마케팅 총괄(사진 좌측)과 허구연 KBO 총재가 기념사진을 찍고 있다. [사진=구글] - 전자신문",
-      "url": "https://news.google.com/rss/articles/CBMihw5BVV95cUxQdU9NUkI2QmxvQ0RpS3dJOTF5T2NBeTBnY3I2YzRKSUEwTHN4MjI1ekYwc0NKWTAyWGtmTDhLcW9UWGUwRlhVZVdnOXJ2YWRPUTNXUUpEeXc4a3FRTHFDZmFTenA5ZFVZNnhZZFRqTUdvVVlBbzV3SGhTUEktWU5GcDRDNmxMdWdMbGxHZG92cGxwYklUOEdwMTk5amN1aXZMUHM3alpXeW92eVJmeThnZ0NKSTdDcFFud2RxcjdHYURZVjBHVUFscjlIbTk4RU53N1J2RWxQR2VQNS00RHg2eWdyenY1NnRVOElXX2pJQ3J3UFJYUmRrVUU5M292YUx6RWhXa2F4YTBKQ1NTWjJyeEptdlR2dk0wQ0ZPeUNnWmVsN2RGc2k2dnhKYk9xTDBSSlVqc3MyZ0hZVFAxYmtCWWdZT0kyb1NLZWdjczljVHo0VHNDSkh6QU54VGJnMm1HY01iTTdZRGloUDVSWVBjX0FDMmFUaEMxUmV5XzhsdUZGb2otUDRwTXVucHczNms4NjlWbnE5Q29oWXdpUG1SY0xwdjJmNHRIMUhtQ094NjNJcXRKS2xlQW9nMU02VFBTbThjdUh1T1pwZUFDaHI5V0FtaVhNN2xSTWpkWGI4VnBNTmdhNFppU3FfWUx0LV95Q3poNWVsVFRtZDRrYWx3U2JGR3g1enRid1FLMVE2UFB2OEdwLVdSeVM0bEJndVg2WWxBRWtRbUtqOE9IVEsxNTVvVXNocXBpTGMwc0F0bjVmaFdlRmZwd01ZWGpCZUdiQndLcnhfVk52SVpOX3RpU3piWS1wcnY2elItYUE1WldONXVBdTktYzNodW9hRzRvOEFwaXI1c2l1NjRwR09MMjM4MEx6WmpFOGkzVEdLQjZwYnVZYlhBMmhnZXBOSGt5eDJWNEZVMXd1c2luNzdlLThJYlkzY3BCOXpRVk5Nd2VSR1VNYmhoQ1lfNFR0a19UampHZjBsSlpMUWlHd2pQZjFUTy1IYlRFejc2YXJuQW9IN3lGR2s2LTM0UEpzZThaYmxLR2hYS3hNUEFyd1VzUFoxN2hXQVc5UzFOWFhfdU5LS2E3RGJQWXBaSHNfakN4Z0E1ZTd5Vkl5Q2UyNURUVkpONU1jel9zZzhwWFVKc2IzLWliVmduQ2VpbWFPUWxmdUgwVUs3aFpOcmlmaXZybk0wQTJxS1FfVUoweHlRT19xLWxIUC1MY2Z4cDJwd1JyOFVQd0lwbE5jRGxzVEo5NnNmZXRhNGNTOHBCM2NCaDJBMmFuNG5WdlVEVERSNF9jcFcyU1FUTWlkMzRFMFZvZjVPV0RIRFhHNGYydHZMb2pzRHlITkkyQkN6LXFEenVRLWh6bVpINGFQMmlYRWRHTEEwU2dvSlVCOEpudVdRY3JDLW1hQURyQ2IzLWFTTVhSX0hoSkh1Yk5OeEhDTkVibHNITXZUVjlzdnNUZFhwdzFlRkVpc1dqYzVtU2Q5VVNORG1WbTI1QVFVN2RZaERRVXpPSTd3cnFpLUkzczVwTjVWMGRoeFI1Q1hock8tR0xMMDNMbE15eUhSeWxTUTM2aDBVaTlFc0JLdGZ4enROaWU2c0FWczc5UGMzNmM2SnZJLW1jd182WDZVY2YxVjdlX3lONG5ZdHNQWWJnV1FNbjNoMy1LNVEyY1BlU0N0YW5jTXc0UUY5NG1YazFWeG5oOXM3eWxERy00NlQtWnpWTllrZV9aZ1hLcnhUaDlMc1pJNGR1aHhMbmpzUnBHZzFWTm4tQXE2VF9BN21nT2c4S1VLLUU0STJ2ZDF1amdiZ0hDdHhLSG5ZbnN3Q2hLemNjeklTRlpocDVXekhBX2QyTGNkY3prSHhGemQ4ZFJTLWdTYWlpRmpRbXRZVmEwa0t1ZTdaZHpURHRienNqWnZ6ZGY2X1Z3TGJLOHp1N1c1TjhMdzU5a3FYeXZwQ0JuVFNYYWQ1OHRIN2VNcG5teTBBUFRxWmdNSDQxcVhUa05TaDZYUjZSTE5mQmZJR3MxZzBmaVFzQVlpUnUtazFyaUN6ZkRDQ0oxOGMwQW1MTjdOb0V3LTRtOGEzaG4wNmNvQmNhazFLS0psdTZnOVp2a1FuYk9TSXdhcklOTHRJYjQ5dDRaWTZfU0V0ZWpDQV9SalIybkI0aW1oSVdqOGY2S2ZNVW9TVTB1NV9ta3VIYlZwNUN5QkJ6M1lEdGNzNVVsMmt1NTZxWUhra0lwbjV4dVFCWU51T2lDZmVVTS02SE5yWEt1UGNTX3RudlNkRjRWRUFscHdKOWRxVzd4VXMwZUhELVNUTERpRU5mdDVYa01rN25KODBrWG9OQTA2Wm15UnBhN3dUZGtKWTJxZ1R2WDd1bE5pWWhJYVRqYWZhdG15SXhoVm16dkoydw?oc=5",
-      "date": "2026-12-21T05:31:10+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "연합뉴스",
       "kind": "언론 보도 모음",
       "title": "[스포츠10대뉴스] ⑤구자욱, 전격 SSG 이적…200억 건너뛴 프로야구 FA 300억 시대 - 연합뉴스",
@@ -558,6 +549,15 @@
       "title": "2027 프로야구 개막일, 역대 가장 이른 3월 20일 - 국제신문",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORVFjRlVybEFXczl1UUc5djlheEhoQU5WSTdSVkJMeHMwRzBrcVhvYlJlV3U2MkNSam9QZ2NVNEt0VGw0OVczN1ZoZXBuSUgxUDFuQ0dxcXlTdVlObl8wM1RBMzA3cXVGd0N1Y01tZ3ZPSzNGc19IN0hBbzB6Tk9DOTQxd1J2RW5VbmxpaE9R?oc=5",
       "date": "2026-12-20T10:44:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "부산일보",
+      "kind": "언론 보도 모음",
+      "title": "내년 3월 20일 인천서 롯데 ‘이동욱호’ 출항 - 부산일보",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5vcWNTUkhSeHNGeDg3aFlfN0E2V3p2LU9RSEkxLVVfZWRkeWJEbEFOVXJaSnBOaUNsMmNQYl9UVzFUS2JRNFAtX3hWaTQ5N0x6QnJwMFhzME9HN2MzcnBDNF9JcHNQWklGZzlOcmE2WXdLSkMxOFRVRg?oc=5",
+      "date": "2026-12-20T08:59:57+00:00"
     },
     {
       "league": "KBO",
