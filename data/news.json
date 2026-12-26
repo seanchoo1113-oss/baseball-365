@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-25T22:52:52.057583+00:00",
+  "updated": "2026-12-26T01:23:38.589151+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Baseball wives share keys to business success at MLBPAA summit",
+      "url": "https://www.mlb.com/news/mlbpaa-annual-summit-panel-working-baseball-wives",
+      "date": "2026-12-26T00:05:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "T.R. Sullivan: A Retrospective On The Nolan Ryan-Jim Fregosi Trade",
+      "url": "https://www.mlbtraderumors.com/2026/12/t-r-sullivan-a-retrospective-on-the-nolan-ryan-jim-fregosi-trade.html",
+      "date": "2026-12-26T00:00:30+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -9,6 +27,15 @@
       "title": "The Largest MLB Contracts By AAV",
       "url": "https://www.mlbtraderumors.com/2026/12/the-largest-mlb-contracts-by-aav.html",
       "date": "2026-12-25T22:00:28+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Marlins bring holiday cheer to South Florida families",
+      "url": "https://www.mlb.com/news/marlins-neighbors-4-neighbors-holiday-gift-delivery-2026",
+      "date": "2026-12-25T22:00:00+00:00"
     },
     {
       "league": "MLB",
@@ -299,15 +326,6 @@
       "date": "2026-12-24T04:10:08+00:00"
     },
     {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Poll: Which City Should MLB Expand To Next?",
-      "url": "https://www.mlbtraderumors.com/2026/12/poll-which-city-should-mlb-expand-to-next.html",
-      "date": "2026-12-24T03:59:15+00:00"
-    },
-    {
       "league": "KBO",
       "source": "Google 뉴스 검색",
       "publisher": "약업닷컴",
@@ -497,15 +515,6 @@
       "date": "2026-12-22T22:21:00+00:00"
     },
     {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "A shortened career should not exclude Wright from HOF candidacy",
-      "url": "https://www.mlb.com/news/david-wright-is-a-legitimate-hall-of-fame-candidate",
-      "date": "2026-12-22T15:41:28+00:00"
-    },
-    {
       "league": "KBO",
       "source": "Google 뉴스 검색",
       "publisher": "강원일보",
@@ -513,15 +522,6 @@
       "title": "강원일보 리틀야구 MVP·강릉고 안방마님, 고교야구 최고 영예 - 강원일보",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3RzNDaEhQNjlnaWhPcXVCUzJCdW9SaW0yWE51bHFrNi1rNVFrV29QMTIyRUo3Tk54Y2NlOU5ncDJPWVFOeGVjR2Z1NGcyVW1hdmkxNUt2aFlDTkU?oc=5",
       "date": "2026-12-22T12:01:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "250 for 250: Top 10 bigger-than-sports moments",
-      "url": "https://www.mlb.com/news/top-bigger-than-sports-moments-in-baseball-history",
-      "date": "2026-12-22T03:04:00+00:00"
     },
     {
       "league": "MLB",
