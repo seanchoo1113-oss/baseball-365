@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T10:50:22.439788+00:00",
+  "updated": "2026-12-26T13:08:36.744497+00:00",
   "items": [
     {
       "league": "KBO",
@@ -346,6 +346,15 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "BBS불교방송",
+      "kind": "언론 보도 모음",
+      "title": "KBO·제주도, 야구 인프라 확충 논의…실내야구장 포함 전지훈련장 조성 검토 - BBS불교방송",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3LTY3cEhDRkZqaWJZYS15S19NaTRDLTlMbFl5bTlERnVRR2dRNHlRV2VwODZZZjF5bUhQTUthdXJRcU9xX3RoY0RIZE5VWkY1RVpRQk1mY0xKSHZEcnBRSU1kZ01HTWxVdWpZ?oc=5",
+      "date": "2026-12-24T06:02:38+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "조선일보",
       "kind": "언론 보도 모음",
       "title": "KBO 트레이닝 센터 데이터 시스템 연동 및 구축 - 조선일보",
@@ -378,6 +387,15 @@
       "title": "KBO 허구연 총재, 위성곤 제주도지사와 제주 야구 발전 방안 논의 - ㈜한국탑뉴스",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1YZFhud0c4aDVybW01UTRQVjRDakRZZlc2eHhPY3BkZUtTdGVLMzNrZldtNG1mdEVBdW56Ym5rY3dzX3k2Y2luanozbTRXZ0pRdUNKM3llZWtKN2U3RUpNcFp3?oc=5",
       "date": "2026-12-24T04:10:10+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "와이뉴스",
+      "kind": "언론 보도 모음",
+      "title": "KBO 허구연 총재, 위성곤 제주도지사와 제주 야구 발전 방안 논의 - 와이뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5SbDhjeWxySDF5WDh6MVRlWHVZSUZnUnROdGN2YmFSaWJYbHNGalZqbXFLUVNzTUgxRmdMVVpmMjkzTDdBVFk3ZHJQbGs1eERRY0dXdERpX29ELXM5MHIzb25EMA?oc=5",
+      "date": "2026-12-24T04:10:05+00:00"
     },
     {
       "league": "KBO",
@@ -472,15 +490,6 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "조선일보",
-      "kind": "언론 보도 모음",
-      "title": "2할6푼 타자한테 310억원… 프로야구 몸값 인플레이션 - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYWxZX1NVbmhFLU5ITHVrdG8xOTBUejM4amhIb203RHZ1cmFuUW1MOGc4RzNXa1A1SkhxTTgwbHRZOVE3Z0c2M2FHeXNqWC1LYkZiRW5EcEcySTdzUjlHT0ZmMXV1VGswVWdUcnRGcUdHN2piUllPYXlvVjNCcVFudXBSVQ?oc=5",
-      "date": "2026-12-23T15:47:11+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "연합뉴스TV",
       "kind": "언론 보도 모음",
       "title": "NC, 김주원과 10년 310억 비FA 다년 계약…KBO 역대 최대 - 연합뉴스TV",
@@ -549,15 +558,6 @@
       "title": "2027 프로야구 개막일, 역대 가장 이른 3월 20일 - 국제신문",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORVFjRlVybEFXczl1UUc5djlheEhoQU5WSTdSVkJMeHMwRzBrcVhvYlJlV3U2MkNSam9QZ2NVNEt0VGw0OVczN1ZoZXBuSUgxUDFuQ0dxcXlTdVlObl8wM1RBMzA3cXVGd0N1Y01tZ3ZPSzNGc19IN0hBbzB6Tk9DOTQxd1J2RW5VbmxpaE9R?oc=5",
       "date": "2026-12-20T10:44:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "부산일보",
-      "kind": "언론 보도 모음",
-      "title": "내년 3월 20일 인천서 롯데 ‘이동욱호’ 출항 - 부산일보",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5vcWNTUkhSeHNGeDg3aFlfN0E2V3p2LU9RSEkxLVVfZWRkeWJEbEFOVXJaSnBOaUNsMmNQYl9UVzFUS2JRNFAtX3hWaTQ5N0x6QnJwMFhzME9HN2MzcnBDNF9JcHNQWklGZzlOcmE2WXdLSkMxOFRVRg?oc=5",
-      "date": "2026-12-20T08:59:57+00:00"
     },
     {
       "league": "KBO",
