@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-27T16:53:12.374260+00:00",
+  "updated": "2026-12-27T19:00:57.389307+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Reds Sign Andrew Chafin, Kolby Allard To Minor League Deals",
+      "url": "https://www.mlbtraderumors.com/2026/12/reds-sign-andrew-chafin-kolby-allard-to-minor-league-deals.html",
+      "date": "2026-12-27T18:51:27+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -236,15 +245,6 @@
       "date": "2026-12-26T04:22:00+00:00"
     },
     {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "https://www.asportstv.kr/",
-      "kind": "언론 보도 모음",
-      "title": "[A-포커스] '11승' 왕옌청이 증명한 KBO리그 '아시아쿼터'의 가치 - https://www.asportstv.kr/",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE93TzVqSjRlaWJzMC14QWJsMWhzcVA0eEFjeVNERDFNYTdiWkUyRTFUcnBQaGV0X0RKMHhOdVdJUjRFSzJpSmo2YS1fMEJSb29TbjVaWHhvdi10c0NQZDFHcXZTX3k2OEZm?oc=5",
-      "date": "2026-12-26T03:37:26+00:00"
-    },
-    {
       "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
@@ -291,15 +291,6 @@
     },
     {
       "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "The Largest Contracts In MLB History",
-      "url": "https://www.mlbtraderumors.com/2026/12/mlb-largest-contracts-2.html",
-      "date": "2026-12-25T18:30:51+00:00"
-    },
-    {
-      "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
@@ -337,15 +328,6 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "https://www.standingout.kr/",
-      "kind": "언론 보도 모음",
-      "title": "[기획] 똑같이 시속 145㎞를 던진 두 투수, 왜 훈련은 달라야 할까 - https://www.standingout.kr/",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1yMzhkdVV2dDBXNWtLTjM1bGdPSTYzN1YxLUI0cE5JaVp5U012OFlFbXR2LUdJYVFzay1YQlpiT05rREJWdWRzY0M1V1dUZFZ2OWl6bml6SlNrV0I4Z2hXaUJGazZNZlM5VW1Z?oc=5",
-      "date": "2026-12-25T04:09:29+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "위키트리",
       "kind": "언론 보도 모음",
       "title": "허구연 KBO 총재, 제주서 실내야구장 전지훈련장 논의…규모·예산·착공 시기는 미정 - 위키트리",
@@ -378,6 +360,15 @@
       "title": "The Maine Christmas tree farmer who played a pivotal role in discovering Jackie Robinson",
       "url": "https://www.mlb.com/news/clyde-sukeforth-scouted-jackie-robinson-roberto-clemente",
       "date": "2026-12-25T00:03:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "에이블뉴스",
+      "kind": "언론 보도 모음",
+      "title": "KBO, 시각장애인 야구팬 위한 '중계 음성 지원' 대전까지 확대‥총 4개 구장 - 에이블뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBBWjh3ZXBZd1cxWjhwcHBGV3NxbDhPTncxZEtxWTYxSzRRT2tMTXd5YlJjeThTSEZwZzhfY2pJMWJIRXNLbjQ5Z0h4RXJFcGZrWHBrV0Nka0YxS3NsdjhYV184V0tOT29UOGNhYUpR0gFyQVVfeXFMTmNhWFJRWXVzWEpCQlo2ZGhNQ05WLWJWT0NQV3dxT3FDRnlhYjRWR3dmVUlJbVNtY0NaQkxCd1Q3Z3NRR0tCQk93cV9rTk51UUtBR1ZFN1RQdFpxWnRmcjNacnVEaEhaVXFGNmtiTHlkMnV3?oc=5",
+      "date": "2026-12-24T08:44:00+00:00"
     },
     {
       "league": "KBO",
@@ -445,6 +436,15 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "스포츠Q",
+      "kind": "언론 보도 모음",
+      "title": "[스포츠JOB아먹기(260) 백덕열] 공정한 경쟁 설계, KBO 운영팀이 하는 일 - 스포츠Q",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pUkJHVGdSVGdLMjZlZWZRU0xQMzZ2clBLczgzRXhhM0NMM05LMVhadmFtYUhLMWtQcmpmdGVEMlA2cEpBTGEtSHR2a1VFSDVCRlcwVXU5aDRPSFRrS1ZzTnRrbnhsM2FOc2c?oc=5",
+      "date": "2026-12-24T03:48:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "약업닷컴",
       "kind": "언론 보도 모음",
       "title": "동국제약, 야구 시즌 맞아 '마데카 패치 KBO 에디션' 2종 출시 - 약업닷컴",
@@ -486,15 +486,6 @@
       "title": "1300만 관중 시대, 좋은 심판은 저절로 나오지 않는다... 한국야구의 또 다른 미래 키우는 KBO 심판학교 - 머니투데이",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DQUdkNmJ2azBqMDB5OC1wUTkxcF9KUXpHWGtoM1dhSWRtOWRHZE1iOFhRZXdELXdxV0NBai1qbE42UkZoOVc0dGYzbWlGemdObTBhQ3pkVXRVelNMUWp6QUEzdVJrX2d5V3fSAW9BVV95cUxOdGpxbktKQnFmelBoRHJMTjFHc3lmUUtBRk10ZUpNenZnZ2lVREdaTndEWkVwQi1zVWFxNTZuNjVMOWd5SGdLdnlFelgtQ3UtX2FzaEhadE4zSTdGaTlmbWgzZVgzYWFLZTVZR1lHaTA?oc=5",
       "date": "2026-12-24T02:01:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "위키트리",
-      "kind": "언론 보도 모음",
-      "title": "이용규, KBO 2년 실격에 집유까지…2028년 6월 25일까지 아마추어 야구도 못 한다 - 위키트리",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tZDNsX19qRl90cnVnQVo3VUx1cG1JN242MEJGUlFlUWZ4SGRmWFZ6LV9tQW00Q1hSZEpIazBDYTFaeDh2MVRTQWUxWVVkU0F2TzZyZWNB?oc=5",
-      "date": "2026-12-24T01:02:00+00:00"
     },
     {
       "league": "KBO",
@@ -567,6 +558,15 @@
       "title": "'제주서 서울로, 울산서 부부가 함께' KBO 심판학교의 뜨거운 겨울, 62세 야구팬은 왜 영하 1℃ 강추위에도 운동장으로 향했나 - 머니투데이",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ablVsQ3NTZ3RYMjVqY1R5SWhCRnVPejF2NnoyM1FsRjg1a2JlcTZzdHJrRnQ5aV9Pd2JNaGhERkF1M0I5Z0tqYWo4T0FteGZ6ZmhSdm1Jc1ZkZGdEdHYyU1B3N3lkX3JIUkHSAW9BVV95cUxNbEd3N3Z6ZnZkdDcxZmdjMTVmak1CV1BFcDFnVUV0T1JnQTBlak1nZk1LU1F1RFdEX0FVNFFndzVwa0k3VFVzbmRFUERyY3lKLTNzTDJnX3Z3dlVJbFZYTUVQQ1lXVmw1dF9UZ0JZTVk?oc=5",
       "date": "2026-12-22T02:01:40+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "전자신문",
+      "kind": "언론 보도 모음",
+      "title": "구글과 한국야구위원회(KBO)의 2027 KBO 리그 공식 파트너십 체결 협약식이 25일 서울 강남구 야구회관빌딩에서 열렸다. 신경자 구글 아태지역 플랫폼 디바이스 마케팅 총괄(사진 좌측)과 허구연 KBO 총재가 기념사진을 찍고 있다. [사진=구글] - 전자신문",
+      "url": "https://news.google.com/rss/articles/CBMihw5BVV95cUxQdU9NUkI2QmxvQ0RpS3dJOTF5T2NBeTBnY3I2YzRKSUEwTHN4MjI1ekYwc0NKWTAyWGtmTDhLcW9UWGUwRlhVZVdnOXJ2YWRPUTNXUUpEeXc4a3FRTHFDZmFTenA5ZFVZNnhZZFRqTUdvVVlBbzV3SGhTUEktWU5GcDRDNmxMdWdMbGxHZG92cGxwYklUOEdwMTk5amN1aXZMUHM3alpXeW92eVJmeThnZ0NKSTdDcFFud2RxcjdHYURZVjBHVUFscjlIbTk4RU53N1J2RWxQR2VQNS00RHg2eWdyenY1NnRVOElXX2pJQ3J3UFJYUmRrVUU5M292YUx6RWhXa2F4YTBKQ1NTWjJyeEptdlR2dk0wQ0ZPeUNnWmVsN2RGc2k2dnhKYk9xTDBSSlVqc3MyZ0hZVFAxYmtCWWdZT0kyb1NLZWdjczljVHo0VHNDSkh6QU54VGJnMm1HY01iTTdZRGloUDVSWVBjX0FDMmFUaEMxUmV5XzhsdUZGb2otUDRwTXVucHczNms4NjlWbnE5Q29oWXdpUG1SY0xwdjJmNHRIMUhtQ094NjNJcXRKS2xlQW9nMU02VFBTbThjdUh1T1pwZUFDaHI5V0FtaVhNN2xSTWpkWGI4VnBNTmdhNFppU3FfWUx0LV95Q3poNWVsVFRtZDRrYWx3U2JGR3g1enRid1FLMVE2UFB2OEdwLVdSeVM0bEJndVg2WWxBRWtRbUtqOE9IVEsxNTVvVXNocXBpTGMwc0F0bjVmaFdlRmZwd01ZWGpCZUdiQndLcnhfVk52SVpOX3RpU3piWS1wcnY2elItYUE1WldONXVBdTktYzNodW9hRzRvOEFwaXI1c2l1NjRwR09MMjM4MEx6WmpFOGkzVEdLQjZwYnVZYlhBMmhnZXBOSGt5eDJWNEZVMXd1c2luNzdlLThJYlkzY3BCOXpRVk5Nd2VSR1VNYmhoQ1lfNFR0a19UampHZjBsSlpMUWlHd2pQZjFUTy1IYlRFejc2YXJuQW9IN3lGR2s2LTM0UEpzZThaYmxLR2hYS3hNUEFyd1VzUFoxN2hXQVc5UzFOWFhfdU5LS2E3RGJQWXBaSHNfakN4Z0E1ZTd5Vkl5Q2UyNURUVkpONU1jel9zZzhwWFVKc2IzLWliVmduQ2VpbWFPUWxmdUgwVUs3aFpOcmlmaXZybk0wQTJxS1FfVUoweHlRT19xLWxIUC1MY2Z4cDJwd1JyOFVQd0lwbE5jRGxzVEo5NnNmZXRhNGNTOHBCM2NCaDJBMmFuNG5WdlVEVERSNF9jcFcyU1FUTWlkMzRFMFZvZjVPV0RIRFhHNGYydHZMb2pzRHlITkkyQkN6LXFEenVRLWh6bVpINGFQMmlYRWRHTEEwU2dvSlVCOEpudVdRY3JDLW1hQURyQ2IzLWFTTVhSX0hoSkh1Yk5OeEhDTkVibHNITXZUVjlzdnNUZFhwdzFlRkVpc1dqYzVtU2Q5VVNORG1WbTI1QVFVN2RZaERRVXpPSTd3cnFpLUkzczVwTjVWMGRoeFI1Q1hock8tR0xMMDNMbE15eUhSeWxTUTM2aDBVaTlFc0JLdGZ4enROaWU2c0FWczc5UGMzNmM2SnZJLW1jd182WDZVY2YxVjdlX3lONG5ZdHNQWWJnV1FNbjNoMy1LNVEyY1BlU0N0YW5jTXc0UUY5NG1YazFWeG5oOXM3eWxERy00NlQtWnpWTllrZV9aZ1hLcnhUaDlMc1pJNGR1aHhMbmpzUnBHZzFWTm4tQXE2VF9BN21nT2c4S1VLLUU0STJ2ZDF1amdiZ0hDdHhLSG5ZbnN3Q2hLemNjeklTRlpocDVXekhBX2QyTGNkY3prSHhGemQ4ZFJTLWdTYWlpRmpRbXRZVmEwa0t1ZTdaZHpURHRienNqWnZ6ZGY2X1Z3TGJLOHp1N1c1TjhMdzU5a3FYeXZwQ0JuVFNYYWQ1OHRIN2VNcG5teTBBUFRxWmdNSDQxcVhUa05TaDZYUjZSTE5mQmZJR3MxZzBmaVFzQVlpUnUtazFyaUN6ZkRDQ0oxOGMwQW1MTjdOb0V3LTRtOGEzaG4wNmNvQmNhazFLS0psdTZnOVp2a1FuYk9TSXdhcklOTHRJYjQ5dDRaWTZfU0V0ZWpDQV9SalIybkI0aW1oSVdqOGY2S2ZNVW9TVTB1NV9ta3VIYlZwNUN5QkJ6M1lEdGNzNVVsMmt1NTZxWUhra0lwbjV4dVFCWU51T2lDZmVVTS02SE5yWEt1UGNTX3RudlNkRjRWRUFscHdKOWRxVzd4VXMwZUhELVNUTERpRU5mdDVYa01rN25KODBrWG9OQTA2Wm15UnBhN3dUZGtKWTJxZ1R2WDd1bE5pWWhJYVRqYWZhdG15SXhoVm16dkoydw?oc=5",
+      "date": "2026-12-21T05:31:10+00:00"
     },
     {
       "league": "MLB",
