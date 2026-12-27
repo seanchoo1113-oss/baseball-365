@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-26T22:50:15.834511+00:00",
+  "updated": "2026-12-27T01:23:51.887815+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "NPB’s Chiba Lotte Marines Hire Joe Dillon",
+      "url": "https://www.mlbtraderumors.com/2026/12/npbs-chiba-lotte-marines-hire-joe-dillon.html",
+      "date": "2026-12-26T23:56:41+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -291,15 +300,6 @@
     },
     {
       "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "MLBTR Chat Transcript",
-      "url": "https://www.mlbtraderumors.com/2026/12/mlbtr-live-chat-932.html",
-      "date": "2026-12-25T02:27:24+00:00"
-    },
-    {
-      "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
@@ -436,11 +436,11 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "Chosunbiz",
+      "publisher": "위키트리",
       "kind": "언론 보도 모음",
-      "title": "제주도에 전지훈련장 들어서나? KBO 허구연 총재, 위성곤 도지사와 인프라 확충 논의 - Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdzc5QlZ0dFk3MGdXdnl3TjNoRzlIQXlmZTUxQ1RlMkRjRDVNX0RTeUduaE9KdlBma08tRGw3OE1YQk9IU25IT2RxMUlQTVRjNXhjWWRMbHl4dXJyaVFyVlpNb2dqdk11b0F0VHAwVVhKWC0tY05XTmJ5dGJ2TFJNc2ZPVdIBlwFBVV95cUxNYVJJa3dVcnZTUkgyUDB3cDlrUmJadWNnZlR2SzRMV1c4SWE4V1ZWLTlqYWd0REpCTUVxNGZuWnI0am94NGtjN1pyX2lScDRxTzJOZFNwdzB0RU5Wbm5XX0RacUtsemM1dnlEYWhVTGdJcnhxY1BJaEhXY1J0UjUxdWg5OFA1UXM1eFZPU0t3NW5oeVROZVM4?oc=5",
-      "date": "2026-12-24T01:38:00+00:00"
+      "title": "이용규, KBO 2년 실격에 집유까지…2028년 6월 25일까지 아마추어 야구도 못 한다 - 위키트리",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tZDNsX19qRl90cnVnQVo3VUx1cG1JN242MEJGUlFlUWZ4SGRmWFZ6LV9tQW00Q1hSZEpIazBDYTFaeDh2MVRTQWUxWVVkU0F2TzZyZWNB?oc=5",
+      "date": "2026-12-24T01:02:00+00:00"
     },
     {
       "league": "KBO",
