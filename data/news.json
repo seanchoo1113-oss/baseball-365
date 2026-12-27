@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T13:11:20.283873+00:00",
+  "updated": "2026-12-27T14:51:33.233715+00:00",
   "items": [
     {
       "league": "MLB",
@@ -409,11 +409,11 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "불탑뉴스",
+      "publisher": "https://www.newsgb.co.kr/",
       "kind": "언론 보도 모음",
-      "title": "KBO 허구연 총재, 위성곤 제주도지사와 제주 야구 발전 방안 논의 - 불탑뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBteEJ2eV8tb0N5U0J0bFVrYUtEa1U0ckN0Z1RTQ2s4SVAxM2hIdVpSdFlBazhnd2R2aGZKSHNmdkdMd19GdjJxU3lXRWJDMnZxMWxFU2hiT2JUVW1la3c?oc=5",
-      "date": "2026-12-24T04:10:06+00:00"
+      "title": "KBO 허구연 총재, 위성곤 제주도지사와 제주 야구 발전 방안 논의 - https://www.newsgb.co.kr/",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Hay1kbVN0eWlQb2tRcmJRRUhiYkZ5T1BKZi1mZ1JxckZPa1BnMTlKel9teEVYbnp5UHlHYjVMemlTbFgteDVJM29RU1R6RHJJcFQxNFl0UnhXZ016cEhlTQ?oc=5",
+      "date": "2026-12-24T04:10:08+00:00"
     },
     {
       "league": "KBO",
@@ -423,6 +423,15 @@
       "title": "[스포츠JOB아먹기(260) 백덕열] 공정한 경쟁 설계, KBO 운영팀이 하는 일 - 스포츠Q",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pUkJHVGdSVGdLMjZlZWZRU0xQMzZ2clBLczgzRXhhM0NMM05LMVhadmFtYUhLMWtQcmpmdGVEMlA2cEpBTGEtSHR2a1VFSDVCRlcwVXU5aDRPSFRrS1ZzTnRrbnhsM2FOc2c?oc=5",
       "date": "2026-12-24T03:48:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "약업닷컴",
+      "kind": "언론 보도 모음",
+      "title": "동국제약, 야구 시즌 맞아 '마데카 패치 KBO 에디션' 2종 출시 - 약업닷컴",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQb0ZpMTZIdk5tYms1RWVkendvRFQ5R1luN2prdW9QQUtzNmhmQ1NRbEkyMGpUOGFvS0kxRXBjMTFvUWFEVVYtOGNyOWhvMWpRTzd6a2swbEVmVG9vTS00eVJndUdMREloTUQ3WTZpVWZxYklmRkFnc2lFdXM4MU9fQWZSdWd5a2ZBR3hrSnF5VEV6Vm0xd3pDa0k2TkpVdw?oc=5",
+      "date": "2026-12-24T03:34:29+00:00"
     },
     {
       "league": "KBO",
@@ -463,15 +472,6 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "Chosunbiz",
-      "kind": "언론 보도 모음",
-      "title": "제주도에 전지훈련장 들어서나? KBO 허구연 총재, 위성곤 도지사와 인프라 확충 논의 - Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdzc5QlZ0dFk3MGdXdnl3TjNoRzlIQXlmZTUxQ1RlMkRjRDVNX0RTeUduaE9KdlBma08tRGw3OE1YQk9IU25IT2RxMUlQTVRjNXhjWWRMbHl4dXJyaVFyVlpNb2dqdk11b0F0VHAwVVhKWC0tY05XTmJ5dGJ2TFJNc2ZPVdIBlwFBVV95cUxNYVJJa3dVcnZTUkgyUDB3cDlrUmJadWNnZlR2SzRMV1c4SWE4V1ZWLTlqYWd0REpCTUVxNGZuWnI0am94NGtjN1pyX2lScDRxTzJOZFNwdzB0RU5Wbm5XX0RacUtsemM1dnlEYWhVTGdJcnhxY1BJaEhXY1J0UjUxdWg5OFA1UXM1eFZPU0t3NW5oeVROZVM4?oc=5",
-      "date": "2026-12-24T01:38:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "위키트리",
       "kind": "언론 보도 모음",
       "title": "이용규, KBO 2년 실격에 집유까지…2028년 6월 25일까지 아마추어 야구도 못 한다 - 위키트리",
@@ -508,6 +508,15 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "조선일보",
+      "kind": "언론 보도 모음",
+      "title": "2할6푼 타자한테 310억원… 프로야구 몸값 인플레이션 - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYWxZX1NVbmhFLU5ITHVrdG8xOTBUejM4amhIb203RHZ1cmFuUW1MOGc4RzNXa1A1SkhxTTgwbHRZOVE3Z0c2M2FHeXNqWC1LYkZiRW5EcEcySTdzUjlHT0ZmMXV1VGswVWdUcnRGcUdHN2piUllPYXlvVjNCcVFudXBSVQ?oc=5",
+      "date": "2026-12-23T15:47:11+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "연합뉴스TV",
       "kind": "언론 보도 모음",
       "title": "NC, 김주원과 10년 310억 비FA 다년 계약…KBO 역대 최대 - 연합뉴스TV",
@@ -540,15 +549,6 @@
       "title": "강원일보 리틀야구 MVP·강릉고 안방마님, 고교야구 최고 영예 - 강원일보",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3RzNDaEhQNjlnaWhPcXVCUzJCdW9SaW0yWE51bHFrNi1rNVFrV29QMTIyRUo3Tk54Y2NlOU5ncDJPWVFOeGVjR2Z1NGcyVW1hdmkxNUt2aFlDTkU?oc=5",
       "date": "2026-12-22T12:01:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "머니투데이",
-      "kind": "언론 보도 모음",
-      "title": "여자야구 선수→기록원→피치클락 운영도 해봤는데... 여성 야구팬은 '왜' 10년 만에 KBO 심판학교 다시 찾았나 [인터뷰] - 머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NVWpxeXJVRkFhdjFVS28teDI3RmxDQVdUaUpXZWtLeW9QbnlRdmpEZzNRVHU4VHdhR2hzbjE1c2h1VVE4TkRxNkdiM1VKV284cjRrUk1ocmpGNFRLM3BIekxvU0hjbU9XTFHSAW9BVV95cUxOeEIxMl9ZMnl4RzZWN2d6MUl0NWFNcGNnR3hIVUt3SlY3TlJvZDdtS0FZdXF0bHFoeXVwdFplT1Vla1ZDVHRmeExZd1NuSkt1LVlOSWpqS05BZlFSRzNURmlMVVNmSWRJeVh0SWRtWTQ?oc=5",
-      "date": "2026-12-22T03:31:00+00:00"
     },
     {
       "league": "KBO",
