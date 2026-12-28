@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-27T22:52:04.829774+00:00",
+  "updated": "2026-12-28T01:31:42.474938+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "MLBTR Live Chat",
+      "url": "https://www.mlbtraderumors.com/2026/12/mlbtr-live-chat-933.html",
+      "date": "2026-12-28T00:40:38+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "How NL Teams Have Addressed Their Weakest Positions Of 2026",
+      "url": "https://www.mlbtraderumors.com/2026/12/how-nl-teams-have-addressed-their-weakest-positions-of-2026.html",
+      "date": "2026-12-28T00:19:23+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -191,15 +209,6 @@
       "date": "2026-12-26T15:37:21+00:00"
     },
     {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "The Opener: Gurriel, Red Sox, Ruth",
-      "url": "https://www.mlbtraderumors.com/2026/12/the-opener-gurriel-red-sox-ruth.html",
-      "date": "2026-12-26T14:18:55+00:00"
-    },
-    {
       "league": "KBO",
       "source": "Google 뉴스 검색",
       "publisher": "뉴스핌",
@@ -270,15 +279,6 @@
       "title": "Baseball wives share keys to business success at MLBPAA summit",
       "url": "https://www.mlb.com/news/mlbpaa-annual-summit-panel-working-baseball-wives",
       "date": "2026-12-26T00:05:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "T.R. Sullivan: A Retrospective On The Nolan Ryan-Jim Fregosi Trade",
-      "url": "https://www.mlbtraderumors.com/2026/12/t-r-sullivan-a-retrospective-on-the-nolan-ryan-jim-fregosi-trade.html",
-      "date": "2026-12-26T00:00:30+00:00"
     },
     {
       "league": "MLB",
@@ -587,5 +587,10 @@
       "date": "2026-11-20T19:00:00+00:00"
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "source": "Google 뉴스 검색",
+      "message": "HTTP Error 429: Too Many Requests"
+    }
+  ]
 }
