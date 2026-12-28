@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T09:23:55.122497+00:00",
+  "updated": "2026-12-28T11:08:31.793357+00:00",
   "items": [
     {
       "league": "KBO",
@@ -9,6 +9,24 @@
       "title": "\"2031년까지 티빙서 프로야구 본다\"…CJ ENM, KBO와 온라인 중계권 재계약 [공시pick] - 조세일보",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1ZE5Eb0ZNWmxRTmlneG1PeU1kc1ZNVURwQXV5bkJzaWQydkRucGJWdWpueC0wTXlCblgzSXZFUnQ1SURqMHB3VkNqUGU5X2RQRklOdU5mVG5aTFZXeDdz?oc=5",
       "date": "2026-12-28T08:02:19+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "KB Think",
+      "kind": "언론 보도 모음",
+      "title": "CJ ENM, KBO 중계권 5년 계약 체결…금액은 '비공개' - KB Think",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJVFZSRnVaSDVlYVdIWHlncDhSNmlLLTB6NFRTckxWVzhSVTdSbC05RnJLQ2JsbWwwUXVDTFI5SzEwdy1ZMUU0RzBXSDd6LWtHeU9NOEJia1hCb29SWUwtWmtzb2JhWDAwdWc0VzVJRnVxdw?oc=5",
+      "date": "2026-12-28T07:23:22+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "스포츠조선",
+      "kind": "언론 보도 모음",
+      "title": "\"10일간 의식불명→더이상 야구는 무리\" 선수생명 끝난줄 알았는데…KBO에서 부활 '드라마'같은 서사 日열도 '들썩' - 스포츠조선",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XSW92TXBacFlKa1pQNlV2NUM0bjFMZXhkSXNVcVNNMmpPMVZhMnZGTFpPSm4zaU10R3U1Q0lXR2djMTVDU1JIaVpVMzEyUmxRNmxTeXhacXJsOXhLanNQQ0psTnJkNlRLdzJtSXR5UC1tTlJ2cVl5QXhsMENOQQ?oc=5",
+      "date": "2026-12-28T06:46:16+00:00"
     },
     {
       "league": "MLB",
@@ -144,15 +162,6 @@
       "title": "Lockout Spotlight: Boston Red Sox",
       "url": "https://www.mlbtraderumors.com/2026/12/lockout-spotlight-boston-red-sox.html",
       "date": "2026-12-27T15:30:42+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "중앙일보",
-      "kind": "언론 보도 모음",
-      "title": "48억 vs 45억…KBO 최고 연봉, 일본 제쳤다 - 중앙일보",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5PVXY2eU1YLVN4czI2M2o5LXFMa3hVTkZPTEtsQUFuRjlfbS1DWVVwWXh0YUpUeHp6T1pQX3F6YURVVzcxYU8yUXA0RzJfY1JWN1JzbUhn?oc=5",
-      "date": "2026-12-27T15:01:01+00:00"
     },
     {
       "league": "KBO",
@@ -355,15 +364,6 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "스포츠월드",
-      "kind": "언론 보도 모음",
-      "title": "데이터로 키우는 한국 야구… KBO, 트레이닝 센터 시스템 구축 입찰 진행 - 스포츠월드",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwaThzbEJjUTlzQXdVNW9OTlVQb1J6R1Fja1FNRk1uR2FaSlFNSVpXbC16Rml4WlRoOE1LVUszbVFHZUxnTXJlWjhtV29pNXdHWnBSTjlwaGVfS09MV0taSFFB?oc=5",
-      "date": "2026-12-25T06:14:41+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "뉴스핌",
       "kind": "언론 보도 모음",
       "title": "[프로야구] 대만 현지 매체 \"페어차일드 KBO 진출, 테임스 같은 'MLB 역수출' 노린 것\" - 뉴스핌",
@@ -454,11 +454,11 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "https://www.newsgb.co.kr/",
+      "publisher": "불탑뉴스",
       "kind": "언론 보도 모음",
-      "title": "KBO 허구연 총재, 위성곤 제주도지사와 제주 야구 발전 방안 논의 - https://www.newsgb.co.kr/",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Hay1kbVN0eWlQb2tRcmJRRUhiYkZ5T1BKZi1mZ1JxckZPa1BnMTlKel9teEVYbnp5UHlHYjVMemlTbFgteDVJM29RU1R6RHJJcFQxNFl0UnhXZ016cEhlTQ?oc=5",
-      "date": "2026-12-24T04:10:08+00:00"
+      "title": "KBO 허구연 총재, 위성곤 제주도지사와 제주 야구 발전 방안 논의 - 불탑뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBteEJ2eV8tb0N5U0J0bFVrYUtEa1U0ckN0Z1RTQ2s4SVAxM2hIdVpSdFlBazhnd2R2aGZKSHNmdkdMd19GdjJxU3lXRWJDMnZxMWxFU2hiT2JUVW1la3c?oc=5",
+      "date": "2026-12-24T04:10:06+00:00"
     },
     {
       "league": "KBO",
@@ -484,7 +484,7 @@
       "publisher": "한스경제",
       "kind": "언론 보도 모음",
       "title": "허구연 KBO 총재, 위성곤 도지사 만나 제주 야구 인프라 논의 - 한스경제",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uUVp0Y05KUzI4ZEFqVlhNcG5oMVF4ZnNRRExkUlpmblBKbjJFT3lJQVJ5ZGlodWltbTdOQjQyNUhCNWM5VHRMdEVycWJOLXhDYW41Ym9nTU5EdS1xRGN4V2o1RkVvajM3Umd2N9IBb0FVX3lxTE1jY2ExUm9XSzNrdU03WFBLZzliTkd4d3ZoaFZ6S3JxTmlJWXJKc0FZdGJnZHRLdWZSTEJvOUtZaDVfQ1NSaHZTRHhnZTh3Ym5TTTMtUy1uNmhLV3pSQ2JxYWhZU0xSVGZwZzZ1VVF0SQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE42Q19wNG9hWjAyS0lITnJPZlplczNieTZhZWFvZG4yV3IxSUxTZ0dZSU9QZTFjdFN5bEs1QTJYaFVKYzFqSnlKWDE4dHBKUjA0SnlfT29GNDFOVWtrWXZ0a21VYU96Ylc1NHNJ0gFvQVVfeXFMTWNjYTFSb1dLM2t1TTdYUEtnOWJOR3h3dmhoVnpLcnFOaUlZckpzQVl0YmdkdEt1ZlJMQm85S1loNV9DU1JodlNEeGdlOHdiblNNMy1TLW42aEtXelJDYnFhaFlTTFJUZnBnNnVVUXRJ?oc=5",
       "date": "2026-12-24T02:39:05+00:00"
     },
     {
