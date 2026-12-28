@@ -1,6 +1,42 @@
 {
-  "updated": "2026-12-28T20:57:47.328958+00:00",
+  "updated": "2026-12-28T22:57:14.437218+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Rich Reese Passes Away",
+      "url": "https://www.mlbtraderumors.com/2026/12/rich-reese-passes-away.html",
+      "date": "2026-12-28T22:39:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "연합뉴스TV",
+      "kind": "언론 보도 모음",
+      "title": "2027 KBO ’구자욱 매치’ 기다린다…’홈런왕’ 김도영, 유격수 변신 - 연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xbEl5X2hpU0x1X2Q0ckRKVjBLYXZuRk9mc0xELU5DTm10ZkZQeXQ3ZkFhRnB5WUlEa2oyc1ZnN2N1R3N3Ymp1Q3I5b1BQZnlveHVUZHd3ZkdiVHlXS3FfdGh4RDZpcUE?oc=5",
+      "date": "2026-12-28T21:55:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Mariners Re-Sign Scott Effross To Minors Deal",
+      "url": "https://www.mlbtraderumors.com/2026/12/mariners-re-sign-scott-effross-to-minors-deal.html",
+      "date": "2026-12-28T21:01:40+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Here are the 12 top moments from the 2026 Minor League season",
+      "url": "https://www.mlb.com/news/12-top-moments-from-2026-milb-season",
+      "date": "2026-12-28T20:51:33+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -237,15 +273,6 @@
     },
     {
       "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Angels To Sign Kenny Rosenberg To Minor League Deal",
-      "url": "https://www.mlbtraderumors.com/2026/12/angels-to-sign-kenny-rosenberg-to-minor-league-deal.html",
-      "date": "2026-12-27T05:00:18+00:00"
-    },
-    {
-      "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
@@ -288,15 +315,6 @@
       "title": "Hamels' 10 most memorable moments",
       "url": "https://www.mlb.com/news/cole-hamels-top-career-moments",
       "date": "2026-12-27T05:00:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Is A.J. Minter The Top Lefty Reliever Remaining?",
-      "url": "https://www.mlbtraderumors.com/2026/12/is-a-j-minter-the-top-lefty-reliever-remaining.html",
-      "date": "2026-12-27T03:16:22+00:00"
     },
     {
       "league": "KBO",
@@ -427,15 +445,6 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "에이블뉴스",
-      "kind": "언론 보도 모음",
-      "title": "KBO, 시각장애인 야구팬 위한 '중계 음성 지원' 대전까지 확대‥총 4개 구장 - 에이블뉴스",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBBWjh3ZXBZd1cxWjhwcHBGV3NxbDhPTncxZEtxWTYxSzRRT2tMTXd5YlJjeThTSEZwZzhfY2pJMWJIRXNLbjQ5Z0h4RXJFcGZrWHBrV0Nka0YxS3NsdjhYV184V0tOT29UOGNhYUpR0gFyQVVfeXFMTmNhWFJRWXVzWEpCQlo2ZGhNQ05WLWJWT0NQV3dxT3FDRnlhYjRWR3dmVUlJbVNtY0NaQkxCd1Q3Z3NRR0tCQk93cV9rTk51UUtBR1ZFN1RQdFpxWnRmcjNacnVEaEhaVXFGNmtiTHlkMnV3?oc=5",
-      "date": "2026-12-24T08:44:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "세계일보",
       "kind": "언론 보도 모음",
       "title": "KBO, 제주 야구 인프라 확충 나선다… 데이터 기반 선수 육성 추진 - 세계일보",
@@ -463,6 +472,15 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "시사미래신문",
+      "kind": "언론 보도 모음",
+      "title": "KBO 허구연 총재, 위성곤 제주도지사와 제주 야구 발전 방안 논의 - 시사미래신문",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE93cWxYY3lBOG12a2lsbGdOZEFfRDRYdnp0djFmMlFQb244bWlpQk9hZW1lQjJkSTZCN2tDZnpnYUY4UVhyVTNFUnJVLUVmSE5yZncyVVhCemxhbF9GMTExaDBEaw?oc=5",
+      "date": "2026-12-24T04:10:16+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "㈜한국탑뉴스",
       "kind": "언론 보도 모음",
       "title": "KBO 허구연 총재, 위성곤 제주도지사와 제주 야구 발전 방안 논의 - ㈜한국탑뉴스",
@@ -481,29 +499,11 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "한국벤처연합뉴스",
-      "kind": "언론 보도 모음",
-      "title": "KBO 허구연 총재, 위성곤 제주도지사와 제주 야구 발전 방안 논의 - 한국벤처연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lUzIxZFhZVUkyUUpPQXRLWmktSVFneVFESzBpNWF5RFhHSjlBb0dwZ3dNbDZLcTF6eC15SkNxQ1FMazN4ejBVdTN2VUFHeU1tN0hDQ0MtSmdVZw?oc=5",
-      "date": "2026-12-24T04:10:06+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "한스경제",
       "kind": "언론 보도 모음",
       "title": "허구연 KBO 총재, 위성곤 도지사 만나 제주 야구 인프라 논의 - 한스경제",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE42Q19wNG9hWjAyS0lITnJPZlplczNieTZhZWFvZG4yV3IxSUxTZ0dZSU9QZTFjdFN5bEs1QTJYaFVKYzFqSnlKWDE4dHBKUjA0SnlfT29GNDFOVWtrWXZ0a21VYU96Ylc1NHNJ0gFvQVVfeXFMTWNjYTFSb1dLM2t1TTdYUEtnOWJOR3h3dmhoVnpLcnFOaUlZckpzQVl0YmdkdEt1ZlJMQm85S1loNV9DU1JodlNEeGdlOHdiblNNMy1TLW42aEtXelJDYnFhaFlTTFJUZnBnNnVVUXRJ?oc=5",
       "date": "2026-12-24T02:39:05+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "The All-Holiday team of your dreams",
-      "url": "https://www.mlb.com/news/baseball-players-with-holiday-names",
-      "date": "2026-12-24T02:27:00+00:00"
     },
     {
       "league": "KBO",
