@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-28T17:08:57.699882+00:00",
+  "updated": "2026-12-28T19:12:26.617833+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Poll: Do You Support A Limit On Contract Deferrals?",
+      "url": "https://www.mlbtraderumors.com/2026/12/poll-do-you-support-a-limit-on-contract-deferrals.html",
+      "date": "2026-12-28T18:17:52+00:00"
+    },
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
@@ -29,6 +38,15 @@
       "date": "2026-12-28T15:23:00+00:00"
     },
     {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "조선일보",
+      "kind": "언론 보도 모음",
+      "title": "日도 놀란 KBO 홀드왕의 '격동의 반생'…10일 의식불명 뒤 첫마디 \"언제 야구할 수 있어\" - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORHdUXzVFQUJ6eklLN2lWVVptNFJld3VsV3FlQUFubm1WRWt3aG5CQU5sbUZKR0tpUklCYWpTUEl4aFFIRHBDN2t6eXplVnR4bDBNRmlJWFBJWHJBUmlMM1Zjc29iNHBVOG92al8wZmI4YXZZMmdYNnFnaVRqb0JUUzhKTQ?oc=5",
+      "date": "2026-12-28T15:11:00+00:00"
+    },
+    {
       "league": "MLB",
       "source": "MLB Trade Rumors",
       "publisher": "MLB Trade Rumors",
@@ -54,15 +72,6 @@
       "title": "CJ ENM, KBO 중계권 5년 계약 체결…금액은 '비공개' - KB Think",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJVFZSRnVaSDVlYVdIWHlncDhSNmlLLTB6NFRTckxWVzhSVTdSbC05RnJLQ2JsbWwwUXVDTFI5SzEwdy1ZMUU0RzBXSDd6LWtHeU9NOEJia1hCb29SWUwtWmtzb2JhWDAwdWc0VzVJRnVxdw?oc=5",
       "date": "2026-12-28T07:23:22+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "스포츠조선",
-      "kind": "언론 보도 모음",
-      "title": "\"10일간 의식불명→더이상 야구는 무리\" 선수생명 끝난줄 알았는데…KBO에서 부활 '드라마'같은 서사 日열도 '들썩' - 스포츠조선",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XSW92TXBacFlKa1pQNlV2NUM0bjFMZXhkSXNVcVNNMmpPMVZhMnZGTFpPSm4zaU10R3U1Q0lXR2djMTVDU1JIaVpVMzEyUmxRNmxTeXhacXJsOXhLanNQQ0psTnJkNlRLdzJtSXR5UC1tTlJ2cVl5QXhsMENOQQ?oc=5",
-      "date": "2026-12-28T06:46:16+00:00"
     },
     {
       "league": "MLB",
@@ -193,6 +202,15 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "중앙일보",
+      "kind": "언론 보도 모음",
+      "title": "48억 vs 45억…KBO 최고 연봉, 일본 제쳤다 - 중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5PVXY2eU1YLVN4czI2M2o5LXFMa3hVTkZPTEtsQUFuRjlfbS1DWVVwWXh0YUpUeHp6T1pQX3F6YURVVzcxYU8yUXA0RzJfY1JWN1JzbUhn?oc=5",
+      "date": "2026-12-27T15:01:01+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "https://www.asportstv.kr/",
       "kind": "언론 보도 모음",
       "title": "[A-포커스] 폭염 기후 변화가 흔든 144경기… KBO의 새로운 숙제 - https://www.asportstv.kr/",
@@ -288,15 +306,6 @@
       "title": "Kyle Nicolas Signs With NPB’s Orix Buffaloes",
       "url": "https://www.mlbtraderumors.com/2026/12/kyle-nicolas-signs-with-npbs-orix-buffaloes.html",
       "date": "2026-12-27T01:28:47+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "NPB’s Chiba Lotte Marines Hire Joe Dillon",
-      "url": "https://www.mlbtraderumors.com/2026/12/npbs-chiba-lotte-marines-hire-joe-dillon.html",
-      "date": "2026-12-26T23:56:41+00:00"
     },
     {
       "league": "KBO",
@@ -430,7 +439,7 @@
       "publisher": "세계일보",
       "kind": "언론 보도 모음",
       "title": "KBO, 제주 야구 인프라 확충 나선다… 데이터 기반 선수 육성 추진 - 세계일보",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1fZEhrdWdUSnd1XzVnUVg1TTZSRUxNbVJlX3lpSlpFZWhHM215NjlUbjdiV0laemRIUmp6NF9SQ2gxV1M2ZUxhWktrc2g0SktQUG9yTThGX2E?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1fZEhrdWdUSnd1XzVnUVg1TTZSRUxNbVJlX3lpSlpFZWhHM215NjlUbjdiV0laemRIUmp6NF9SQ2gxV1M2ZUxhWktrc2g0SktQUG9yTThGX2HSAVRBVV95cUxNUFZOUzVVQVdhS0VoVWE5OUNBMEZMY2Y5QWNFakZEQTB4MVZUZzJFTHIyN2tka0VBVFVRb2Flcmw3M21aYUVCUTBDUDZwaFh6WF9JOFo?oc=5",
       "date": "2026-12-24T06:43:05+00:00"
     },
     {
@@ -477,15 +486,6 @@
       "title": "KBO 허구연 총재, 위성곤 제주도지사와 제주 야구 발전 방안 논의 - 한국벤처연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lUzIxZFhZVUkyUUpPQXRLWmktSVFneVFESzBpNWF5RFhHSjlBb0dwZ3dNbDZLcTF6eC15SkNxQ1FMazN4ejBVdTN2VUFHeU1tN0hDQ0MtSmdVZw?oc=5",
       "date": "2026-12-24T04:10:06+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "약업닷컴",
-      "kind": "언론 보도 모음",
-      "title": "동국제약, 야구 시즌 맞아 '마데카 패치 KBO 에디션' 2종 출시 - 약업닷컴",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQb0ZpMTZIdk5tYms1RWVkendvRFQ5R1luN2prdW9QQUtzNmhmQ1NRbEkyMGpUOGFvS0kxRXBjMTFvUWFEVVYtOGNyOWhvMWpRTzd6a2swbEVmVG9vTS00eVJndUdMREloTUQ3WTZpVWZxYklmRkFnc2lFdXM4MU9fQWZSdWd5a2ZBR3hrSnF5VEV6Vm0xd3pDa0k2TkpVdw?oc=5",
-      "date": "2026-12-24T03:34:29+00:00"
     },
     {
       "league": "KBO",
