@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-28T13:28:34.737506+00:00",
+  "updated": "2026-12-28T15:06:52.214937+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "The Opener: Weak Positions, Garcia Jr., Eovaldi",
+      "url": "https://www.mlbtraderumors.com/2026/12/the-opener-weak-positions-garcia-jr-eovaldi.html",
+      "date": "2026-12-28T14:40:04+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Here are the best 3B in history, team by team",
+      "url": "https://www.mlb.com/news/best-all-time-third-baseman-for-every-mlb-team",
+      "date": "2026-12-28T14:12:00+00:00"
+    },
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
@@ -18,6 +36,15 @@
       "title": "CJ ENM, KBO 중계권 5년 계약 체결…금액은 '비공개' - KB Think",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJVFZSRnVaSDVlYVdIWHlncDhSNmlLLTB6NFRTckxWVzhSVTdSbC05RnJLQ2JsbWwwUXVDTFI5SzEwdy1ZMUU0RzBXSDd6LWtHeU9NOEJia1hCb29SWUwtWmtzb2JhWDAwdWc0VzVJRnVxdw?oc=5",
       "date": "2026-12-28T07:23:22+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "스포츠조선",
+      "kind": "언론 보도 모음",
+      "title": "\"10일간 의식불명→더이상 야구는 무리\" 선수생명 끝난줄 알았는데…KBO에서 부활 '드라마'같은 서사 日열도 '들썩' - 스포츠조선",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XSW92TXBacFlKa1pQNlV2NUM0bjFMZXhkSXNVcVNNMmpPMVZhMnZGTFpPSm4zaU10R3U1Q0lXR2djMTVDU1JIaVpVMzEyUmxRNmxTeXhacXJsOXhLanNQQ0psTnJkNlRLdzJtSXR5UC1tTlJ2cVl5QXhsMENOQQ?oc=5",
+      "date": "2026-12-28T06:46:16+00:00"
     },
     {
       "league": "MLB",
@@ -90,15 +117,6 @@
       "title": "MLBTR Chat Transcript",
       "url": "https://www.mlbtraderumors.com/2026/12/mlbtr-live-chat-933.html",
       "date": "2026-12-28T02:50:38+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "시사투데이",
-      "kind": "언론 보도 모음",
-      "title": "‘1박 2일’ KBO 현역 선수 8명 출연…야구 미션 대결 펼첬다! - 시사투데이",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5NVERDQy1PdjQxaG5WTFg4QlpkbGJoNVpPWkxPRkRwaDNoSUUza1g2ampPV1lNeTJ4cW9tbDRJcFE0MVNFVlBoRUdhaGE3UEJQY2NRMkQ5d9IBV0FVX3lxTE5NVERDQy1PdjQxaG5WTFg4QlpkbGJoNVpPWkxPRkRwaDNoSUUza1g2ampPV1lNeTJ4cW9tbDRJcFE0MVNFVlBoRUdhaGE3UEJQY2NRMkQ5dw?oc=5",
-      "date": "2026-12-28T00:24:57+00:00"
     },
     {
       "league": "MLB",
@@ -270,15 +288,6 @@
       "title": "Athletics To Sign John Brebbia To Minors Deal",
       "url": "https://www.mlbtraderumors.com/2026/12/athletics-to-sign-john-brebbia-to-minors-deal.html",
       "date": "2026-12-26T22:14:58+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Reds Hire Nick Wittgren As Assistant Pitching Coach",
-      "url": "https://www.mlbtraderumors.com/2026/12/reds-hire-nick-wittgren-as-assistant-pitching-coach.html",
-      "date": "2026-12-26T20:53:51+00:00"
     },
     {
       "league": "KBO",
@@ -576,15 +585,6 @@
       "title": "Play Daily Walkoff: Trivia about your favorite team, 7 days a week",
       "url": "https://www.mlb.com/news/daily-walkoff-trivia-about-your-favorite-team",
       "date": "2026-12-02T05:30:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Here are the best 3B in history, team by team",
-      "url": "https://www.mlb.com/news/best-all-time-third-baseman-for-every-mlb-team",
-      "date": "2026-11-16T05:31:00+00:00"
     }
   ],
   "errors": []
