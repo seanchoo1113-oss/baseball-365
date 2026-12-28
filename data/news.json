@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-28T05:26:35.409374+00:00",
+  "updated": "2026-12-28T07:49:02.686744+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "How 'The Streak' documentary led to life-saving gift from batboy to former player",
+      "url": "https://www.mlb.com/news/salt-lake-city-trappers-player-kidney-transplant-from-batboy",
+      "date": "2026-12-28T05:46:00+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB.com",
@@ -39,15 +48,6 @@
     },
     {
       "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "How 'The Streak' documentary led to life-saving gift from batboy to former player",
-      "url": "https://www.mlb.com/news/salt-lake-city-trappers-player-kidney-transplant-from-batboy",
-      "date": "2026-12-28T03:48:20+00:00"
-    },
-    {
-      "league": "MLB",
       "source": "MLB Trade Rumors",
       "publisher": "MLB Trade Rumors",
       "kind": "이적시장 보도",
@@ -79,7 +79,7 @@
       "publisher": "시사투데이",
       "kind": "언론 보도 모음",
       "title": "‘1박 2일’ KBO 현역 선수 8명 출연…야구 미션 대결 펼첬다! - 시사투데이",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5NVERDQy1PdjQxaG5WTFg4QlpkbGJoNVpPWkxPRkRwaDNoSUUza1g2ampPV1lNeTJ4cW9tbDRJcFE0MVNFVlBoRUdhaGE3UEJQY2NRMkQ5d9IBV0FVX3lxTE5NVERDQy1PdjQxaG5WTFg4QlpkbGJoNVpPWkxPRkRwaDNoSUUza1g2ampPV1lNeTJ4cW9tbDRJcFE0MVNFVlBoRUdhaGE3UEJQY2NRMkQ5dw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBLR3ZHUXdEZThNa0Z2aFNoaThuMm41NVNNR2NHM2d6bnF3c3hWa0FBeTFkaHVwcGFON2Q2dTFWUDFORzJZSl94TDJucy01SEthbXpsbjd0NWpOODVk0gFXQVVfeXFMTk1URENDLU92NDFoblZMWDhCWmRsYmg1Wk9aTE9GRHBoM2hJRTNrWDZqak9XWU15Mnhxb21sNElwUTQxU0VWUGhFR2FoYTdQQlBjY1EyRDl3?oc=5",
       "date": "2026-12-28T00:24:57+00:00"
     },
     {
@@ -454,6 +454,15 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "스포츠Q",
+      "kind": "언론 보도 모음",
+      "title": "[스포츠JOB아먹기(260) 백덕열] 공정한 경쟁 설계, KBO 운영팀이 하는 일 - 스포츠Q",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pUkJHVGdSVGdLMjZlZWZRU0xQMzZ2clBLczgzRXhhM0NMM05LMVhadmFtYUhLMWtQcmpmdGVEMlA2cEpBTGEtSHR2a1VFSDVCRlcwVXU5aDRPSFRrS1ZzTnRrbnhsM2FOc2c?oc=5",
+      "date": "2026-12-24T03:48:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "약업닷컴",
       "kind": "언론 보도 모음",
       "title": "동국제약, 야구 시즌 맞아 '마데카 패치 KBO 에디션' 2종 출시 - 약업닷컴",
@@ -504,15 +513,6 @@
       "title": "최원준부터 김도영까지…1년 만에 야구 인생 바꾼 KBO 스타들 - 뉴시안",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpQmY1YnY5cmh2RndOSG9fbW1PMUc3a29tUkt6bWduVG9EZk1SM3ZJeTdQY3FJVEZkV2I0OUJSUWRYV0Q3M0xpVlNKMGd5Mm5icC12eHV3M2ZWOFVNd2QxSWNHLVd0OEo5UU1MSA?oc=5",
       "date": "2026-12-23T23:43:44+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "메디컬투데이",
-      "kind": "언론 보도 모음",
-      "title": "NC, 김주원에 310억원 투자…KBO 계약 역사 새로 썼다 - 메디컬투데이",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43d2d5bHBicW9vNi1ZLURSZ281X25jUFo0bUhTTXc4QzFzTXMxdHRfVTdGNnAtZFpnazJsRWdPdUJocXVpWVNLaDNaYWFXek1YRzQxdF9mNnkxLWV2MHcyQ240T0EwbjRRMHBTVg?oc=5",
-      "date": "2026-12-23T23:39:10+00:00"
     },
     {
       "league": "MLB",
