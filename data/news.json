@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-28T01:31:42.474938+00:00",
+  "updated": "2026-12-28T03:06:34.971122+00:00",
   "items": [
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
       "publisher": "MLB Trade Rumors",
       "kind": "이적시장 보도",
-      "title": "MLBTR Live Chat",
+      "title": "MLBTR Chat Transcript",
       "url": "https://www.mlbtraderumors.com/2026/12/mlbtr-live-chat-933.html",
-      "date": "2026-12-28T00:40:38+00:00"
+      "date": "2026-12-28T02:50:38+00:00"
     },
     {
       "league": "MLB",
@@ -457,7 +457,7 @@
       "publisher": "한스경제",
       "kind": "언론 보도 모음",
       "title": "허구연 KBO 총재, 위성곤 도지사 만나 제주 야구 인프라 논의 - 한스경제",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE42Q19wNG9hWjAyS0lITnJPZlplczNieTZhZWFvZG4yV3IxSUxTZ0dZSU9QZTFjdFN5bEs1QTJYaFVKYzFqSnlKWDE4dHBKUjA0SnlfT29GNDFOVWtrWXZ0a21VYU96Ylc1NHNJ0gFvQVVfeXFMTWNjYTFSb1dLM2t1TTdYUEtnOWJOR3h3dmhoVnpLcnFOaUlZckpzQVl0YmdkdEt1ZlJMQm85S1loNV9DU1JodlNEeGdlOHdiblNNMy1TLW42aEtXelJDYnFhaFlTTFJUZnBnNnVVUXRJ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uUVp0Y05KUzI4ZEFqVlhNcG5oMVF4ZnNRRExkUlpmblBKbjJFT3lJQVJ5ZGlodWltbTdOQjQyNUhCNWM5VHRMdEVycWJOLXhDYW41Ym9nTU5EdS1xRGN4V2o1RkVvajM3Umd2N9IBb0FVX3lxTE1jY2ExUm9XSzNrdU03WFBLZzliTkd4d3ZoaFZ6S3JxTmlJWXJKc0FZdGJnZHRLdWZSTEJvOUtZaDVfQ1NSaHZTRHhnZTh3Ym5TTTMtUy1uNmhLV3pSQ2JxYWhZU0xSVGZwZzZ1VVF0SQ?oc=5",
       "date": "2026-12-24T02:39:05+00:00"
     },
     {
@@ -490,6 +490,15 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "Chosunbiz",
+      "kind": "언론 보도 모음",
+      "title": "제주도에 전지훈련장 들어서나? KBO 허구연 총재, 위성곤 도지사와 인프라 확충 논의 - Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdzc5QlZ0dFk3MGdXdnl3TjNoRzlIQXlmZTUxQ1RlMkRjRDVNX0RTeUduaE9KdlBma08tRGw3OE1YQk9IU25IT2RxMUlQTVRjNXhjWWRMbHl4dXJyaVFyVlpNb2dqdk11b0F0VHAwVVhKWC0tY05XTmJ5dGJ2TFJNc2ZPVdIBlwFBVV95cUxNYVJJa3dVcnZTUkgyUDB3cDlrUmJadWNnZlR2SzRMV1c4SWE4V1ZWLTlqYWd0REpCTUVxNGZuWnI0am94NGtjN1pyX2lScDRxTzJOZFNwdzB0RU5Wbm5XX0RacUtsemM1dnlEYWhVTGdJcnhxY1BJaEhXY1J0UjUxdWg5OFA1UXM1eFZPU0t3NW5oeVROZVM4?oc=5",
+      "date": "2026-12-24T01:38:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "뉴시안",
       "kind": "언론 보도 모음",
       "title": "최원준부터 김도영까지…1년 만에 야구 인생 바꾼 KBO 스타들 - 뉴시안",
@@ -513,15 +522,6 @@
       "title": "MLB response to Congressional inquiry regarding lockout",
       "url": "https://www.mlb.com/news/mlb-response-to-congressional-inquiry-regarding-lockout",
       "date": "2026-12-23T17:04:30+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "조선일보",
-      "kind": "언론 보도 모음",
-      "title": "2할6푼 타자한테 310억원… 프로야구 몸값 인플레이션 - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYWxZX1NVbmhFLU5ITHVrdG8xOTBUejM4amhIb203RHZ1cmFuUW1MOGc4RzNXa1A1SkhxTTgwbHRZOVE3Z0c2M2FHeXNqWC1LYkZiRW5EcEcySTdzUjlHT0ZmMXV1VGswVWdUcnRGcUdHN2piUllPYXlvVjNCcVFudXBSVQ?oc=5",
-      "date": "2026-12-23T15:47:11+00:00"
     },
     {
       "league": "KBO",
@@ -587,10 +587,5 @@
       "date": "2026-11-20T19:00:00+00:00"
     }
   ],
-  "errors": [
-    {
-      "source": "Google 뉴스 검색",
-      "message": "HTTP Error 429: Too Many Requests"
-    }
-  ]
+  "errors": []
 }
