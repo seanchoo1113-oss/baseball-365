@@ -1,6 +1,69 @@
 {
-  "updated": "2026-12-28T03:06:34.971122+00:00",
+  "updated": "2026-12-28T05:26:35.409374+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "There will only ever be one Bill 'Spaceman' Lee",
+      "url": "https://www.mlb.com/news/bill-lee-s-long-strange-career",
+      "date": "2026-12-28T05:19:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "The best baseball players born on Dec. 28",
+      "url": "https://www.mlb.com/news/baseball-birthdays-for-december-28",
+      "date": "2026-12-28T05:13:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Cubs Re-Sign Eduarniel Nunez To Minor League Deal",
+      "url": "https://www.mlbtraderumors.com/2026/12/cubs-re-sign-eduarniel-nunez-to-minor-league-deal.html",
+      "date": "2026-12-28T04:42:27+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Honus Wagner played on an integrated team in his first pro season",
+      "url": "https://www.mlb.com/news/honus-wagner-minor-leagues-integration",
+      "date": "2026-12-28T03:52:16+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "How 'The Streak' documentary led to life-saving gift from batboy to former player",
+      "url": "https://www.mlb.com/news/salt-lake-city-trappers-player-kidney-transplant-from-batboy",
+      "date": "2026-12-28T03:48:20+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Red Sox Hire Omar Lopez For Special Assistant Role",
+      "url": "https://www.mlbtraderumors.com/2026/12/red-sox-hire-omar-lopez-for-special-assistant-role.html",
+      "date": "2026-12-28T03:38:33+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Here’s what makes Jimmy Rollins a Hall of Famer",
+      "url": "https://www.mlb.com/news/jimmy-rollins-hall-of-fame-case",
+      "date": "2026-12-28T03:25:00+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -9,6 +72,15 @@
       "title": "MLBTR Chat Transcript",
       "url": "https://www.mlbtraderumors.com/2026/12/mlbtr-live-chat-933.html",
       "date": "2026-12-28T02:50:38+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "시사투데이",
+      "kind": "언론 보도 모음",
+      "title": "‘1박 2일’ KBO 현역 선수 8명 출연…야구 미션 대결 펼첬다! - 시사투데이",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5NVERDQy1PdjQxaG5WTFg4QlpkbGJoNVpPWkxPRkRwaDNoSUUza1g2ampPV1lNeTJ4cW9tbDRJcFE0MVNFVlBoRUdhaGE3UEJQY2NRMkQ5d9IBV0FVX3lxTE5NVERDQy1PdjQxaG5WTFg4QlpkbGJoNVpPWkxPRkRwaDNoSUUza1g2ampPV1lNeTJ4cW9tbDRJcFE0MVNFVlBoRUdhaGE3UEJQY2NRMkQ5dw?oc=5",
+      "date": "2026-12-28T00:24:57+00:00"
     },
     {
       "league": "MLB",
@@ -27,6 +99,15 @@
       "title": "Marlins Prospect Pedro Montero Passes Away",
       "url": "https://www.mlbtraderumors.com/2026/12/marlins-prospect-pedro-montero-passes-away.html",
       "date": "2026-12-27T22:51:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Here are the breakout prospects of the year -- one for each team",
+      "url": "https://www.mlb.com/news/one-breakout-prospect-from-each-mlb-club-2026",
+      "date": "2026-12-27T20:38:00+00:00"
     },
     {
       "league": "MLB",
@@ -129,15 +210,6 @@
     },
     {
       "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "The best baseball players born on Dec. 27",
-      "url": "https://www.mlb.com/news/baseball-birthdays-for-december-27",
-      "date": "2026-12-27T05:00:00+00:00"
-    },
-    {
-      "league": "MLB",
       "source": "MLB Trade Rumors",
       "publisher": "MLB Trade Rumors",
       "kind": "이적시장 보도",
@@ -191,24 +263,6 @@
       "date": "2026-12-26T20:53:51+00:00"
     },
     {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "NPB’s Hanshin Tigers Sign Patrick Wisdom",
-      "url": "https://www.mlbtraderumors.com/2026/12/npbs-hanshin-tigers-sign-patrick-wisdom.html",
-      "date": "2026-12-26T17:39:57+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Dodgers Sign Abraham Toro To Minors Contract",
-      "url": "https://www.mlbtraderumors.com/2026/12/dodgers-sign-abraham-toro-to-minors-contract.html",
-      "date": "2026-12-26T15:37:21+00:00"
-    },
-    {
       "league": "KBO",
       "source": "Google 뉴스 검색",
       "publisher": "뉴스핌",
@@ -249,24 +303,6 @@
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
-      "title": "Every MLB team's most recent no-hitter",
-      "url": "https://www.mlb.com/news/every-mlb-team-s-last-no-hitter-c276325568",
-      "date": "2026-12-26T05:00:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "10 moments that defined Carlton Fisk's career",
-      "url": "https://www.mlb.com/news/carlton-fisk-greatest-moments",
-      "date": "2026-12-26T05:00:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
       "title": "250 for 250: Top 10 bloopers",
       "url": "https://www.mlb.com/news/best-bloopers-in-baseball-history",
       "date": "2026-12-26T04:22:00+00:00"
@@ -288,15 +324,6 @@
       "title": "Marlins bring holiday cheer to South Florida families",
       "url": "https://www.mlb.com/news/marlins-neighbors-4-neighbors-holiday-gift-delivery-2026",
       "date": "2026-12-25T22:00:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Rickey: The ultimate Christmas gift",
-      "url": "https://www.mlb.com/news/rickey-henderson-ultimate-christmas-gift",
-      "date": "2026-12-25T16:26:00+00:00"
     },
     {
       "league": "MLB",
@@ -351,15 +378,6 @@
       "title": "Here's one stat from each farm system that caught our eye in 2026",
       "url": "https://www.mlb.com/news/best-prospect-stat-from-each-mlb-farm-system-2026",
       "date": "2026-12-25T04:00:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "The Maine Christmas tree farmer who played a pivotal role in discovering Jackie Robinson",
-      "url": "https://www.mlb.com/news/clyde-sukeforth-scouted-jackie-robinson-roberto-clemente",
-      "date": "2026-12-25T00:03:00+00:00"
     },
     {
       "league": "KBO",
@@ -436,15 +454,6 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "스포츠Q",
-      "kind": "언론 보도 모음",
-      "title": "[스포츠JOB아먹기(260) 백덕열] 공정한 경쟁 설계, KBO 운영팀이 하는 일 - 스포츠Q",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pUkJHVGdSVGdLMjZlZWZRU0xQMzZ2clBLczgzRXhhM0NMM05LMVhadmFtYUhLMWtQcmpmdGVEMlA2cEpBTGEtSHR2a1VFSDVCRlcwVXU5aDRPSFRrS1ZzTnRrbnhsM2FOc2c?oc=5",
-      "date": "2026-12-24T03:48:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "약업닷컴",
       "kind": "언론 보도 모음",
       "title": "동국제약, 야구 시즌 맞아 '마데카 패치 KBO 에디션' 2종 출시 - 약업닷컴",
@@ -468,15 +477,6 @@
       "title": "The All-Holiday team of your dreams",
       "url": "https://www.mlb.com/news/baseball-players-with-holiday-names",
       "date": "2026-12-24T02:27:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "4 reasons Buehrle deserves to be in Hall of Fame",
-      "url": "https://www.mlb.com/news/mark-buehrle-hall-of-fame-case",
-      "date": "2026-12-24T02:22:00+00:00"
     },
     {
       "league": "KBO",
@@ -582,9 +582,9 @@
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
-      "title": "Wizardry: Ozzie Smith's top 10 career moments",
-      "url": "https://www.mlb.com/news/ozzie-smith-top-moments",
-      "date": "2026-11-20T19:00:00+00:00"
+      "title": "Here are the best 3B in history, team by team",
+      "url": "https://www.mlb.com/news/best-all-time-third-baseman-for-every-mlb-team",
+      "date": "2026-11-16T05:31:00+00:00"
     }
   ],
   "errors": []
