@@ -1,6 +1,60 @@
 {
-  "updated": "2026-12-29T04:22:50.637882+00:00",
+  "updated": "2026-12-29T07:40:50.332695+00:00",
   "items": [
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "뉴스워커",
+      "kind": "언론 보도 모음",
+      "title": "야구 1200만 관중 시대, CJ ENM-KBO 2031년까지 동행...티빙 해킹 불안감 만회 여부는 - 뉴스워커",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0SnFFR2RGcEJFa1NsanNJVEpkRV9NNmJad3dFaUthMDF6em1ieWRUU2ZNYS15TndjdURVY1RXeFJBalFaendkWVpJR2hzSXRiVW01b0FLRHgybi1VVk14UkpsNG9OS3J6RUZBZHRkOWfSAXRBVV95cUxNcVVZaUMwS1BOVURrRG9tRl9DbklDZUFKcEZrT1d1WDZxNlQwSklsZDNyT2lJZWo4cGwxWmE1bW9aWDZWSGpWdjRySHZwZlVpU0RiMWlPNV91OTZ4OXA1ZUFEZmViLWp3QTBxYnhqQkhhS1IxdQ?oc=5",
+      "date": "2026-12-29T06:59:54+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Acta, Espada, others give coaching advice at MLBPAA summit",
+      "url": "https://www.mlb.com/news/mlbpaa-summit-includes-coaching-playbook-panel",
+      "date": "2026-12-29T05:00:05+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "33 innings. 8 hours. 3 fires. 1 call to the cops. The epic saga of baseball's longest game",
+      "url": "https://www.mlb.com/news/the-longest-professional-baseball-game-ever-played",
+      "date": "2026-12-29T05:00:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "6 reasons David Wright belongs in the Hall",
+      "url": "https://www.mlb.com/news/david-wright-hall-of-fame-case",
+      "date": "2026-12-29T05:00:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "250 for 250: Top 10 batting stances",
+      "url": "https://www.mlb.com/news/top-batting-stances-in-baseball-history",
+      "date": "2026-12-29T05:00:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "The best baseball players born on Dec. 29",
+      "url": "https://www.mlb.com/news/baseball-birthdays-for-december-29",
+      "date": "2026-12-29T05:00:00+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -13,11 +67,11 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "https://www.standingout.kr/",
+      "publisher": "Daum",
       "kind": "언론 보도 모음",
-      "title": "[분석] 야구 한 경기에 영상 31개…티빙이 KBO에 5년 더 공들이는 이유 - https://www.standingout.kr/",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fZTBORjRJSzR5NTRPQm1jOEs3ZXhkZlQ2U1ZDM09FQU95eGZpMlp6QnhRUUZ5NE1DNndvdC1kbDJ1VnA0VG9QVWl2NWU1dTR0bVR5dHMyTXRmOTQ5V1NYTlhDdXNmbEh0cENn?oc=5",
-      "date": "2026-12-29T03:18:38+00:00"
+      "title": "[분석] 야구 한 경기에 영상 31개… 티빙이 KBO에 5년 더 공들이는 이유 | 스탠딩아웃 STANDING OUT - Daum",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9aMVhpQldPdlRHUU9YSVZ4R3lTUlg2dVAtT1hrcHpURGFNb3NjQjctTWZXVkJiQktIb01TZEhBRU85b1NxSGc?oc=5",
+      "date": "2026-12-29T03:35:22+00:00"
     },
     {
       "league": "MLB",
@@ -175,11 +229,11 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "KB Think",
+      "publisher": "연합인포맥스",
       "kind": "언론 보도 모음",
-      "title": "CJ ENM, KBO 중계권 5년 계약 체결…금액은 '비공개' - KB Think",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJVFZSRnVaSDVlYVdIWHlncDhSNmlLLTB6NFRTckxWVzhSVTdSbC05RnJLQ2JsbWwwUXVDTFI5SzEwdy1ZMUU0RzBXSDd6LWtHeU9NOEJia1hCb29SWUwtWmtzb2JhWDAwdWc0VzVJRnVxdw?oc=5",
-      "date": "2026-12-28T07:23:22+00:00"
+      "title": "CJ ENM, KBO 중계권 5년 계약 체결…금액은 '비공개' - 연합인포맥스",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9jWF9fcmRRMzYyQXBlUk1JWDBhQXdBNjY1bVMxRkdRUWl6SzFHaGlTT0UyMklrNHZDUy1MUjdOWkl1bW5yd1RvOXF5akdiOFhMQXkxZGpiS1Zrb2hnR1FMY251WGp5cjZKVHV0NlNQUG4?oc=5",
+      "date": "2026-12-28T07:23:31+00:00"
     },
     {
       "league": "MLB",
@@ -198,15 +252,6 @@
       "title": "There will only ever be one Bill 'Spaceman' Lee",
       "url": "https://www.mlb.com/news/bill-lee-s-long-strange-career",
       "date": "2026-12-28T05:19:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "The best baseball players born on Dec. 28",
-      "url": "https://www.mlb.com/news/baseball-birthdays-for-december-28",
-      "date": "2026-12-28T05:13:00+00:00"
     },
     {
       "league": "MLB",
@@ -452,33 +497,6 @@
       "date": "2026-12-25T04:02:00+00:00"
     },
     {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Christy Mathewson in pictures",
-      "url": "https://www.mlb.com/news/christy-mathewson-in-pictures",
-      "date": "2026-12-25T04:01:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Here's one stat from each farm system that caught our eye in 2026",
-      "url": "https://www.mlb.com/news/best-prospect-stat-from-each-mlb-farm-system-2026",
-      "date": "2026-12-25T04:00:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "에이블뉴스",
-      "kind": "언론 보도 모음",
-      "title": "KBO, 시각장애인 야구팬 위한 '중계 음성 지원' 대전까지 확대‥총 4개 구장 - 에이블뉴스",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBBWjh3ZXBZd1cxWjhwcHBGV3NxbDhPTncxZEtxWTYxSzRRT2tMTXd5YlJjeThTSEZwZzhfY2pJMWJIRXNLbjQ5Z0h4RXJFcGZrWHBrV0Nka0YxS3NsdjhYV184V0tOT29UOGNhYUpR0gFyQVVfeXFMTmNhWFJRWXVzWEpCQlo2ZGhNQ05WLWJWT0NQV3dxT3FDRnlhYjRWR3dmVUlJbVNtY0NaQkxCd1Q3Z3NRR0tCQk93cV9rTk51UUtBR1ZFN1RQdFpxWnRmcjNacnVEaEhaVXFGNmtiTHlkMnV3?oc=5",
-      "date": "2026-12-24T08:44:00+00:00"
-    },
-    {
       "league": "KBO",
       "source": "Google 뉴스 검색",
       "publisher": "세계일보",
@@ -486,24 +504,6 @@
       "title": "KBO, 제주 야구 인프라 확충 나선다… 데이터 기반 선수 육성 추진 - 세계일보",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1fZEhrdWdUSnd1XzVnUVg1TTZSRUxNbVJlX3lpSlpFZWhHM215NjlUbjdiV0laemRIUmp6NF9SQ2gxV1M2ZUxhWktrc2g0SktQUG9yTThGX2HSAVRBVV95cUxNUFZOUzVVQVdhS0VoVWE5OUNBMEZMY2Y5QWNFakZEQTB4MVZUZzJFTHIyN2tka0VBVFVRb2Flcmw3M21aYUVCUTBDUDZwaFh6WF9JOFo?oc=5",
       "date": "2026-12-24T06:43:05+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "BBS불교방송",
-      "kind": "언론 보도 모음",
-      "title": "KBO·제주도, 야구 인프라 확충 논의…실내야구장 포함 전지훈련장 조성 검토 - BBS불교방송",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3LTY3cEhDRkZqaWJZYS15S19NaTRDLTlMbFl5bTlERnVRR2dRNHlRV2VwODZZZjF5bUhQTUthdXJRcU9xX3RoY0RIZE5VWkY1RVpRQk1mY0xKSHZEcnBRSU1kZ01HTWxVdWpZ?oc=5",
-      "date": "2026-12-24T06:02:38+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "These are the most popular Minor Leaguers in each state",
-      "url": "https://www.mlb.com/news/most-popular-minor-league-players-in-each-state-2026",
-      "date": "2026-12-24T05:04:00+00:00"
     },
     {
       "league": "KBO",
@@ -542,15 +542,6 @@
       "date": "2026-12-24T02:01:00+00:00"
     },
     {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "MLB response to Congressional inquiry regarding lockout",
-      "url": "https://www.mlb.com/news/mlb-response-to-congressional-inquiry-regarding-lockout",
-      "date": "2026-12-23T17:04:30+00:00"
-    },
-    {
       "league": "KBO",
       "source": "Google 뉴스 검색",
       "publisher": "연합뉴스TV",
@@ -567,6 +558,15 @@
       "title": "NC 김주원, 10년 총액 310억원 계약…KBO 역대 최대 규모 - 전남일보|진일보",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA2enVzcEg5d2ZzdGdVeHdLWFNsOXlrVG5EV3psNWNMc1FEdWZXN2Ixa05DOVo2UkpWRmE2M3Nad3J4bEU1czJhdW1rVGszWkI0Q0t5NjlFM1QyWTVKTU5aS3YtVk81ZjRZdTNZOVIxSQ?oc=5",
       "date": "2026-12-23T07:03:55+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "머니투데이",
+      "kind": "언론 보도 모음",
+      "title": "'평일엔 회사원, 주말엔 야구 심판' 제주서 서울까지 5주를 오갔다! KBO 심판학교서 무엇을 얻었나 [인터뷰] - 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNOFJXc0UycWY4cFdEaUpmanIwRGZxWGkwUF9ZRmNnNTRWY24wczZleFRPWEpmUkhWSTA2Y3VhTHV4ckxBRXhvTWhWSS0zRkVwVkk4WTd3anVwZGhKamVoaG1VQWM2eENxX0HSAW9BVV95cUxNR1BTWm5wTzJhZnpFaVN4N0FKQmxfTlE0ZjN4UFZHWmM5aWEwZ252YV9VN3JVYUdFWmVRQTA5UkxrLUtyMHlWNV9GMGNJeDBRWEFrWVBIdUNhTVhyck11R3NCTVBXY0NJZ1FkbzBrRWM?oc=5",
+      "date": "2026-12-22T22:21:00+00:00"
     },
     {
       "league": "KBO",
