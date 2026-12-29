@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-29T20:59:53.570648+00:00",
+  "updated": "2026-12-29T22:52:35.861407+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Beyond Baseball: Pat Venditte – VP Of Sales",
+      "url": "https://www.mlbtraderumors.com/2026/12/beyond-baseball-pat-venditte-vp-of-sales.html",
+      "date": "2026-12-29T22:35:13+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -326,15 +335,6 @@
       "date": "2026-12-28T03:25:00+00:00"
     },
     {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "MLBTR Chat Transcript",
-      "url": "https://www.mlbtraderumors.com/2026/12/mlbtr-live-chat-933.html",
-      "date": "2026-12-28T02:50:38+00:00"
-    },
-    {
       "league": "KBO",
       "source": "Google 뉴스 검색",
       "publisher": "시사투데이",
@@ -351,6 +351,15 @@
       "title": "Here are the breakout prospects of the year -- one for each team",
       "url": "https://www.mlb.com/news/one-breakout-prospect-from-each-mlb-club-2026",
       "date": "2026-12-27T20:38:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "중앙일보",
+      "kind": "언론 보도 모음",
+      "title": "48억 vs 45억…KBO 최고 연봉, 일본 제쳤다 - 중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5PVXY2eU1YLVN4czI2M2o5LXFMa3hVTkZPTEtsQUFuRjlfbS1DWVVwWXh0YUpUeHp6T1pQX3F6YURVVzcxYU8yUXA0RzJfY1JWN1JzbUhn?oc=5",
+      "date": "2026-12-27T15:01:01+00:00"
     },
     {
       "league": "MLB",
@@ -567,15 +576,6 @@
       "title": "NC 김주원, 10년 총액 310억원 계약…KBO 역대 최대 규모 - 전남일보|진일보",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA2enVzcEg5d2ZzdGdVeHdLWFNsOXlrVG5EV3psNWNMc1FEdWZXN2Ixa05DOVo2UkpWRmE2M3Nad3J4bEU1czJhdW1rVGszWkI0Q0t5NjlFM1QyWTVKTU5aS3YtVk81ZjRZdTNZOVIxSQ?oc=5",
       "date": "2026-12-23T07:03:55+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "머니투데이",
-      "kind": "언론 보도 모음",
-      "title": "'평일엔 회사원, 주말엔 야구 심판' 제주서 서울까지 5주를 오갔다! KBO 심판학교서 무엇을 얻었나 [인터뷰] - 머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNOFJXc0UycWY4cFdEaUpmanIwRGZxWGkwUF9ZRmNnNTRWY24wczZleFRPWEpmUkhWSTA2Y3VhTHV4ckxBRXhvTWhWSS0zRkVwVkk4WTd3anVwZGhKamVoaG1VQWM2eENxX0HSAW9BVV95cUxNR1BTWm5wTzJhZnpFaVN4N0FKQmxfTlE0ZjN4UFZHWmM5aWEwZ252YV9VN3JVYUdFWmVRQTA5UkxrLUtyMHlWNV9GMGNJeDBRWEFrWVBIdUNhTVhyck11R3NCTVBXY0NJZ1FkbzBrRWM?oc=5",
-      "date": "2026-12-22T22:21:00+00:00"
     },
     {
       "league": "MLB",
