@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-28T22:57:14.437218+00:00",
+  "updated": "2026-12-29T02:07:01.419815+00:00",
   "items": [
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "뉴스핌",
+      "kind": "언론 보도 모음",
+      "title": "[프로야구] CJ ENM, KBO리그 유무선 중계권 5년 독점 계약 - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE14R0ZLVjh1RTFQZllicldydVVsSS1LQ1RWWUpITWVYNVhONFpPbUUxQnVRMS1POXduVmpqUXNvQjc5MGo2T2ZSOVdSSEJ3a0FBaTdGLThIQzA1MTEy?oc=5",
+      "date": "2026-12-29T00:10:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Tigers Sign Sebastian Rivero To Minor League Deal",
+      "url": "https://www.mlbtraderumors.com/2026/12/tigers-sign-sebastian-rivero-to-minor-league-deal.html",
+      "date": "2026-12-29T00:07:54+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -9,6 +27,15 @@
       "title": "Rich Reese Passes Away",
       "url": "https://www.mlbtraderumors.com/2026/12/rich-reese-passes-away.html",
       "date": "2026-12-28T22:39:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "연합뉴스",
+      "kind": "언론 보도 모음",
+      "title": "2027 KBO '구자욱 매치' 기다린다…'홈런왕' 김도영, 유격수 변신 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnQlZaSVRuSWFTM1VONW9kQUloNlZnOERBVk9XZXQxVTczMVhoNTZ5T1BWcVdNeWFzX3pYdlZwZjBFT0ctdm1mTDhPYWR6RG1vYnY4OGd1VzQ0OWPSAWBBVV95cUxQUHdnYWl0WnBhWE5vYWg0OGZ5NkxGV1YtZ2loOHV6ZXIyMXRtWDE1aVl0Yk5rU0xQMjZlMzBaZVVuLUh5TUJUQ09qcjg1U3NST2stVUFSNjFUaUlOVWtMZnk?oc=5",
+      "date": "2026-12-28T21:55:35+00:00"
     },
     {
       "league": "KBO",
@@ -264,15 +291,6 @@
     },
     {
       "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "How AL Teams Have Addressed Their Weakest Positions Of 2026",
-      "url": "https://www.mlbtraderumors.com/2026/12/how-al-teams-have-addressed-their-weakest-positions-of-2026.html",
-      "date": "2026-12-27T05:01:02+00:00"
-    },
-    {
-      "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
@@ -445,6 +463,15 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "에이블뉴스",
+      "kind": "언론 보도 모음",
+      "title": "KBO, 시각장애인 야구팬 위한 '중계 음성 지원' 대전까지 확대‥총 4개 구장 - 에이블뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBBWjh3ZXBZd1cxWjhwcHBGV3NxbDhPTncxZEtxWTYxSzRRT2tMTXd5YlJjeThTSEZwZzhfY2pJMWJIRXNLbjQ5Z0h4RXJFcGZrWHBrV0Nka0YxS3NsdjhYV184V0tOT29UOGNhYUpR0gFyQVVfeXFMTmNhWFJRWXVzWEpCQlo2ZGhNQ05WLWJWT0NQV3dxT3FDRnlhYjRWR3dmVUlJbVNtY0NaQkxCd1Q3Z3NRR0tCQk93cV9rTk51UUtBR1ZFN1RQdFpxWnRmcjNacnVEaEhaVXFGNmtiTHlkMnV3?oc=5",
+      "date": "2026-12-24T08:44:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "세계일보",
       "kind": "언론 보도 모음",
       "title": "KBO, 제주 야구 인프라 확충 나선다… 데이터 기반 선수 육성 추진 - 세계일보",
@@ -468,15 +495,6 @@
       "title": "These are the most popular Minor Leaguers in each state",
       "url": "https://www.mlb.com/news/most-popular-minor-league-players-in-each-state-2026",
       "date": "2026-12-24T05:04:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "시사미래신문",
-      "kind": "언론 보도 모음",
-      "title": "KBO 허구연 총재, 위성곤 제주도지사와 제주 야구 발전 방안 논의 - 시사미래신문",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE93cWxYY3lBOG12a2lsbGdOZEFfRDRYdnp0djFmMlFQb244bWlpQk9hZW1lQjJkSTZCN2tDZnpnYUY4UVhyVTNFUnJVLUVmSE5yZncyVVhCemxhbF9GMTExaDBEaw?oc=5",
-      "date": "2026-12-24T04:10:16+00:00"
     },
     {
       "league": "KBO",
@@ -553,29 +571,11 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "머니투데이",
-      "kind": "언론 보도 모음",
-      "title": "'평일엔 회사원, 주말엔 야구 심판' 제주서 서울까지 5주를 오갔다! KBO 심판학교서 무엇을 얻었나 [인터뷰] - 머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNOFJXc0UycWY4cFdEaUpmanIwRGZxWGkwUF9ZRmNnNTRWY24wczZleFRPWEpmUkhWSTA2Y3VhTHV4ckxBRXhvTWhWSS0zRkVwVkk4WTd3anVwZGhKamVoaG1VQWM2eENxX0HSAW9BVV95cUxNR1BTWm5wTzJhZnpFaVN4N0FKQmxfTlE0ZjN4UFZHWmM5aWEwZ252YV9VN3JVYUdFWmVRQTA5UkxrLUtyMHlWNV9GMGNJeDBRWEFrWVBIdUNhTVhyck11R3NCTVBXY0NJZ1FkbzBrRWM?oc=5",
-      "date": "2026-12-22T22:21:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "강원일보",
       "kind": "언론 보도 모음",
       "title": "강원일보 리틀야구 MVP·강릉고 안방마님, 고교야구 최고 영예 - 강원일보",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3RzNDaEhQNjlnaWhPcXVCUzJCdW9SaW0yWE51bHFrNi1rNVFrV29QMTIyRUo3Tk54Y2NlOU5ncDJPWVFOeGVjR2Z1NGcyVW1hdmkxNUt2aFlDTkU?oc=5",
       "date": "2026-12-22T12:01:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "머니투데이",
-      "kind": "언론 보도 모음",
-      "title": "'제주서 서울로, 울산서 부부가 함께' KBO 심판학교의 뜨거운 겨울, 62세 야구팬은 왜 영하 1℃ 강추위에도 운동장으로 향했나 - 머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ablVsQ3NTZ3RYMjVqY1R5SWhCRnVPejF2NnoyM1FsRjg1a2JlcTZzdHJrRnQ5aV9Pd2JNaGhERkF1M0I5Z0tqYWo4T0FteGZ6ZmhSdm1Jc1ZkZGdEdHYyU1B3N3lkX3JIUkHSAW9BVV95cUxNbEd3N3Z6ZnZkdDcxZmdjMTVmak1CV1BFcDFnVUV0T1JnQTBlak1nZk1LU1F1RFdEX0FVNFFndzVwa0k3VFVzbmRFUERyY3lKLTNzTDJnX3Z3dlVJbFZYTUVQQ1lXVmw1dF9UZ0JZTVk?oc=5",
-      "date": "2026-12-22T02:01:40+00:00"
     },
     {
       "league": "MLB",
