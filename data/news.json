@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T13:22:04.128837+00:00",
+  "updated": "2026-12-29T15:05:02.696626+00:00",
   "items": [
     {
       "league": "KBO",
@@ -191,24 +191,6 @@
       "date": "2026-12-28T15:23:00+00:00"
     },
     {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "조선일보",
-      "kind": "언론 보도 모음",
-      "title": "日도 놀란 KBO 홀드왕의 '격동의 반생'…10일 의식불명 뒤 첫마디 \"언제 야구할 수 있어\" - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORHdUXzVFQUJ6eklLN2lWVVptNFJld3VsV3FlQUFubm1WRWt3aG5CQU5sbUZKR0tpUklCYWpTUEl4aFFIRHBDN2t6eXplVnR4bDBNRmlJWFBJWHJBUmlMM1Zjc29iNHBVOG92al8wZmI4YXZZMmdYNnFnaVRqb0JUUzhKTQ?oc=5",
-      "date": "2026-12-28T15:13:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "조선일보",
-      "kind": "언론 보도 모음",
-      "title": "\"돈 문제 아니다! KBO 수준이 더 높아서…CPBL 환상적인 거품\" 페어차일드 한화행에 대만 언론 '한탄' - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSlN4bUlPaTRxdTl0a3VBTnJKbXVPRE5rcU5kbXhPVkpOc2JwdFBISVJPdFkzVG01ZGFkQWktaTJKUWZhbVYwdWdLQWJmdm0zSV9rWU5zNWZPaXBxZ2xHMkZ2QzhBX25pVUtXR2xzdVhhMU9uaHNpaWZaT3F6ZHJTYVM4eDhxaFZ2TU5Z?oc=5",
-      "date": "2026-12-28T15:12:00+00:00"
-    },
-    {
       "league": "MLB",
       "source": "MLB Trade Rumors",
       "publisher": "MLB Trade Rumors",
@@ -351,6 +333,15 @@
       "title": "Yankees Rumors: García, Warren, Weathers, Volpe",
       "url": "https://www.mlbtraderumors.com/2026/12/yankees-rumors-garcia-warren-weathers-volpe.html",
       "date": "2026-12-27T20:25:39+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "중앙일보",
+      "kind": "언론 보도 모음",
+      "title": "48억 vs 45억…KBO 최고 연봉, 일본 제쳤다 - 중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5PVXY2eU1YLVN4czI2M2o5LXFMa3hVTkZPTEtsQUFuRjlfbS1DWVVwWXh0YUpUeHp6T1pQX3F6YURVVzcxYU8yUXA0RzJfY1JWN1JzbUhn?oc=5",
+      "date": "2026-12-27T15:01:01+00:00"
     },
     {
       "league": "MLB",
@@ -531,6 +522,15 @@
       "title": "KBO 허구연 총재, 위성곤 제주도지사와 제주 야구 발전 방안 논의 - 한국벤처연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lUzIxZFhZVUkyUUpPQXRLWmktSVFneVFESzBpNWF5RFhHSjlBb0dwZ3dNbDZLcTF6eC15SkNxQ1FMazN4ejBVdTN2VUFHeU1tN0hDQ0MtSmdVZw?oc=5",
       "date": "2026-12-24T04:10:06+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "스포츠Q",
+      "kind": "언론 보도 모음",
+      "title": "[스포츠JOB아먹기(260) 백덕열] 공정한 경쟁 설계, KBO 운영팀이 하는 일 - 스포츠Q",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pUkJHVGdSVGdLMjZlZWZRU0xQMzZ2clBLczgzRXhhM0NMM05LMVhadmFtYUhLMWtQcmpmdGVEMlA2cEpBTGEtSHR2a1VFSDVCRlcwVXU5aDRPSFRrS1ZzTnRrbnhsM2FOc2c?oc=5",
+      "date": "2026-12-24T03:48:00+00:00"
     },
     {
       "league": "KBO",
