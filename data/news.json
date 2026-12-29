@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-29T17:05:50.565048+00:00",
+  "updated": "2026-12-29T19:14:58.927538+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Do you Use Instagram At Least Once A Week?",
+      "url": "https://www.mlbtraderumors.com/2026/12/do-you-use-instagram-at-least-once-a-week.html",
+      "date": "2026-12-29T18:47:46+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "The Opener: Red Sox Contest, Cortes, Davis",
+      "url": "https://www.mlbtraderumors.com/2026/12/the-opener-red-sox-contest-cortes-davis.html",
+      "date": "2026-12-29T17:06:50+00:00"
+    },
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
@@ -309,39 +327,12 @@
     },
     {
       "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Marlins Prospect Pedro Montero Passes Away",
-      "url": "https://www.mlbtraderumors.com/2026/12/marlins-prospect-pedro-montero-passes-away.html",
-      "date": "2026-12-27T22:51:00+00:00"
-    },
-    {
-      "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
       "title": "Here are the breakout prospects of the year -- one for each team",
       "url": "https://www.mlb.com/news/one-breakout-prospect-from-each-mlb-club-2026",
       "date": "2026-12-27T20:38:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Yankees Rumors: García, Warren, Weathers, Volpe",
-      "url": "https://www.mlbtraderumors.com/2026/12/yankees-rumors-garcia-warren-weathers-volpe.html",
-      "date": "2026-12-27T20:25:39+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "중앙일보",
-      "kind": "언론 보도 모음",
-      "title": "48억 vs 45억…KBO 최고 연봉, 일본 제쳤다 - 중앙일보",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5PVXY2eU1YLVN4czI2M2o5LXFMa3hVTkZPTEtsQUFuRjlfbS1DWVVwWXh0YUpUeHp6T1pQX3F6YURVVzcxYU8yUXA0RzJfY1JWN1JzbUhn?oc=5",
-      "date": "2026-12-27T15:01:01+00:00"
     },
     {
       "league": "MLB",
@@ -495,6 +486,15 @@
       "title": "허구연 KBO 총재, 제주서 실내야구장 전지훈련장 논의…규모·예산·착공 시기는 미정 - 위키트리",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iTGFaeWRlTmVqeHViT1NtR3k2TUs0ZWhfNlJEejBXZ2c2NnBjVVNvOWh1NVdPS2VZS0xMR1RTR25weHc3Zk9kWmt0a0lKRHRpQnJtQnZB?oc=5",
       "date": "2026-12-25T04:02:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "세계일보",
+      "kind": "언론 보도 모음",
+      "title": "KBO, 제주 야구 인프라 확충 나선다… 데이터 기반 선수 육성 추진 - 세계일보",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1fZEhrdWdUSnd1XzVnUVg1TTZSRUxNbVJlX3lpSlpFZWhHM215NjlUbjdiV0laemRIUmp6NF9SQ2gxV1M2ZUxhWktrc2g0SktQUG9yTThGX2HSAVdBVV95cUxPc2tncmRWOXZGUXJSTmJvbVJPV1ZfWV9ZQTR6MHZxUGF3Qi1jcUVhd25xaEduejA2aU1ONzNGbTNGaWJ6SXlvZW83Z3FSUF9XZk9ycGExTGc?oc=5",
+      "date": "2026-12-24T06:43:05+00:00"
     },
     {
       "league": "KBO",
