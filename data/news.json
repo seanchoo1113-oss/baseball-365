@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-29T19:14:58.927538+00:00",
+  "updated": "2026-12-29T20:59:53.570648+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Cubs Sign Reiss Knehr To Minors Deal",
+      "url": "https://www.mlbtraderumors.com/2026/12/cubs-sign-reiss-knehr-to-minors-deal.html",
+      "date": "2026-12-29T20:32:42+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "20 exciting prospects set for professional debuts in 2027",
+      "url": "https://www.mlb.com/news/top-prospects-set-for-minor-league-debuts-in-2027",
+      "date": "2026-12-29T20:00:08+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "뉴스핌",
+      "kind": "언론 보도 모음",
+      "title": "[2026 연말 결산②] 한국야구 어떤 일 있었나...300억 비FA 다년 계약·WBC 8강 진출 등 - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CeHpUVlpwaHYzaFFWSDFxRVlINjVXSUp2RkhjUXdSU2doWFNBSk1QZUtCb1NBd0RqMXhwZDcxZ1FVdHN3Ri1hM3YxUTZHOUxiWW9obVRxUm5KYmxY?oc=5",
+      "date": "2026-12-29T20:00:00+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -229,11 +256,11 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "KB Think",
+      "publisher": "연합인포맥스",
       "kind": "언론 보도 모음",
-      "title": "CJ ENM, KBO 중계권 5년 계약 체결…금액은 '비공개' - KB Think",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJVFZSRnVaSDVlYVdIWHlncDhSNmlLLTB6NFRTckxWVzhSVTdSbC05RnJLQ2JsbWwwUXVDTFI5SzEwdy1ZMUU0RzBXSDd6LWtHeU9NOEJia1hCb29SWUwtWmtzb2JhWDAwdWc0VzVJRnVxdw?oc=5",
-      "date": "2026-12-28T07:23:22+00:00"
+      "title": "CJ ENM, KBO 중계권 5년 계약 체결…금액은 '비공개' - 연합인포맥스",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9jWF9fcmRRMzYyQXBlUk1JWDBhQXdBNjY1bVMxRkdRUWl6SzFHaGlTT0UyMklrNHZDUy1MUjdOWkl1bW5yd1RvOXF5akdiOFhMQXkxZGpiS1Zrb2hnR1FMY251WGp5cjZKVHV0NlNQUG4?oc=5",
+      "date": "2026-12-28T07:23:31+00:00"
     },
     {
       "league": "KBO",
@@ -315,15 +342,6 @@
       "title": "‘1박 2일’ KBO 현역 선수 8명 출연…야구 미션 대결 펼첬다! - 시사투데이",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5NVERDQy1PdjQxaG5WTFg4QlpkbGJoNVpPWkxPRkRwaDNoSUUza1g2ampPV1lNeTJ4cW9tbDRJcFE0MVNFVlBoRUdhaGE3UEJQY2NRMkQ5d9IBV0FVX3lxTE5NVERDQy1PdjQxaG5WTFg4QlpkbGJoNVpPWkxPRkRwaDNoSUUza1g2ampPV1lNeTJ4cW9tbDRJcFE0MVNFVlBoRUdhaGE3UEJQY2NRMkQ5dw?oc=5",
       "date": "2026-12-28T00:24:57+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "How NL Teams Have Addressed Their Weakest Positions Of 2026",
-      "url": "https://www.mlbtraderumors.com/2026/12/how-nl-teams-have-addressed-their-weakest-positions-of-2026.html",
-      "date": "2026-12-28T00:19:23+00:00"
     },
     {
       "league": "MLB",
@@ -447,15 +465,6 @@
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
-      "title": "Marlins bring holiday cheer to South Florida families",
-      "url": "https://www.mlb.com/news/marlins-neighbors-4-neighbors-holiday-gift-delivery-2026",
-      "date": "2026-12-25T22:00:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
       "title": "Best gift each team has ever received",
       "url": "https://www.mlb.com/news/best-gift-for-every-mlb-team",
       "date": "2026-12-25T15:00:00+00:00"
@@ -490,15 +499,6 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "세계일보",
-      "kind": "언론 보도 모음",
-      "title": "KBO, 제주 야구 인프라 확충 나선다… 데이터 기반 선수 육성 추진 - 세계일보",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1fZEhrdWdUSnd1XzVnUVg1TTZSRUxNbVJlX3lpSlpFZWhHM215NjlUbjdiV0laemRIUmp6NF9SQ2gxV1M2ZUxhWktrc2g0SktQUG9yTThGX2HSAVdBVV95cUxPc2tncmRWOXZGUXJSTmJvbVJPV1ZfWV9ZQTR6MHZxUGF3Qi1jcUVhd25xaEduejA2aU1ONzNGbTNGaWJ6SXlvZW83Z3FSUF9XZk9ycGExTGc?oc=5",
-      "date": "2026-12-24T06:43:05+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "㈜한국탑뉴스",
       "kind": "언론 보도 모음",
       "title": "KBO 허구연 총재, 위성곤 제주도지사와 제주 야구 발전 방안 논의 - ㈜한국탑뉴스",
@@ -522,15 +522,6 @@
       "title": "KBO 허구연 총재, 위성곤 제주도지사와 제주 야구 발전 방안 논의 - 한국벤처연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lUzIxZFhZVUkyUUpPQXRLWmktSVFneVFESzBpNWF5RFhHSjlBb0dwZ3dNbDZLcTF6eC15SkNxQ1FMazN4ejBVdTN2VUFHeU1tN0hDQ0MtSmdVZw?oc=5",
       "date": "2026-12-24T04:10:06+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "스포츠Q",
-      "kind": "언론 보도 모음",
-      "title": "[스포츠JOB아먹기(260) 백덕열] 공정한 경쟁 설계, KBO 운영팀이 하는 일 - 스포츠Q",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pUkJHVGdSVGdLMjZlZWZRU0xQMzZ2clBLczgzRXhhM0NMM05LMVhadmFtYUhLMWtQcmpmdGVEMlA2cEpBTGEtSHR2a1VFSDVCRlcwVXU5aDRPSFRrS1ZzTnRrbnhsM2FOc2c?oc=5",
-      "date": "2026-12-24T03:48:00+00:00"
     },
     {
       "league": "KBO",
@@ -567,6 +558,15 @@
       "title": "NC, 김주원과 10년 310억 비FA 다년 계약…KBO 역대 최대 - 연합뉴스TV",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SUGxIR1owNEJybWplNWlLbmc1SmtnNHMzYkhMdVhYYlNpak1TYWF6SUcxTlJ2Q29PWXdvWTRWNmxHekk0REZTWHZHNEVEVGJCYTF5UHJjS1RCUW5aazRWT0tzS3ZCMVU?oc=5",
       "date": "2026-12-23T09:31:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "전남일보|진일보",
+      "kind": "언론 보도 모음",
+      "title": "NC 김주원, 10년 총액 310억원 계약…KBO 역대 최대 규모 - 전남일보|진일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA2enVzcEg5d2ZzdGdVeHdLWFNsOXlrVG5EV3psNWNMc1FEdWZXN2Ixa05DOVo2UkpWRmE2M3Nad3J4bEU1czJhdW1rVGszWkI0Q0t5NjlFM1QyWTVKTU5aS3YtVk81ZjRZdTNZOVIxSQ?oc=5",
+      "date": "2026-12-23T07:03:55+00:00"
     },
     {
       "league": "KBO",
