@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T07:40:50.332695+00:00",
+  "updated": "2026-12-29T09:13:09.956219+00:00",
   "items": [
     {
       "league": "KBO",
@@ -112,15 +112,6 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "연합뉴스",
-      "kind": "언론 보도 모음",
-      "title": "2027 KBO '구자욱 매치' 기다린다…'홈런왕' 김도영, 유격수 변신 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnQlZaSVRuSWFTM1VONW9kQUloNlZnOERBVk9XZXQxVTczMVhoNTZ5T1BWcVdNeWFzX3pYdlZwZjBFT0ctdm1mTDhPYWR6RG1vYnY4OGd1VzQ0OWPSAWBBVV95cUxQUHdnYWl0WnBhWE5vYWg0OGZ5NkxGV1YtZ2loOHV6ZXIyMXRtWDE1aVl0Yk5rU0xQMjZlMzBaZVVuLUh5TUJUQ09qcjg1U3NST2stVUFSNjFUaUlOVWtMZnk?oc=5",
-      "date": "2026-12-28T21:55:35+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "연합뉴스TV",
       "kind": "언론 보도 모음",
       "title": "2027 KBO ’구자욱 매치’ 기다린다…’홈런왕’ 김도영, 유격수 변신 - 연합뉴스TV",
@@ -195,18 +186,18 @@
       "source": "Google 뉴스 검색",
       "publisher": "조선일보",
       "kind": "언론 보도 모음",
-      "title": "日도 놀란 KBO 홀드왕의 '격동의 반생'…10일 의식불명 뒤 첫마디 \"언제 야구할 수 있어\" - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORHdUXzVFQUJ6eklLN2lWVVptNFJld3VsV3FlQUFubm1WRWt3aG5CQU5sbUZKR0tpUklCYWpTUEl4aFFIRHBDN2t6eXplVnR4bDBNRmlJWFBJWHJBUmlMM1Zjc29iNHBVOG92al8wZmI4YXZZMmdYNnFnaVRqb0JUUzhKTQ?oc=5",
-      "date": "2026-12-28T15:11:00+00:00"
+      "title": "\"돈 문제 아니다! KBO 수준이 더 높아서…CPBL 환상적인 거품\" 페어차일드 한화행에 대만 언론 '한탄' - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSlN4bUlPaTRxdTl0a3VBTnJKbXVPRE5rcU5kbXhPVkpOc2JwdFBISVJPdFkzVG01ZGFkQWktaTJKUWZhbVYwdWdLQWJmdm0zSV9rWU5zNWZPaXBxZ2xHMkZ2QzhBX25pVUtXR2xzdVhhMU9uaHNpaWZaT3F6ZHJTYVM4eDhxaFZ2TU5Z?oc=5",
+      "date": "2026-12-28T15:12:00+00:00"
     },
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
       "publisher": "조선일보",
       "kind": "언론 보도 모음",
-      "title": "\"돈 문제 아니다! KBO 수준이 더 높아서…CPBL 환상적인 거품\" 페어차일드 한화행에 대만 언론 '한탄' - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSlN4bUlPaTRxdTl0a3VBTnJKbXVPRE5rcU5kbXhPVkpOc2JwdFBISVJPdFkzVG01ZGFkQWktaTJKUWZhbVYwdWdLQWJmdm0zSV9rWU5zNWZPaXBxZ2xHMkZ2QzhBX25pVUtXR2xzdVhhMU9uaHNpaWZaT3F6ZHJTYVM4eDhxaFZ2TU5Z?oc=5",
-      "date": "2026-12-28T15:10:00+00:00"
+      "title": "日도 놀란 KBO 홀드왕의 '격동의 반생'…10일 의식불명 뒤 첫마디 \"언제 야구할 수 있어\" - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORHdUXzVFQUJ6eklLN2lWVVptNFJld3VsV3FlQUFubm1WRWt3aG5CQU5sbUZKR0tpUklCYWpTUEl4aFFIRHBDN2t6eXplVnR4bDBNRmlJWFBJWHJBUmlMM1Zjc29iNHBVOG92al8wZmI4YXZZMmdYNnFnaVRqb0JUUzhKTQ?oc=5",
+      "date": "2026-12-28T15:11:00+00:00"
     },
     {
       "league": "MLB",
@@ -499,6 +490,15 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "에이블뉴스",
+      "kind": "언론 보도 모음",
+      "title": "KBO, 시각장애인 야구팬 위한 '중계 음성 지원' 대전까지 확대‥총 4개 구장 - 에이블뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBBWjh3ZXBZd1cxWjhwcHBGV3NxbDhPTncxZEtxWTYxSzRRT2tMTXd5YlJjeThTSEZwZzhfY2pJMWJIRXNLbjQ5Z0h4RXJFcGZrWHBrV0Nka0YxS3NsdjhYV184V0tOT29UOGNhYUpR0gFyQVVfeXFMTmNhWFJRWXVzWEpCQlo2ZGhNQ05WLWJWT0NQV3dxT3FDRnlhYjRWR3dmVUlJbVNtY0NaQkxCd1Q3Z3NRR0tCQk93cV9rTk51UUtBR1ZFN1RQdFpxWnRmcjNacnVEaEhaVXFGNmtiTHlkMnV3?oc=5",
+      "date": "2026-12-24T08:44:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "세계일보",
       "kind": "언론 보도 모음",
       "title": "KBO, 제주 야구 인프라 확충 나선다… 데이터 기반 선수 육성 추진 - 세계일보",
@@ -544,6 +544,15 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "뉴시안",
+      "kind": "언론 보도 모음",
+      "title": "최원준부터 김도영까지…1년 만에 야구 인생 바꾼 KBO 스타들 - 뉴시안",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpQmY1YnY5cmh2RndOSG9fbW1PMUc3a29tUkt6bWduVG9EZk1SM3ZJeTdQY3FJVEZkV2I0OUJSUWRYV0Q3M0xpVlNKMGd5Mm5icC12eHV3M2ZWOFVNd2QxSWNHLVd0OEo5UU1MSA?oc=5",
+      "date": "2026-12-23T23:43:44+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "연합뉴스TV",
       "kind": "언론 보도 모음",
       "title": "NC, 김주원과 10년 310억 비FA 다년 계약…KBO 역대 최대 - 연합뉴스TV",
@@ -558,15 +567,6 @@
       "title": "NC 김주원, 10년 총액 310억원 계약…KBO 역대 최대 규모 - 전남일보|진일보",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA2enVzcEg5d2ZzdGdVeHdLWFNsOXlrVG5EV3psNWNMc1FEdWZXN2Ixa05DOVo2UkpWRmE2M3Nad3J4bEU1czJhdW1rVGszWkI0Q0t5NjlFM1QyWTVKTU5aS3YtVk81ZjRZdTNZOVIxSQ?oc=5",
       "date": "2026-12-23T07:03:55+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "머니투데이",
-      "kind": "언론 보도 모음",
-      "title": "'평일엔 회사원, 주말엔 야구 심판' 제주서 서울까지 5주를 오갔다! KBO 심판학교서 무엇을 얻었나 [인터뷰] - 머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNOFJXc0UycWY4cFdEaUpmanIwRGZxWGkwUF9ZRmNnNTRWY24wczZleFRPWEpmUkhWSTA2Y3VhTHV4ckxBRXhvTWhWSS0zRkVwVkk4WTd3anVwZGhKamVoaG1VQWM2eENxX0HSAW9BVV95cUxNR1BTWm5wTzJhZnpFaVN4N0FKQmxfTlE0ZjN4UFZHWmM5aWEwZ252YV9VN3JVYUdFWmVRQTA5UkxrLUtyMHlWNV9GMGNJeDBRWEFrWVBIdUNhTVhyck11R3NCTVBXY0NJZ1FkbzBrRWM?oc=5",
-      "date": "2026-12-22T22:21:00+00:00"
     },
     {
       "league": "KBO",
