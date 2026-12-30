@@ -1,6 +1,51 @@
 {
-  "updated": "2026-12-30T03:07:21.162963+00:00",
+  "updated": "2026-12-30T05:14:47.379477+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "More than 60 years later, Vin's Koufax call is still perfect",
+      "url": "https://www.mlb.com/news/vin-scully-call-of-sandy-koufax-perfect-game-60-years-later",
+      "date": "2026-12-30T05:01:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "250 for 250: Top 10 perfectos and no-nos",
+      "url": "https://www.mlb.com/news/top-perfect-games-and-no-hitters-in-mlb-history",
+      "date": "2026-12-30T05:01:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "The best baseball players born on Dec. 30",
+      "url": "https://www.mlb.com/news/baseball-birthdays-for-december-30",
+      "date": "2026-12-30T05:01:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Hall of Famer or not, Mark Buehrle was extraordinary",
+      "url": "https://www.mlb.com/news/mark-buehrle-durability-hall-of-fame-ballot",
+      "date": "2026-12-30T05:00:22+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "How to wake up your team during a losing streak? Try sleeping in the dugout",
+      "url": "https://www.mlb.com/news/vermont-expos-general-manager-slept-in-dugout-during-losing-streak",
+      "date": "2026-12-30T05:00:00+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -116,15 +161,6 @@
       "kind": "공식 매체",
       "title": "250 for 250: Top 10 batting stances",
       "url": "https://www.mlb.com/news/top-batting-stances-in-baseball-history",
-      "date": "2026-12-29T05:00:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "The best baseball players born on Dec. 29",
-      "url": "https://www.mlb.com/news/baseball-birthdays-for-december-29",
       "date": "2026-12-29T05:00:00+00:00"
     },
     {
@@ -429,45 +465,9 @@
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
-      "title": "Let the inspirational Jim Abbott explain 'what my little hand has taught me'",
-      "url": "https://www.mlb.com/news/jim-abbott-looks-back-at-inspirational-career",
-      "date": "2026-12-26T05:00:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "The 'Curse of the Bambino,' explained",
-      "url": "https://www.mlb.com/news/curse-of-the-bambino",
-      "date": "2026-12-26T05:00:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
       "title": "250 for 250: Top 10 bloopers",
       "url": "https://www.mlb.com/news/best-bloopers-in-baseball-history",
       "date": "2026-12-26T04:22:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Baseball wives share keys to business success at MLBPAA summit",
-      "url": "https://www.mlb.com/news/mlbpaa-annual-summit-panel-working-baseball-wives",
-      "date": "2026-12-26T00:05:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Best gift each team has ever received",
-      "url": "https://www.mlb.com/news/best-gift-for-every-mlb-team",
-      "date": "2026-12-25T15:00:00+00:00"
     },
     {
       "league": "KBO",
