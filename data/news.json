@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-30T05:14:47.379477+00:00",
+  "updated": "2026-12-30T07:30:33.091817+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "20 exciting prospects set for professional debuts in 2027",
+      "url": "https://www.mlb.com/news/top-prospects-set-for-minor-league-debuts-in-2027",
+      "date": "2026-12-30T05:12:00+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB.com",
@@ -81,15 +90,6 @@
       "title": "Cubs Sign Reiss Knehr To Minors Deal",
       "url": "https://www.mlbtraderumors.com/2026/12/cubs-sign-reiss-knehr-to-minors-deal.html",
       "date": "2026-12-29T20:32:42+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "20 exciting prospects set for professional debuts in 2027",
-      "url": "https://www.mlb.com/news/top-prospects-set-for-minor-league-debuts-in-2027",
-      "date": "2026-12-29T20:00:08+00:00"
     },
     {
       "league": "KBO",
@@ -326,6 +326,15 @@
       "date": "2026-12-28T07:23:22+00:00"
     },
     {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "스포츠조선",
+      "kind": "언론 보도 모음",
+      "title": "\"10일간 의식불명→더이상 야구는 무리\" 선수생명 끝난줄 알았는데…KBO에서 부활 '드라마'같은 서사 日열도 '들썩' - 스포츠조선",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XSW92TXBacFlKa1pQNlV2NUM0bjFMZXhkSXNVcVNNMmpPMVZhMnZGTFpPSm4zaU10R3U1Q0lXR2djMTVDU1JIaVpVMzEyUmxRNmxTeXhacXJsOXhLanNQQ0psTnJkNlRLdzJtSXR5UC1tTlJ2cVl5QXhsMENOQQ?oc=5",
+      "date": "2026-12-28T06:46:16+00:00"
+    },
+    {
       "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
@@ -360,6 +369,15 @@
       "title": "Here’s what makes Jimmy Rollins a Hall of Famer",
       "url": "https://www.mlb.com/news/jimmy-rollins-hall-of-fame-case",
       "date": "2026-12-28T03:25:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "경북매일",
+      "kind": "언론 보도 모음",
+      "title": "[AI 그래픽 뉴스] 2027 KBO 삼성라이온즈 FA 승인 선수 및 계약 현황 - 경북매일",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HWWJjMEdMTDU0MjRrcmhaU0pzM3VtM2ZNRWdCd0R2eDdiVl9Cam1ZMmhuQUNqUWlCcjhKbGgwRVNGbTBMeDFfbS1CTlllWmJEeW9aZl9VUWs4UQ?oc=5",
+      "date": "2026-12-28T01:50:00+00:00"
     },
     {
       "league": "KBO",
@@ -553,29 +571,11 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "뉴시안",
-      "kind": "언론 보도 모음",
-      "title": "최원준부터 김도영까지…1년 만에 야구 인생 바꾼 KBO 스타들 - 뉴시안",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpQmY1YnY5cmh2RndOSG9fbW1PMUc3a29tUkt6bWduVG9EZk1SM3ZJeTdQY3FJVEZkV2I0OUJSUWRYV0Q3M0xpVlNKMGd5Mm5icC12eHV3M2ZWOFVNd2QxSWNHLVd0OEo5UU1MSA?oc=5",
-      "date": "2026-12-23T23:43:44+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "연합뉴스TV",
       "kind": "언론 보도 모음",
       "title": "NC, 김주원과 10년 310억 비FA 다년 계약…KBO 역대 최대 - 연합뉴스TV",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SUGxIR1owNEJybWplNWlLbmc1SmtnNHMzYkhMdVhYYlNpak1TYWF6SUcxTlJ2Q29PWXdvWTRWNmxHekk0REZTWHZHNEVEVGJCYTF5UHJjS1RCUW5aazRWT0tzS3ZCMVU?oc=5",
       "date": "2026-12-23T09:31:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "전남일보|진일보",
-      "kind": "언론 보도 모음",
-      "title": "NC 김주원, 10년 총액 310억원 계약…KBO 역대 최대 규모 - 전남일보|진일보",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA2enVzcEg5d2ZzdGdVeHdLWFNsOXlrVG5EV3psNWNMc1FEdWZXN2Ixa05DOVo2UkpWRmE2M3Nad3J4bEU1czJhdW1rVGszWkI0Q0t5NjlFM1QyWTVKTU5aS3YtVk81ZjRZdTNZOVIxSQ?oc=5",
-      "date": "2026-12-23T07:03:55+00:00"
     },
     {
       "league": "MLB",
