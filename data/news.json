@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T01:25:37.709458+00:00",
+  "updated": "2026-12-30T03:07:21.162963+00:00",
   "items": [
     {
       "league": "MLB",
@@ -290,15 +290,6 @@
       "date": "2026-12-28T07:23:22+00:00"
     },
     {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "스포츠조선",
-      "kind": "언론 보도 모음",
-      "title": "\"10일간 의식불명→더이상 야구는 무리\" 선수생명 끝난줄 알았는데…KBO에서 부활 '드라마'같은 서사 日열도 '들썩' - 스포츠조선",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XSW92TXBacFlKa1pQNlV2NUM0bjFMZXhkSXNVcVNNMmpPMVZhMnZGTFpPSm4zaU10R3U1Q0lXR2djMTVDU1JIaVpVMzEyUmxRNmxTeXhacXJsOXhLanNQQ0psTnJkNlRLdzJtSXR5UC1tTlJ2cVl5QXhsMENOQQ?oc=5",
-      "date": "2026-12-28T06:46:16+00:00"
-    },
-    {
       "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
@@ -481,20 +472,20 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "스포츠월드",
-      "kind": "언론 보도 모음",
-      "title": "데이터로 키우는 한국 야구… KBO, 트레이닝 센터 시스템 구축 입찰 진행 - 스포츠월드",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwaThzbEJjUTlzQXdVNW9OTlVQb1J6R1Fja1FNRk1uR2FaSlFNSVpXbC16Rml4WlRoOE1LVUszbVFHZUxnTXJlWjhtV29pNXdHWnBSTjlwaGVfS09MV0taSFFB?oc=5",
-      "date": "2026-12-25T06:14:41+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "뉴스핌",
       "kind": "언론 보도 모음",
       "title": "[프로야구] 대만 현지 매체 \"페어차일드 KBO 진출, 테임스 같은 'MLB 역수출' 노린 것\" - 뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE50VmtBZVZiblRsMHFhRXFUN3hrVzdsVTRTWll6T21renV1WFNBZHNQV1BiMWxMOGxyS3h2QWZQM21SSi1DMzBHLW53VXY4eldtaklSZHl6S2JFbWZy?oc=5",
       "date": "2026-12-25T06:11:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "https://www.standingout.kr/",
+      "kind": "언론 보도 모음",
+      "title": "[기획] 똑같이 시속 145㎞를 던진 두 투수, 왜 훈련은 달라야 할까 - https://www.standingout.kr/",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1yMzhkdVV2dDBXNWtLTjM1bGdPSTYzN1YxLUI0cE5JaVp5U012OFlFbXR2LUdJYVFzay1YQlpiT05rREJWdWRzY0M1V1dUZFZ2OWl6bml6SlNrV0I4Z2hXaUJGazZNZlM5VW1Z?oc=5",
+      "date": "2026-12-25T04:09:29+00:00"
     },
     {
       "league": "KBO",
@@ -549,6 +540,15 @@
       "title": "1300만 관중 시대, 좋은 심판은 저절로 나오지 않는다... 한국야구의 또 다른 미래 키우는 KBO 심판학교 - 머니투데이",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DQUdkNmJ2azBqMDB5OC1wUTkxcF9KUXpHWGtoM1dhSWRtOWRHZE1iOFhRZXdELXdxV0NBai1qbE42UkZoOVc0dGYzbWlGemdObTBhQ3pkVXRVelNMUWp6QUEzdVJrX2d5V3fSAW9BVV95cUxOdGpxbktKQnFmelBoRHJMTjFHc3lmUUtBRk10ZUpNenZnZ2lVREdaTndEWkVwQi1zVWFxNTZuNjVMOWd5SGdLdnlFelgtQ3UtX2FzaEhadE4zSTdGaTlmbWgzZVgzYWFLZTVZR1lHaTA?oc=5",
       "date": "2026-12-24T02:01:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "Chosunbiz",
+      "kind": "언론 보도 모음",
+      "title": "제주도에 전지훈련장 들어서나? KBO 허구연 총재, 위성곤 도지사와 인프라 확충 논의 - Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdzc5QlZ0dFk3MGdXdnl3TjNoRzlIQXlmZTUxQ1RlMkRjRDVNX0RTeUduaE9KdlBma08tRGw3OE1YQk9IU25IT2RxMUlQTVRjNXhjWWRMbHl4dXJyaVFyVlpNb2dqdk11b0F0VHAwVVhKWC0tY05XTmJ5dGJ2TFJNc2ZPVdIBlwFBVV95cUxNYVJJa3dVcnZTUkgyUDB3cDlrUmJadWNnZlR2SzRMV1c4SWE4V1ZWLTlqYWd0REpCTUVxNGZuWnI0am94NGtjN1pyX2lScDRxTzJOZFNwdzB0RU5Wbm5XX0RacUtsemM1dnlEYWhVTGdJcnhxY1BJaEhXY1J0UjUxdWg5OFA1UXM1eFZPU0t3NW5oeVROZVM4?oc=5",
+      "date": "2026-12-24T01:38:00+00:00"
     },
     {
       "league": "KBO",
