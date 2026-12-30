@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-30T15:06:07.793226+00:00",
+  "updated": "2026-12-30T17:02:00.068213+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "The Opener: Lefty Relievers, Garcia, Burnes",
+      "url": "https://www.mlbtraderumors.com/2026/12/the-opener-lefty-relievers-garcia-burnes.html",
+      "date": "2026-12-30T15:39:27+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB.com",
@@ -299,15 +308,6 @@
       "date": "2026-12-28T15:23:00+00:00"
     },
     {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "The Opener: Weak Positions, Garcia Jr., Eovaldi",
-      "url": "https://www.mlbtraderumors.com/2026/12/the-opener-weak-positions-garcia-jr-eovaldi.html",
-      "date": "2026-12-28T14:40:04+00:00"
-    },
-    {
       "league": "KBO",
       "source": "Google 뉴스 검색",
       "publisher": "조세일보",
@@ -587,5 +587,10 @@
       "date": "2026-12-02T05:30:00+00:00"
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "source": "Google 뉴스 검색",
+      "message": "HTTP Error 429: Too Many Requests"
+    }
+  ]
 }
