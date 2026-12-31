@@ -1,6 +1,69 @@
 {
-  "updated": "2026-12-31T01:07:06.372809+00:00",
+  "updated": "2026-12-31T09:33:57.067144+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Remembering those the baseball world lost in 2026",
+      "url": "https://www.mlb.com/news/notable-2026-baseball-deaths",
+      "date": "2026-12-31T04:59:30+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "조선일보",
+      "kind": "언론 보도 모음",
+      "title": "\"훈련 도중 담배 피우러 가는 선수들도 있다\" KIA 떠난 투수 충격 고백? 반전 있었다 - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbkdBcEVsWkNZbElGelhLRTFpZG9sREZWOUxoMnNiWTNmR2txRHlDbmVDakJfWVZhd1psRGo5UGVpVVVkTFRRZUJPa01kdGlrSW1oVzVOQjJWd3FkUDFjSzlOV0hDNk5wSjFGcGVQcHV5Vm9LZFdpMDc4ODRaN3ZzYzlzOA?oc=5",
+      "date": "2026-12-31T04:08:05+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Read my lips: Is this when pitchers began covering their mouths with their gloves?",
+      "url": "https://www.mlb.com/news/origin-of-pitchers-covering-mouths-with-glove",
+      "date": "2026-12-31T03:46:45+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Extension Candidate: Eury Perez",
+      "url": "https://www.mlbtraderumors.com/2026/12/extension-candidate-eury-perez.html",
+      "date": "2026-12-31T03:12:28+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "연합뉴스",
+      "kind": "언론 보도 모음",
+      "title": "프로야구 본격 '돔구장 시대'…10개 구단 중 절반이 돔으로 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jNkdFQ05ScGxSYWhsWTBoY2tzTjhEQl9qRDFlZ3lCRlRyOTRqS21RcG02TTBvMGt4UDBPREhwZjlVd2JnQ0tzb0hacTJXc21tSFVPOGJVb1ExTFnSAWBBVV95cUxPenRxZGV5T1dHTFVCNEs0cDQtX0ZwU2NUOUU1cWJBWkFiOTZ2VHhBeFVBcGZSMEZzY2lXWVg3LWxlQnc0WFBtOTNYeUVnbjIwejMwVVMwdElIUjU2Y0dUSWc?oc=5",
+      "date": "2026-12-31T02:49:22+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Yankees Open To Trade Offers For Heliot Ramos",
+      "url": "https://www.mlbtraderumors.com/2026/12/yankees-open-to-trade-offers-for-heliot-ramos.html",
+      "date": "2026-12-31T01:21:31+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "The making of Tim Lincecum, the whirling dervish out of Washington",
+      "url": "https://www.mlb.com/news/tim-lincecum-got-his-pitching-start-at-washington",
+      "date": "2026-12-31T00:05:00+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -9,6 +72,33 @@
       "title": "Phillies Re-Sign Casey Lawrence To Minor League Deal",
       "url": "https://www.mlbtraderumors.com/2026/12/phillies-re-sign-casey-lawrence-to-minor-league-deal.html",
       "date": "2026-12-31T00:01:38+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "For CC, Pettitte is already a Hall of Famer",
+      "url": "https://www.mlb.com/news/andy-pettitte-hall-of-fame-case",
+      "date": "2026-12-31T00:01:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "250 for 250: Top 10 in-stadium traditions",
+      "url": "https://www.mlb.com/news/top-in-stadium-traditions-in-baseball-history",
+      "date": "2026-12-30T23:59:00+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "25 of the best baseball movies ever",
+      "url": "https://www.mlb.com/news/best-baseball-movies-of-all-time-c301609142",
+      "date": "2026-12-30T23:58:00+00:00"
     },
     {
       "league": "MLB",
@@ -74,6 +164,15 @@
       "date": "2026-12-30T16:14:00+00:00"
     },
     {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "스포츠조선",
+      "kind": "언론 보도 모음",
+      "title": "김도영·힐리어드·최원준도 아니었다…美매체가 줄 세운 KBO타자 1위는→4년차에 OPS 1.062 리그 1위 - 스포츠조선",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GZ1JzQ1dWcUFXZXFxY2Y0UG5JTkZMVTdLWDAyV3Rldll6VVZkNHZYdGRna2JHYXk1MzRuakJiS1owNWVhS3FjZU5lQmJPTGlGRG02blJETkhrb2tsbGJhRkFJWUVhX21odm9CS2RjTmctY2J0ZW9iRldhd29zUQ?oc=5",
+      "date": "2026-12-30T15:57:16+00:00"
+    },
+    {
       "league": "MLB",
       "source": "MLB Trade Rumors",
       "publisher": "MLB Trade Rumors",
@@ -81,6 +180,15 @@
       "title": "The Opener: Lefty Relievers, Garcia, Burnes",
       "url": "https://www.mlbtraderumors.com/2026/12/the-opener-lefty-relievers-garcia-burnes.html",
       "date": "2026-12-30T15:39:27+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "뉴스투데이",
+      "kind": "언론 보도 모음",
+      "title": "[야구 인사이드] 모(母)기업에 달린 2027 프로야구 투자 - 뉴스투데이",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zZ201N3NXX216ODBSMGU4ZmRhdUJfb2VtMW83dHE0bDBrQ2EzR1lmejhrWHRWem8xdDM1eEVGR25wSHFzVEpmTVI5VXFxUmxyc3FhOTZrdTNOV3ZmcXc?oc=5",
+      "date": "2026-12-30T06:12:00+00:00"
     },
     {
       "league": "KBO",
@@ -116,15 +224,6 @@
       "kind": "공식 매체",
       "title": "250 for 250: Top 10 perfectos and no-nos",
       "url": "https://www.mlb.com/news/top-perfect-games-and-no-hitters-in-mlb-history",
-      "date": "2026-12-30T05:01:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "The best baseball players born on Dec. 30",
-      "url": "https://www.mlb.com/news/baseball-birthdays-for-december-30",
       "date": "2026-12-30T05:01:00+00:00"
     },
     {
@@ -211,6 +310,15 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
+      "publisher": "블로터",
+      "kind": "언론 보도 모음",
+      "title": "[OTT 스포츠 전략] ②티빙, 프로야구 5년 더…팬덤 수익화 승부수 - 블로터",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBTUpUNjdWTGhvUUhNTEF3ZUJmTW1YWURyRmtUaUJScnJmNUE2SzJpNnRjRUYtb0tWTzR0QzhqX3hrdThtOGVjVzhjRkxGUEFocVdGXzZSMGxIVWZ1SUItVlJtUnVwZmlK0gFsQVVfeXFMTlpXNllnM19QMk1Rc2c0UnB3RWdDS3A2VU8wMFdJZDdJWk5USmF5LS1Ud3hKcFhJaWd2RnZnRWxrTlctWDNPVGtSSHhKNEVDLTdSX1RYUXY3T0ZKVGVvQ052TlJieE9yWnhORW9k?oc=5",
+      "date": "2026-12-29T07:16:58+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
       "publisher": "뉴스워커",
       "kind": "언론 보도 모음",
       "title": "야구 1200만 관중 시대, CJ ENM-KBO 2031년까지 동행...티빙 해킹 불안감 만회 여부는 - 뉴스워커",
@@ -254,15 +362,6 @@
       "date": "2026-12-29T05:00:00+00:00"
     },
     {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "What Might A Wilyer Abreu Extension Look Like?",
-      "url": "https://www.mlbtraderumors.com/2026/12/what-might-a-wilyer-abreu-extension-look-like.html",
-      "date": "2026-12-29T04:10:04+00:00"
-    },
-    {
       "league": "KBO",
       "source": "Google 뉴스 검색",
       "publisher": "Daum",
@@ -270,15 +369,6 @@
       "title": "[분석] 야구 한 경기에 영상 31개… 티빙이 KBO에 5년 더 공들이는 이유 | 스탠딩아웃 STANDING OUT - Daum",
       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9aMVhpQldPdlRHUU9YSVZ4R3lTUlg2dVAtT1hrcHpURGFNb3NjQjctTWZXVkJiQktIb01TZEhBRU85b1NxSGc?oc=5",
       "date": "2026-12-29T03:35:22+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "This Day In Transactions History: Diamondbacks Acquire Luis Gonzalez",
-      "url": "https://www.mlbtraderumors.com/2026/12/this-day-in-transactions-history-diamondbacks-acquire-luis-gonzalez.html",
-      "date": "2026-12-29T02:20:02+00:00"
     },
     {
       "league": "KBO",
@@ -362,15 +452,6 @@
       "date": "2026-12-28T07:23:22+00:00"
     },
     {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "스포츠조선",
-      "kind": "언론 보도 모음",
-      "title": "\"10일간 의식불명→더이상 야구는 무리\" 선수생명 끝난줄 알았는데…KBO에서 부활 '드라마'같은 서사 日열도 '들썩' - 스포츠조선",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XSW92TXBacFlKa1pQNlV2NUM0bjFMZXhkSXNVcVNNMmpPMVZhMnZGTFpPSm4zaU10R3U1Q0lXR2djMTVDU1JIaVpVMzEyUmxRNmxTeXhacXJsOXhLanNQQ0psTnJkNlRLdzJtSXR5UC1tTlJ2cVl5QXhsMENOQQ?oc=5",
-      "date": "2026-12-28T06:46:16+00:00"
-    },
-    {
       "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
@@ -384,27 +465,18 @@
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
-      "title": "There will only ever be one Bill 'Spaceman' Lee",
-      "url": "https://www.mlb.com/news/bill-lee-s-long-strange-career",
-      "date": "2026-12-28T05:19:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Honus Wagner played on an integrated team in his first pro season",
-      "url": "https://www.mlb.com/news/honus-wagner-minor-leagues-integration",
-      "date": "2026-12-28T03:52:16+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
       "title": "Here’s what makes Jimmy Rollins a Hall of Famer",
       "url": "https://www.mlb.com/news/jimmy-rollins-hall-of-fame-case",
       "date": "2026-12-28T03:25:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "경북매일",
+      "kind": "언론 보도 모음",
+      "title": "[AI 그래픽 뉴스] 2027 KBO 삼성라이온즈 FA 승인 선수 및 계약 현황 - 경북매일",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HWWJjMEdMTDU0MjRrcmhaU0pzM3VtM2ZNRWdCd0R2eDdiVl9Cam1ZMmhuQUNqUWlCcjhKbGgwRVNGbTBMeDFfbS1CTlllWmJEeW9aZl9VUWs4UQ?oc=5",
+      "date": "2026-12-28T01:50:00+00:00"
     },
     {
       "league": "KBO",
@@ -429,7 +501,7 @@
       "source": "Google 뉴스 검색",
       "publisher": "Daum",
       "kind": "언론 보도 모음",
-      "title": "[야구 데이터] 한화가 홈런 55개 더 쳤는데…KT는 어떻게 33승 더 거뒀나 | 스탠딩아웃 STANDING OUT - Daum",
+      "title": "[야구 데이터] 한화가 홈런 55개 더 쳤는데…KT는 어떻게 33승 더 거뒀나 - Daum",
       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9yWDdjRXRicktsUkJxU0F5YjMzMVNLejNWdXBmQ3pvbG9yb1pMU1dCWTJjcVluZl94TDNLeWJjQ3RKRFQ3Snc?oc=5",
       "date": "2026-12-27T06:44:08+00:00"
     },
@@ -452,33 +524,6 @@
       "date": "2026-12-27T05:00:00+00:00"
     },
     {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "The New Mexico gas station owner who once was home run king",
-      "url": "https://www.mlb.com/news/joe-bauman-minor-league-home-run-king-who-hit-72-in-a-season",
-      "date": "2026-12-27T05:00:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "The little-known legend of Spottswood Poles",
-      "url": "https://www.mlb.com/news/the-story-of-spottswood-poles",
-      "date": "2026-12-27T05:00:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "Hamels' 10 most memorable moments",
-      "url": "https://www.mlb.com/news/cole-hamels-top-career-moments",
-      "date": "2026-12-27T05:00:00+00:00"
-    },
-    {
       "league": "KBO",
       "source": "Google 뉴스 검색",
       "publisher": "중앙일보",
@@ -495,15 +540,6 @@
       "title": "[프로야구] KBO, 선수 육성용 데이터 시스템 구축할 사업자 입찰 실시 - 뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XcEhBWW1XaE5EVjNxb0lmb3hOaXZXVFUza0h0a1RSYkR6akZLMHJHaTk1UEVMZWloZ2JXYi1nTE1kNjdPUmJYV0sxT3F1QkNaMWlDMEdOSHBjV20x?oc=5",
       "date": "2026-12-26T05:36:00+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "One cool stat for every player on HOF ballot",
-      "url": "https://www.mlb.com/news/hall-of-fame-nominees-fun-facts-and-statistics",
-      "date": "2026-12-26T05:00:00+00:00"
     },
     {
       "league": "KBO",
@@ -533,49 +569,13 @@
       "date": "2026-12-25T04:02:00+00:00"
     },
     {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "㈜한국탑뉴스",
-      "kind": "언론 보도 모음",
-      "title": "KBO 허구연 총재, 위성곤 제주도지사와 제주 야구 발전 방안 논의 - ㈜한국탑뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1YZFhud0c4aDVybW01UTRQVjRDakRZZlc2eHhPY3BkZUtTdGVLMzNrZldtNG1mdEVBdW56Ym5rY3dzX3k2Y2luanozbTRXZ0pRdUNKM3llZWtKN2U3RUpNcFp3?oc=5",
-      "date": "2026-12-24T04:10:10+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "불탑뉴스",
-      "kind": "언론 보도 모음",
-      "title": "KBO 허구연 총재, 위성곤 제주도지사와 제주 야구 발전 방안 논의 - 불탑뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBteEJ2eV8tb0N5U0J0bFVrYUtEa1U0ckN0Z1RTQ2s4SVAxM2hIdVpSdFlBazhnd2R2aGZKSHNmdkdMd19GdjJxU3lXRWJDMnZxMWxFU2hiT2JUVW1la3c?oc=5",
-      "date": "2026-12-24T04:10:06+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "한국벤처연합뉴스",
-      "kind": "언론 보도 모음",
-      "title": "KBO 허구연 총재, 위성곤 제주도지사와 제주 야구 발전 방안 논의 - 한국벤처연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lUzIxZFhZVUkyUUpPQXRLWmktSVFneVFESzBpNWF5RFhHSjlBb0dwZ3dNbDZLcTF6eC15SkNxQ1FMazN4ejBVdTN2VUFHeU1tN0hDQ0MtSmdVZw?oc=5",
-      "date": "2026-12-24T04:10:06+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "한스경제",
-      "kind": "언론 보도 모음",
-      "title": "허구연 KBO 총재, 위성곤 도지사 만나 제주 야구 인프라 논의 - 한스경제",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE42Q19wNG9hWjAyS0lITnJPZlplczNieTZhZWFvZG4yV3IxSUxTZ0dZSU9QZTFjdFN5bEs1QTJYaFVKYzFqSnlKWDE4dHBKUjA0SnlfT29GNDFOVWtrWXZ0a21VYU96Ylc1NHNJ0gFvQVVfeXFMTWNjYTFSb1dLM2t1TTdYUEtnOWJOR3h3dmhoVnpLcnFOaUlZckpzQVl0YmdkdEt1ZlJMQm85S1loNV9DU1JodlNEeGdlOHdiblNNMy1TLW42aEtXelJDYnFhaFlTTFJUZnBnNnVVUXRJ?oc=5",
-      "date": "2026-12-24T02:39:05+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "머니투데이",
-      "kind": "언론 보도 모음",
-      "title": "1300만 관중 시대, 좋은 심판은 저절로 나오지 않는다... 한국야구의 또 다른 미래 키우는 KBO 심판학교 - 머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DQUdkNmJ2azBqMDB5OC1wUTkxcF9KUXpHWGtoM1dhSWRtOWRHZE1iOFhRZXdELXdxV0NBai1qbE42UkZoOVc0dGYzbWlGemdObTBhQ3pkVXRVelNMUWp6QUEzdVJrX2d5V3fSAW9BVV95cUxOdGpxbktKQnFmelBoRHJMTjFHc3lmUUtBRk10ZUpNenZnZ2lVREdaTndEWkVwQi1zVWFxNTZuNjVMOWd5SGdLdnlFelgtQ3UtX2FzaEhadE4zSTdGaTlmbWgzZVgzYWFLZTVZR1lHaTA?oc=5",
-      "date": "2026-12-24T02:01:00+00:00"
+      "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Australian Baseball League now available on MLB.TV",
+      "url": "https://www.mlb.com/news/australian-baseball-league-on-mlb-tv-for-2026-27-season",
+      "date": "2026-12-20T01:53:00+00:00"
     },
     {
       "league": "MLB",
