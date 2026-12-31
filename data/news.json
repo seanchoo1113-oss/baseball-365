@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-31T09:33:57.067144+00:00",
+  "updated": "2026-12-31T17:56:58.921729+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Marlins Notes: Robert, Front Office",
+      "url": "https://www.mlbtraderumors.com/2026/12/marlins-notes-robert-front-office.html",
+      "date": "2026-12-31T17:06:47+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "The Opener: Itoh, Perez, Ramos",
+      "url": "https://www.mlbtraderumors.com/2026/12/the-opener-itoh-perez-ramos.html",
+      "date": "2026-12-31T15:08:04+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "부산일보",
+      "kind": "언론 보도 모음",
+      "title": "[밀물썰물] 샐러리캡 하한선 - 부산일보",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBwWDZZanBWZVNINDVFRjNROWZ2Y3djTnY2WUlHUmliNjRvdlREM2lOUGxpTlNHQmRvR2dxZ3E1TVMzZ2VrRG9lZDVwWXpRZnRQaDlnVkNCUnY2VDlPQ1EtclYzQms0OXhYRldhZXk1dXRuTWVy?oc=5",
+      "date": "2026-12-31T08:35:40+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB.com",
@@ -9,15 +36,6 @@
       "title": "Remembering those the baseball world lost in 2026",
       "url": "https://www.mlb.com/news/notable-2026-baseball-deaths",
       "date": "2026-12-31T04:59:30+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "조선일보",
-      "kind": "언론 보도 모음",
-      "title": "\"훈련 도중 담배 피우러 가는 선수들도 있다\" KIA 떠난 투수 충격 고백? 반전 있었다 - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbkdBcEVsWkNZbElGelhLRTFpZG9sREZWOUxoMnNiWTNmR2txRHlDbmVDakJfWVZhd1psRGo5UGVpVVVkTFRRZUJPa01kdGlrSW1oVzVOQjJWd3FkUDFjSzlOV0hDNk5wSjFGcGVQcHV5Vm9LZFdpMDc4ODRaN3ZzYzlzOA?oc=5",
-      "date": "2026-12-31T04:08:05+00:00"
     },
     {
       "league": "MLB",
@@ -30,21 +48,21 @@
     },
     {
       "league": "MLB",
+      "source": "MLB.com",
+      "publisher": "MLB.com",
+      "kind": "공식 매체",
+      "title": "Why Andy Pettitte deserves to be a Hall of Famer",
+      "url": "https://www.mlb.com/news/andy-pettitte-baseball-hall-of-fame-case",
+      "date": "2026-12-31T03:16:00+00:00"
+    },
+    {
+      "league": "MLB",
       "source": "MLB Trade Rumors",
       "publisher": "MLB Trade Rumors",
       "kind": "이적시장 보도",
       "title": "Extension Candidate: Eury Perez",
       "url": "https://www.mlbtraderumors.com/2026/12/extension-candidate-eury-perez.html",
       "date": "2026-12-31T03:12:28+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "연합뉴스",
-      "kind": "언론 보도 모음",
-      "title": "프로야구 본격 '돔구장 시대'…10개 구단 중 절반이 돔으로 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jNkdFQ05ScGxSYWhsWTBoY2tzTjhEQl9qRDFlZ3lCRlRyOTRqS21RcG02TTBvMGt4UDBPREhwZjlVd2JnQ0tzb0hacTJXc21tSFVPOGJVb1ExTFnSAWBBVV95cUxPenRxZGV5T1dHTFVCNEs0cDQtX0ZwU2NUOUU1cWJBWkFiOTZ2VHhBeFVBcGZSMEZzY2lXWVg3LWxlQnc0WFBtOTNYeUVnbjIwejMwVVMwdElIUjU2Y0dUSWc?oc=5",
-      "date": "2026-12-31T02:49:22+00:00"
     },
     {
       "league": "MLB",
@@ -72,15 +90,6 @@
       "title": "Phillies Re-Sign Casey Lawrence To Minor League Deal",
       "url": "https://www.mlbtraderumors.com/2026/12/phillies-re-sign-casey-lawrence-to-minor-league-deal.html",
       "date": "2026-12-31T00:01:38+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB.com",
-      "publisher": "MLB.com",
-      "kind": "공식 매체",
-      "title": "For CC, Pettitte is already a Hall of Famer",
-      "url": "https://www.mlb.com/news/andy-pettitte-hall-of-fame-case",
-      "date": "2026-12-31T00:01:00+00:00"
     },
     {
       "league": "MLB",
@@ -137,6 +146,15 @@
       "date": "2026-12-30T20:23:29+00:00"
     },
     {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "머니투데이",
+      "kind": "언론 보도 모음",
+      "title": "'구자욱 308억-원태인 195억' 위험한 KBO 거품, 日보다 더 줬다?... 진짜 원인은 '이것'이었다 [이종성의 스포츠 문화&산업] - 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jd2xlSjhuLUZ3SkZxblVRVEVZOUtVcTVfN0d0UlZaekVHUXNZQTMwblhKRFFRTnpWdjQwcUJWZUV0cmYxSHBkVUxfWEVCanZISVEwTjZOYVA2U0tjTm5fcTA1TFpkeFJCOFHSAW9BVV95cUxOUUNqSkZ6TjJhbEQ3QnFtbTBzX2dUeDNhQ094YWR5aXhldHBzMmRzVFNlWm9VSWh0NUdzR3V0TExWdm14bDVIa1dLS2ZZSk9FVW9RSHVBSnk3T2w4bE5rMG1oRHpUVUw0SUJ6cUxGblE?oc=5",
+      "date": "2026-12-30T19:49:00+00:00"
+    },
+    {
       "league": "MLB",
       "source": "MLB Trade Rumors",
       "publisher": "MLB Trade Rumors",
@@ -164,15 +182,6 @@
       "date": "2026-12-30T16:14:00+00:00"
     },
     {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "스포츠조선",
-      "kind": "언론 보도 모음",
-      "title": "김도영·힐리어드·최원준도 아니었다…美매체가 줄 세운 KBO타자 1위는→4년차에 OPS 1.062 리그 1위 - 스포츠조선",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GZ1JzQ1dWcUFXZXFxY2Y0UG5JTkZMVTdLWDAyV3Rldll6VVZkNHZYdGRna2JHYXk1MzRuakJiS1owNWVhS3FjZU5lQmJPTGlGRG02blJETkhrb2tsbGJhRkFJWUVhX21odm9CS2RjTmctY2J0ZW9iRldhd29zUQ?oc=5",
-      "date": "2026-12-30T15:57:16+00:00"
-    },
-    {
       "league": "MLB",
       "source": "MLB Trade Rumors",
       "publisher": "MLB Trade Rumors",
@@ -189,15 +198,6 @@
       "title": "[야구 인사이드] 모(母)기업에 달린 2027 프로야구 투자 - 뉴스투데이",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zZ201N3NXX216ODBSMGU4ZmRhdUJfb2VtMW83dHE0bDBrQ2EzR1lmejhrWHRWem8xdDM1eEVGR25wSHFzVEpmTVI5VXFxUmxyc3FhOTZrdTNOV3ZmcXc?oc=5",
       "date": "2026-12-30T06:12:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "https://www.asportstv.kr/",
-      "kind": "언론 보도 모음",
-      "title": "[A-포커스] 2군에 7만 관중… 울산 웨일즈가 발견한 KBO의 새로운 시장 - https://www.asportstv.kr/",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5abk9rbXJXWEIwNm5zbmpoTE1RQnpWUm84VVNpYnVreHZhay15NTVjUUhoVEZRQ1JvTnlYWFZvVEU5M3FrT1FGYlBDZ0dVTVp1MzFNOVpheF94Tm04Q0hnT3RzWDRDWDls?oc=5",
-      "date": "2026-12-30T05:15:00+00:00"
     },
     {
       "league": "MLB",
@@ -290,22 +290,13 @@
       "date": "2026-12-29T20:00:00+00:00"
     },
     {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Poll: Do You Use Instagram At Least Once A Week?",
-      "url": "https://www.mlbtraderumors.com/2026/12/do-you-use-instagram-at-least-once-a-week.html",
-      "date": "2026-12-29T18:47:46+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "The Opener: Red Sox Contest, Cortes, Davis",
-      "url": "https://www.mlbtraderumors.com/2026/12/the-opener-red-sox-contest-cortes-davis.html",
-      "date": "2026-12-29T17:06:50+00:00"
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "뉴스엔",
+      "kind": "언론 보도 모음",
+      "title": "KBO를 빛낸 야구선수 구자욱 [포토엔HD] - 뉴스엔",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBSdmhDNThiSjlEVFhfUGE4RWVZbVNZZXR5bFJmdWRMUW5oSGYtdWVSLU5OMGxtYi1kZWRVSjQ4MENIYzJUMTViVW5iN2FfWk05VEg1ZENsbXo0eFpHYkdEMGRDS3VfRWdqV3dUeEJFdjZXempiYmpUSlFndw?oc=5",
+      "date": "2026-12-29T11:18:47+00:00"
     },
     {
       "league": "KBO",
@@ -432,6 +423,15 @@
       "title": "日도 놀란 KBO 홀드왕의 '격동의 반생'…10일 의식불명 뒤 첫마디 \"언제 야구할 수 있어\" - Chosunbiz",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNd1l0aUlwb1FxUk9YSmN3cnFYc2FhTkt4MUhUdTFtVF9OeXhKMEhUMDZQV0RtUzVZcGRqYzhTS0R2cmlndXREdzQwdmoxMUZ2VU1kSFRRUlo0YUQxVGtWZ2ZOU3JXVWRGQkNZU2lGVWFEOG5pSzVVQkMyTW9JcXpLbWZ6RdIBlwFBVV95cUxOYmhFa3lOTU81NU1mRDYxcmZ1SWFoRnNlSjdqY3RYQ3FDNjh1V1hyVm92WWJKbWlvTTZqSjRhNlhpcFQ4NWRfeGV4SDVSWGJSZHpaNGxkVm1iWEZZcFFaMDZBSlhEcXo1UURPVzFGVGQwbmgzdEZNZlBhTmJoNGJhQkRMbFdxQ196bmJFSGVpZ1hJNms4LU0w?oc=5",
       "date": "2026-12-28T15:12:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "중앙일보",
+      "kind": "언론 보도 모음",
+      "title": "프로야구 외국인 선수, 낯익은 얼굴이 과반 - 중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VZm4wRDZtWk5tUGdGV0FqWl9QX0FySktZOVE4amM4VjFmTmUxRGJMS01UUjNWV0t6TjZBOXFqVjh6cVhXZTgzQkFFN0gySXFWa2twLUVR?oc=5",
+      "date": "2026-12-28T15:01:00+00:00"
     },
     {
       "league": "KBO",
