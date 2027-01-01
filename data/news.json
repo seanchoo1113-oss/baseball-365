@@ -1,6 +1,51 @@
 {
-  "updated": "2027-01-01T16:47:11.461481+00:00",
+  "updated": "2027-01-01T23:49:47.530865+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Orioles Hire Jeremy Accardo As Director Of Pitching Operations",
+      "url": "https://www.mlbtraderumors.com/2027/01/orioles-hire-jeremy-accardo-as-director-of-pitching-operations.html",
+      "date": "2027-01-01T22:33:54+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "연합뉴스",
+      "kind": "언론 보도 모음",
+      "title": "프로야구 역대급 FA의 그늘…해 넘긴 B등급 6인의 초조한 새해 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15ZXlDcjNqa1JCVTJWWlVTQ0l6VlRMdUlOQ3JHNzYzb2lUS2FYVF9MdHcybW5ReTE2dzVQbElhMks5WnhTQnpoWUxfNWlNM3FTUW9mS2xCZWR1SWM?oc=5",
+      "date": "2027-01-01T21:00:01+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Introducing MLBTR’s 2027 Mock Expansion Draft",
+      "url": "https://www.mlbtraderumors.com/2027/01/introducing-mlbtrs-2027-mock-expansion-draft.html",
+      "date": "2027-01-01T20:57:57+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "Poll: Do You Like The Use Of Walk-Up Music For MLB Hitters?",
+      "url": "https://www.mlbtraderumors.com/2027/01/poll-do-you-like-the-use-of-walk-up-music-for-mlb-hitters.html",
+      "date": "2027-01-01T19:31:58+00:00"
+    },
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "CPBL’s Uni-President Lions Sign Carl Edwards Jr.",
+      "url": "https://www.mlbtraderumors.com/2027/01/cpbls-uni-president-lions-sign-carl-edwards-jr.html",
+      "date": "2027-01-01T18:01:48+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB Trade Rumors",
@@ -60,8 +105,8 @@
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
-      "title": "A feud between two North Dakota cities spilled over into a baseball game that never ended",
-      "url": "https://www.mlb.com/news/north-dakota-25-inning-scoreless-tie",
+      "title": "5 reasons Utley belongs in the Hall of Fame",
+      "url": "https://www.mlb.com/news/chase-utley-hall-of-fame-case",
       "date": "2027-01-01T02:52:00+00:00"
     },
     {
@@ -69,8 +114,8 @@
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
-      "title": "5 reasons Utley belongs in the Hall of Fame",
-      "url": "https://www.mlb.com/news/chase-utley-hall-of-fame-case",
+      "title": "A feud between two North Dakota cities spilled over into a baseball game that never ended",
+      "url": "https://www.mlb.com/news/north-dakota-25-inning-scoreless-tie",
       "date": "2027-01-01T02:52:00+00:00"
     },
     {
@@ -246,15 +291,6 @@
     },
     {
       "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Phillies Re-Sign Casey Lawrence To Minor League Deal",
-      "url": "https://www.mlbtraderumors.com/2026/12/phillies-re-sign-casey-lawrence-to-minor-league-deal.html",
-      "date": "2026-12-31T00:01:38+00:00"
-    },
-    {
-      "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
@@ -273,24 +309,6 @@
     },
     {
       "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "White Sox Hire Nick Otte As Director Of Pitching",
-      "url": "https://www.mlbtraderumors.com/2026/12/white-sox-to-add-nick-otte-to-coaching-staff.html",
-      "date": "2026-12-30T23:24:35+00:00"
-    },
-    {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "This Date In Transaction History: Chris Sale For Vaughn Grissom",
-      "url": "https://www.mlbtraderumors.com/2026/12/this-date-in-transaction-history-chris-sale-for-vaughn-grissom.html",
-      "date": "2026-12-30T22:02:01+00:00"
-    },
-    {
-      "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
       "kind": "공식 매체",
@@ -299,21 +317,12 @@
       "date": "2026-12-30T20:30:00+00:00"
     },
     {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Astros To Hire Daniel Robertson As Minor League Manager",
-      "url": "https://www.mlbtraderumors.com/2026/12/astros-to-hire-daniel-robertson-as-minor-league-manager.html",
-      "date": "2026-12-30T20:23:29+00:00"
-    },
-    {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "머니투데이",
+      "publisher": "스타뉴스",
       "kind": "언론 보도 모음",
-      "title": "'구자욱 308억-원태인 195억' 위험한 KBO 거품, 日보다 더 줬다?... 진짜 원인은 '이것'이었다 [이종성의 스포츠 문화&산업] - 머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jd2xlSjhuLUZ3SkZxblVRVEVZOUtVcTVfN0d0UlZaekVHUXNZQTMwblhKRFFRTnpWdjQwcUJWZUV0cmYxSHBkVUxfWEVCanZISVEwTjZOYVA2U0tjTm5fcTA1TFpkeFJCOFHSAW9BVV95cUxOUUNqSkZ6TjJhbEQ3QnFtbTBzX2dUeDNhQ094YWR5aXhldHBzMmRzVFNlWm9VSWh0NUdzR3V0TExWdm14bDVIa1dLS2ZZSk9FVW9RSHVBSnk3T2w4bE5rMG1oRHpUVUw0SUJ6cUxGblE?oc=5",
+      "title": "'구자욱 308억-원태인 195억' 위험한 KBO 거품, 日보다 더 줬다?... 진짜 원인은 '이것'이었다 [이종성의 스포츠 문화&산업] - 스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02c3lma09tRkNVTElrYkVtX0wyTGxJV0tOd0ptNjh4NDlvVFZDcmlmdWhtc1JuSUdnSy1PRnNoaEw4Y2RtVEUwbHVITFdqa2dCa3V1X3VhUlBKRVhhS2hnWFNrOFpWelloTkNaNUtpRFFNN2xQOWc?oc=5",
       "date": "2026-12-30T19:49:00+00:00"
     },
     {
@@ -398,15 +407,6 @@
       "date": "2026-12-29T07:16:58+00:00"
     },
     {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "뉴스워커",
-      "kind": "언론 보도 모음",
-      "title": "야구 1200만 관중 시대, CJ ENM-KBO 2031년까지 동행...티빙 해킹 불안감 만회 여부는 - 뉴스워커",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0SnFFR2RGcEJFa1NsanNJVEpkRV9NNmJad3dFaUthMDF6em1ieWRUU2ZNYS15TndjdURVY1RXeFJBalFaendkWVpJR2hzSXRiVW01b0FLRHgybi1VVk14UkpsNG9OS3J6RUZBZHRkOWfSAXRBVV95cUxNcVVZaUMwS1BOVURrRG9tRl9DbklDZUFKcEZrT1d1WDZxNlQwSklsZDNyT2lJZWo4cGwxWmE1bW9aWDZWSGpWdjRySHZwZlVpU0RiMWlPNV91OTZ4OXA1ZUFEZmViLWp3QTBxYnhqQkhhS1IxdQ?oc=5",
-      "date": "2026-12-29T06:59:54+00:00"
-    },
-    {
       "league": "MLB",
       "source": "MLB.com",
       "publisher": "MLB.com",
@@ -447,7 +447,7 @@
       "source": "Google 뉴스 검색",
       "publisher": "Daum",
       "kind": "언론 보도 모음",
-      "title": "[분석] 야구 한 경기에 영상 31개… 티빙이 KBO에 5년 더 공들이는 이유 | 스탠딩아웃 STANDING OUT - Daum",
+      "title": "[분석] 야구 한 경기에 영상 31개… 티빙이 KBO에 5년 더 공들이는 이유 - Daum",
       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9aMVhpQldPdlRHUU9YSVZ4R3lTUlg2dVAtT1hrcHpURGFNb3NjQjctTWZXVkJiQktIb01TZEhBRU85b1NxSGc?oc=5",
       "date": "2026-12-29T03:35:22+00:00"
     },
