@@ -1,6 +1,42 @@
 {
-  "updated": "2027-01-01T07:10:48.365459+00:00",
+  "updated": "2027-01-01T16:47:11.461481+00:00",
   "items": [
+    {
+      "league": "MLB",
+      "source": "MLB Trade Rumors",
+      "publisher": "MLB Trade Rumors",
+      "kind": "이적시장 보도",
+      "title": "The Opener: Stadiums, Ross, All-Decade Lineup",
+      "url": "https://www.mlbtraderumors.com/2027/01/the-opener-stadiums-ross-all-decade-lineup.html",
+      "date": "2027-01-01T16:34:18+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "연합뉴스TV",
+      "kind": "언론 보도 모음",
+      "title": "평정 노리는 빅리그 출신들…뜨거워질 프로야구 - 연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zUWVCQjB4WEstZ3B3aGhFVFRUM2dxTl9KTVQ3dm01WWVlcnRoRjdNS0ZqN3M4X09UYk5zQjJfRmZFN2Q1cWxUUmJfRGRtaU9MTGg0ckxDbl9WdDQwbjB2QzBMZlZLcU0?oc=5",
+      "date": "2027-01-01T10:50:00+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "메디컬투데이",
+      "kind": "언론 보도 모음",
+      "title": "KBO리그 FA 시장 1018억 원…국제 경쟁력 입증 과제 - 메디컬투데이",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hRG9rVkJnR0RDOERwRTdRbUlCXzZjbGtfYUNlQ0lOejQtbVktSFVNcXB3QjJJd1JFb0JmcjZ4QzlQa2FCVEpIXzZlN0FlOTJ2LTlEWTZOdm5rRlQzR2Y5Z2lOLS1OT1RwMnlyUw?oc=5",
+      "date": "2027-01-01T10:15:19+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "뉴스핌",
+      "kind": "언론 보도 모음",
+      "title": "[프로야구] 美 현지 \"NC 우드포드, '경쟁 수준 낮은' KBO 등판 통해 커리어 정비해야\" - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mVjlRaDlRYndDSktINlVvWmJ5YWdnMnZTOW9WbHQ5TnBGdjdNbjVaVDBlc0pjRXV6d2FQT29Nc3pGRWwzWnZXMXNUVjNfbzV4eTJMdWpFSFVTc1lW?oc=5",
+      "date": "2027-01-01T09:54:00+00:00"
+    },
     {
       "league": "MLB",
       "source": "MLB.com",
@@ -191,15 +227,6 @@
       "date": "2026-12-31T03:12:28+00:00"
     },
     {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "연합뉴스",
-      "kind": "언론 보도 모음",
-      "title": "프로야구 본격 '돔구장 시대'…10개 구단 중 절반이 돔으로 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jNkdFQ05ScGxSYWhsWTBoY2tzTjhEQl9qRDFlZ3lCRlRyOTRqS21RcG02TTBvMGt4UDBPREhwZjlVd2JnQ0tzb0hacTJXc21tSFVPOGJVb1ExTFnSAWBBVV95cUxPenRxZGV5T1dHTFVCNEs0cDQtX0ZwU2NUOUU1cWJBWkFiOTZ2VHhBeFVBcGZSMEZzY2lXWVg3LWxlQnc0WFBtOTNYeUVnbjIwejMwVVMwdElIUjU2Y0dUSWc?oc=5",
-      "date": "2026-12-31T02:49:22+00:00"
-    },
-    {
       "league": "MLB",
       "source": "MLB Trade Rumors",
       "publisher": "MLB Trade Rumors",
@@ -290,15 +317,6 @@
       "date": "2026-12-30T19:49:00+00:00"
     },
     {
-      "league": "MLB",
-      "source": "MLB Trade Rumors",
-      "publisher": "MLB Trade Rumors",
-      "kind": "이적시장 보도",
-      "title": "Poll: Do You Currently Collect Baseball Cards?",
-      "url": "https://www.mlbtraderumors.com/2026/12/poll-do-you-currently-collect-baseball-cards.html",
-      "date": "2026-12-30T18:32:30+00:00"
-    },
-    {
       "league": "KBO",
       "source": "Google 뉴스 검색",
       "publisher": "조선일보",
@@ -315,15 +333,6 @@
       "title": "김도영·힐리어드·최원준도 아니었다…美매체가 줄 세운 KBO타자 1위는→4년차에 OPS 1.062 리그 1위 - 스포츠조선",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GZ1JzQ1dWcUFXZXFxY2Y0UG5JTkZMVTdLWDAyV3Rldll6VVZkNHZYdGRna2JHYXk1MzRuakJiS1owNWVhS3FjZU5lQmJPTGlGRG02blJETkhrb2tsbGJhRkFJWUVhX21odm9CS2RjTmctY2J0ZW9iRldhd29zUQ?oc=5",
       "date": "2026-12-30T15:57:16+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "뉴스투데이",
-      "kind": "언론 보도 모음",
-      "title": "[야구 인사이드] 모(母)기업에 달린 2027 프로야구 투자 - 뉴스투데이",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zZ201N3NXX216ODBSMGU4ZmRhdUJfb2VtMW83dHE0bDBrQ2EzR1lmejhrWHRWem8xdDM1eEVGR25wSHFzVEpmTVI5VXFxUmxyc3FhOTZrdTNOV3ZmcXc?oc=5",
-      "date": "2026-12-30T06:12:00+00:00"
     },
     {
       "league": "MLB",
@@ -378,15 +387,6 @@
       "title": "[2026 연말 결산②] 한국야구 어떤 일 있었나...300억 비FA 다년 계약·WBC 8강 진출 등 - 뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CeHpUVlpwaHYzaFFWSDFxRVlINjVXSUp2RkhjUXdSU2doWFNBSk1QZUtCb1NBd0RqMXhwZDcxZ1FVdHN3Ri1hM3YxUTZHOUxiWW9obVRxUm5KYmxY?oc=5",
       "date": "2026-12-29T20:00:00+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
-      "publisher": "뉴스엔",
-      "kind": "언론 보도 모음",
-      "title": "KBO를 빛낸 야구선수 구자욱 [포토엔HD] - 뉴스엔",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBSdmhDNThiSjlEVFhfUGE4RWVZbVNZZXR5bFJmdWRMUW5oSGYtdWVSLU5OMGxtYi1kZWRVSjQ4MENIYzJUMTViVW5iN2FfWk05VEg1ZENsbXo0eFpHYkdEMGRDS3VfRWdqV3dUeEJFdjZXempiYmpUSlFndw?oc=5",
-      "date": "2026-12-29T11:18:47+00:00"
     },
     {
       "league": "KBO",
@@ -517,15 +517,6 @@
     {
       "league": "KBO",
       "source": "Google 뉴스 검색",
-      "publisher": "제민일보",
-      "kind": "언론 보도 모음",
-      "title": "CJ ENM, KBO리그 유무선 중계권 2031년까지 독점 연장…5년 계약 체결 - 제민일보",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ZYUR0WUdfS19odmVVYndyQU9jZWZhSC1NY3hlREZidFBKQ1ZlaWtRS2FpSEdsSHBVUF9oUGd1U0xIQlh6S3Vac3BhclBFdUUxRzRtSkJoR3piZF8zZktiYUtGTElxZkU?oc=5",
-      "date": "2026-12-28T14:53:24+00:00"
-    },
-    {
-      "league": "KBO",
-      "source": "Google 뉴스 검색",
       "publisher": "조세일보",
       "kind": "언론 보도 모음",
       "title": "\"2031년까지 티빙서 프로야구 본다\"…CJ ENM, KBO와 온라인 중계권 재계약 [공시pick] - 조세일보",
@@ -540,6 +531,15 @@
       "title": "CJ ENM, KBO 중계권 5년 계약 체결…금액은 '비공개' - KB Think",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJVFZSRnVaSDVlYVdIWHlncDhSNmlLLTB6NFRTckxWVzhSVTdSbC05RnJLQ2JsbWwwUXVDTFI5SzEwdy1ZMUU0RzBXSDd6LWtHeU9NOEJia1hCb29SWUwtWmtzb2JhWDAwdWc0VzVJRnVxdw?oc=5",
       "date": "2026-12-28T07:23:22+00:00"
+    },
+    {
+      "league": "KBO",
+      "source": "Google 뉴스 검색",
+      "publisher": "경북매일",
+      "kind": "언론 보도 모음",
+      "title": "[AI 그래픽 뉴스] 2027 KBO 삼성라이온즈 FA 승인 선수 및 계약 현황 - 경북매일",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HWWJjMEdMTDU0MjRrcmhaU0pzM3VtM2ZNRWdCd0R2eDdiVl9Cam1ZMmhuQUNqUWlCcjhKbGgwRVNGbTBMeDFfbS1CTlllWmJEeW9aZl9VUWs4UQ?oc=5",
+      "date": "2026-12-28T01:50:00+00:00"
     },
     {
       "league": "KBO",
